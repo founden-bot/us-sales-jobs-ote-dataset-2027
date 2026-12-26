@@ -1,0 +1,7 @@
+seat_slug,seat_label,open_us_postings_read,stating_ote,stating_uncapped,stating_quota,most_common_split,employers_with_common_split,employers_stating_split
+account-executive,Account executives,28024,3170,5131,83,50/50,93,99
+sales-development,SDRs and BDRs,2523,360,330,0,70/30,6,13
+account-management,Account managers,6636,400,276,5,60/40,8,21
+sales-engineering,Sales engineers,3304,464,65,0,70/30,11,22
+sales-leadership,Sales leaders,5484,460,263,18,50/50,13,25
+customer-success,Customer success,1436,216,27,0,80/20,6,13
