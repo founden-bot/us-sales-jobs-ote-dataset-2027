@@ -32,6 +32,7 @@ A structured, real-world open dataset of US sales compensation benchmarks and li
 
 Use the live web tools built on this exact dataset:
 
+- **2027 Sales Quota, Pay-Split, Ramp & Draw Benchmarks (live from 47,407 US postings):** [https://salesjobs.now/sales-quota-benchmarks](https://salesjobs.now/sales-quota-benchmarks) ([CC BY 4.0 JSON](https://salesjobs.now/sales-quota-benchmarks.json))
 - **2027 Sales OTE Benchmark Calculator:** [https://salesjobs.now/tools/sales-ote-calculator](https://salesjobs.now/tools/sales-ote-calculator)
 - **Commission Accelerator & Over-Quota Payout Calculator:** [https://salesjobs.now/tools/commission-accelerator-calculator](https://salesjobs.now/tools/commission-accelerator-calculator)
 - **Fake Sales Job Offer & Recruiter Scam Checker:** [https://salesjobs.now/sales-job-scam-checker](https://salesjobs.now/sales-job-scam-checker)
@@ -48,6 +49,9 @@ Use the live web tools built on this exact dataset:
 4. `us_sales_comp_structures_by_role_metro_2027.csv` (15 rows): Compensation plan structures (split, quota multiple, accelerators, ramp) across 15 US role and metro OTE hubs.
 5. `us_sales_jobs_live_sample_2027.csv` (1,700 rows): Stratified sample of live US sales job postings with employer names, locations, remote status, posted pay ranges, listed dates, and canonical SalesJobs.Now URLs.
 6. `pay_snapshot_2027.json`: Raw JSON document mirrored from `https://salesjobs.now/pay.json`.
+7. `us_sales_quota_by_seat_2027.csv` (6 rows): Open US postings read, OTE mention rate, uncapped commission mention rate, and most common base/variable split by quota-carrying seat.
+8. `us_sales_stated_quotas_2027.csv` (58 rows): Employer-stated annual sales quotas across 36 employers with OTE ranges, quota-to-OTE multiples, remote availability, and verbatim posting quotes.
+9. `sales_quota_benchmarks_2027.json`: Full JSON dataset mirrored from `https://salesjobs.now/sales-quota-benchmarks.json` (including 24 ramp-guarantee employers, 38 draw employers, and 8 team quota-attainment claims).
 
 ## Summary: Posted Annual Pay by Sales Category (2026-12-25)
 
@@ -79,6 +83,23 @@ Use the live web tools built on this exact dataset:
 | Industrial Robotics | $135,000 | $265,000 | 5x | 1.5x to 2.5x on multi-site fleet rollouts | [Open roles & pay](https://salesjobs.now/industries/industrial-robotics) |
 | GovTech & Defense | $155,000 | $310,000 | 5x | 1.5x at 100%-120%, 2.5x above 120% (Q3 Fed surge) | [Open roles & pay](https://salesjobs.now/industries/govtech-defense) |
 | Executive Staffing | $115,000 | $245,000 | 4.5x | Tiered spread commission jumps at $15k/$30k weekly GP | [Open roles & pay](https://salesjobs.now/industries/executive-staffing) |
+
+## Summary: Live Quota, Pay-Split & Ramp Transparency (47,407 US Postings, 2026-12-25)
+
+- **Account Executive annual quota (employer median):** **$1.05M** (middle half $881K to $1.63M across 27 employers)
+- **Quota-to-OTE multiple (employer median):** **5.45x** (middle half 4.28x to 7.50x across 7 employers)
+- **Employers printing terms in open postings:** 126 base/variable split, 36 annual quota size, 24 guaranteed or reduced ramp, 38 commission draw, and 8 team quota attainment.
+
+| Sales Seat | US Ads Read | OTE Stated | Uncapped Mentioned | Most Common Stated Split |
+|---|---:|---:|---:|---|
+| Account Executives | 28,024 | 11% | 15% | 50/50 (93 of 99 employers) |
+| Account Managers | 6,636 | 9% | 9% | 60/40 (8 of 21 employers) |
+| Sales Leaders | 5,484 | 12% | 11% | 50/50 (13 of 25 employers) |
+| Sales Engineers | 3,304 | 9% | 4% | 70/30 (11 of 22 employers) |
+| SDRs & BDRs | 2,523 | 16% | 19% | 70/30 (6 of 13 employers) |
+| Customer Success | 1,436 | 7% | 3% | 80/20 (6 of 13 employers) |
+
+Full interactive tool, live employer quotes, and MCP endpoint (`get_sales_quota_benchmarks` on `https://salesjobs.now/api/mcp` v2.6.0): [https://salesjobs.now/sales-quota-benchmarks](https://salesjobs.now/sales-quota-benchmarks).
 
 ## Quickstart (Python / pandas)
 
