@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>2027 US Sales OTE &amp; Quota Explorer | SalesJobs.Now</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Newsreader:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --primary: #0A52BF;
+    --primary-hover: #084199;
+    --bg: #F6F8FA;
+    --card: #FFFFFF;
+    --ink: #0F172A;
+    --muted: #475569;
+    --border: #D8E1EC;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: 'Figtree', -apple-system, BlinkMacSystemFont, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.5;
+  }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 28px 18px 48px; }
+  header {
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+    gap: 12px; margin-bottom: 24px; padding-bottom: 16px; border-bottom: 1px solid var(--border);
+  }
+  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); }
+  .mark {
+    width: 34px; height: 34px; border-radius: 9px; background: rgba(10, 82, 191, 0.1);
+    color: var(--primary); display: grid; place-items: center;
+    font-family: 'Newsreader', Georgia, serif; font-weight: 600; font-size: 20px;
+  }
+  .wordmark { font-family: 'Newsreader', Georgia, serif; font-weight: 600; font-size: 21px; color: var(--ink); }
+  .pill {
+    font-size: 13px; color: var(--muted); background: var(--card); border: 1px solid var(--border);
+    padding: 6px 12px; border-radius: 999px;
+  }
+  h1 {
+    font-family: 'Newsreader', Georgia, serif; font-size: 32px; line-height: 1.2;
+    margin: 0 0 8px; font-weight: 600;
+  }
+  .sub { color: var(--muted); margin: 0 0 22px; max-width: 720px; font-size: 16px; }
+  .card {
+    background: var(--card); border: 1px solid var(--border); border-radius: 14px;
+    padding: 20px; margin-bottom: 18px;
+  }
+  .controls { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+  label { display: block; font-size: 13px; font-weight: 600; color: var(--muted); margin-bottom: 6px; }
+  select, input[type="number"] {
+    width: 100%; padding: 10px 12px; border-radius: 10px; border: 1px solid var(--border);
+    font: inherit; font-size: 15px; background: #fff; color: var(--ink);
+  }
+  .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr)); gap: 12px; margin-top: 18px; }
+  .kpi {
+    background: var(--bg); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px;
+  }
+  .kpi .k { font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+  .kpi .v { font-size: 24px; font-weight: 700; margin-top: 4px; color: var(--ink); }
+  .kpi .d { font-size: 13px; color: var(--muted); margin-top: 2px; }
+  .bar-wrap { margin-top: 18px; }
+  .bar-track { height: 12px; background: #E2E8F0; border-radius: 999px; overflow: hidden; display: flex; }
+  .bar-base { background: var(--primary); height: 100%; }
+  .bar-var { background: #60A5FA; height: 100%; }
+  .bar-legend { display: flex; justify-content: space-between; font-size: 13px; color: var(--muted); margin-top: 6px; flex-wrap: wrap; gap: 8px; }
+  .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+    padding: 11px 18px; border-radius: 10px; font-weight: 600; font-size: 14px;
+    text-decoration: none; border: 1px solid transparent; cursor: pointer;
+  }
+  .btn-primary { background: var(--primary); color: #fff; }
+  .btn-primary:hover { background: var(--primary-hover); }
+  .btn-outline { background: #fff; color: var(--ink); border-color: var(--border); }
+  .btn-outline:hover { background: var(--bg); }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td { text-align: left; padding: 10px 8px; border-bottom: 1px solid var(--border); }
+  th { font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }
+  .num { text-align: right; font-variant-numeric: tabular-nums; }
+  .table-scroll { overflow-x: auto; }
+  footer { margin-top: 24px; font-size: 13px; color: var(--muted); }
+  footer a { color: var(--primary); text-decoration: none; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="brand" href="https://salesjobs.now/?utm_source=github&utm_medium=pages&utm_campaign=jan_2027_ote" target="_blank" rel="noopener">
+      <span class="mark">S.</span>
+      <span class="wordmark">SalesJobs.Now</span>
+    </a>
+    <span class="pill">Live snapshot: 171,371 open sales jobs &middot; 5,537 employers (2026-12-26)</span>
+  </header>
+
+  <h1>2027 US Sales OTE, Split &amp; Quota Explorer</h1>
+  <p class="sub">Benchmark your January 2027 offer against verified employer-posted pay bands, base/variable splits, and healthy quota multiples across Remote US and 7 major hubs.</p>
+
+  <section class="card">
+    <div class="controls">
+      <div>
+        <label for="role">Sales Role</label>
+        <select id="role"></select>
+      </div>
+      <div>
+        <label for="metro">Market / Location</label>
+        <select id="metro"></select>
+      </div>
+      <div>
+        <label for="offer">Your Offer OTE (USD, optional)</label>
+        <input id="offer" type="number" min="40000" max="1000000" step="5000" placeholder="e.g. 240000" />
+      </div>
+    </div>
+
+    <div class="kpis" id="kpis"></div>
+
+    <div class="bar-wrap">
+      <div class="bar-track">
+        <div class="bar-base" id="barBase" style="width:50%"></div>
+        <div class="bar-var" id="barVar" style="width:50%"></div>
+      </div>
+      <div class="bar-legend" id="barLegend"></div>
+    </div>
+
+    <div class="actions" id="actions"></div>
+  </section>
+
+  <section class="card">
+    <h2 style="font-family:'Newsreader',Georgia,serif;margin:0 0 12px;font-size:22px;">Highest-Paying B2B Sales Verticals (2027)</h2>
+    <div class="table-scroll">
+      <table>
+        <thead>
+          <tr><th>Vertical</th><th class="num">Median Base</th><th class="num">Median OTE</th><th>Typical Split</th><th>Quota Multiple</th><th>Live Jobs</th></tr>
+        </thead>
+        <tbody id="verts"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <footer>
+    Data licensed under CC BY 4.0 from <a href="https://salesjobs.now/sales-quota-benchmarks?utm_source=github&utm_medium=pages&utm_campaign=jan_2027_ote" target="_blank" rel="noopener">SalesJobs.Now</a>.
+    Open feeds: <a href="https://salesjobs.now/feeds/2027-saas-enterprise-ote.csv" target="_blank" rel="noopener">CSV</a> &middot;
+    <a href="https://salesjobs.now/feeds/2027-saas-enterprise-ote.json" target="_blank" rel="noopener">JSON</a> &middot;
+    <a href="https://salesjobs.now/remote-sales-jobs?utm_source=github&utm_medium=pages&utm_campaign=jan_2027_ote" target="_blank" rel="noopener">Remote Sales Jobs</a>.
+  </footer>
+</div>
+
+<script>
+const ROWS = [{"temporal_coverage": "2026-12-26", "role_slug": "sdr-bdr", "role_label": "SDR / BDR", "metro_slug": "remote-us", "metro_label": "Remote US", "acv_tier": "<$15k ACV", "split": "68/32 base/variable", "p25_ote_usd": "75000", "p50_ote_usd": "92000", "p75_ote_usd": "110000", "p90_ote_usd": "131000", "healthy_quota_usd": "352000", "quota_multiple": "4", "anchored_to_live_board": "true", "live_samples": "206", "live_platforms": "166", "source_url": "https://salesjobs.now/ote/remote-sdr"}, {"temporal_coverage": "2026-12-26", "role_slug": "sdr-bdr", "role_label": "SDR / BDR", "metro_slug": "sf-bay-area", "metro_label": "SF Bay Area", "acv_tier": "<$15k ACV", "split": "68/32 base/variable", "p25_ote_usd": "87000", "p50_ote_usd": "106000", "p75_ote_usd": "126000", "p90_ote_usd": "150000", "healthy_quota_usd": "352000", "quota_multiple": "4", "anchored_to_live_board": "true", "live_samples": "1389", "live_platforms": "858", "source_url": "https://salesjobs.now/roles/sf-bay-area-sales"}, {"temporal_coverage": "2026-12-26", "role_slug": "sdr-bdr", "role_label": "SDR / BDR", "metro_slug": "nyc", "metro_label": "NYC", "acv_tier": "<$15k ACV", "split": "68/32 base/variable", "p25_ote_usd": "85000", "p50_ote_usd": "104000", "p75_ote_usd": "124000", "p90_ote_usd": "148000", "healthy_quota_usd": "352000", "quota_multiple": "4", "anchored_to_live_board": "true", "live_samples": "1389", "live_platforms": "858", "source_url": "https://salesjobs.now/roles/nyc-sales"}, {"temporal_coverage": "2026-12-26", "role_slug": "sdr-bdr", "role_label": "SDR / BDR", "metro_slug": "seattle", "metro_label": "Seattle", "acv_tier": "<$15k ACV", "split": "68/32 base/variable", "p25_ote_usd": "81000", "p50_ote_usd": "99000", "p75_ote_usd": "118000", "p90_ote_usd": "140000", "healthy_quota_usd": "352000", "quota_multiple": "4", "anchored_to_live_board": "true", "live_samples": "1389", "live_platforms": "858", "source_url": "https://salesjobs.now/roles/seattle-sales"}, {"temporal_coverage": "2026-12-26", "role_slug": "sdr-bdr", "role_label": "SDR / BDR", "metro_slug": "boston", "metro_label": "Boston", "acv_tier": "<$15k ACV", "split": "68/32 base/variable", "p25_ote_usd": "80000", "p50_ote_usd": "98000", "p75_ote_usd": "116000", "p90_ote_usd": "139000", "healthy_quota_usd": "352000", "quota_multiple": "4", "anchored_to_live_board": "true", "live_samples": "1389", "live_platforms": "858", "source_url": "https://salesjobs.now/roles/boston-sales"}, {"temporal_coverage": "2026-12-26", "role_slug": "sdr-bdr", "role_label": "SDR / BDR", "metro_slug": "austin", "metro_label": "Austin", "acv_tier": "<$15k ACV", "split": "68/32 base/variable", "p25_ote_usd": "76000", "p50_ote_usd": "93000", "p75_ote_usd": "111000", "p90_ote_usd": "132000", "healthy_quota_usd": "352000", "quota_multiple": "4", "anchored_to_live_board": "true", "live_samples": "1389", "live_platforms": "858", "source_url": "https://salesjobs.now/roles/austin-sales"}, {"temporal_coverage": "2026-12-26", "role_slug": "sdr-bdr", "role_label": "SDR / BDR", "metro_slug": "chicago", "metro_label": "Chicago", "acv_tier": "<$15k ACV", "split": "68/32 base/variable", "p25_ote_usd": "75000", "p50_ote_usd": "92000", "p75_ote_usd": "110000", "p90_ote_usd": "131000", "healthy_quota_usd": "352000", "quota_multiple": "4", "anchored_to_live_board": "true", "live_samples": "1389", "live_platforms": "858", "source_url": "https://salesjobs.now/roles/chicago-sales"}, {"temporal_coverage": "2026-12-26", "role_slug": "sdr-bdr", "role_label": "SDR / BDR", "metro_slug": "denver", "metro_label": "Denver", "acv_tier": "<$15k ACV", "split": "68/32 base/variable", "p25_ote_usd": "74000", "p50_ote_usd": "90000", "p75_ote_usd": "108000", "p90_ote_usd": "128000", "healthy_quota_usd": "352000", "quota_multiple": "4", "anchored_to_live_board": "true", "live_samples": "1389", "live_platforms": "858", "source_url": "https://salesjobs.now/roles/denver-sales"}, {"temporal_coverage": "2026-12-26", "role_slug": "mid-market-ae", "role_label": "Mid-Market / SMB AE", "metro_slug": "remote-us", "metro_label": "Remote US", "acv_tier": "$15k-$75k ACV", "split": "50/50 base/variable", "p25_ote_usd": "147000", "p50_ote_usd": "190000", "p75_ote_usd": "239000", "p90_ote_usd": "288000", "healthy_quota_usd": "788000", "quota_multiple": "4.5", "anchored_to_live_board": "true", "live_samples": "321", "live_platforms": "122", "source_url": "https://salesjobs.now/ote/remote-saas-account-executive"}, {"temporal_coverage": "2026-12-26", "role_slug": "mid-market-ae", "role_label": "Mid-Market / SMB AE", "metro_slug": "sf-bay-area", "metro_label": "SF Bay Area", "acv_tier": "$15k-$75k ACV", "split": "50/50 base/variable", "p25_ote_usd": "150000", "p50_ote_usd": "194000", "p75_ote_usd": "244000", "p90_ote_usd": "294000", "healthy_quota_usd": "788000", "quota_multiple": "4.5", "anchored_to_live_board": "true", "live_samples": "13372", "live_platforms": "2432", "source_url": "https://salesjobs.now/roles/sf-bay-area-sales"}, {"temporal_coverage": "2026-12-26", "role_slug": "mid-market-ae", "role_label": "Mid-Market / SMB AE", "metro_slug": "nyc", "metro_label": "NYC", "acv_tier": "$15k-$75k ACV", "split": "50/50 base/variable", "p25_ote_usd": "147000", "p50_ote_usd": "191000", "p75_ote_usd": "240000", "p90_ote_usd": "289000", "healthy_quota_usd": "788000", "quota_multiple": "4.5", "anchored_to_live_board": "true", "live_samples": "13372", "live_platforms": "2432", "source_url": "https://salesjobs.now/roles/nyc-sales"}, {"temporal_coverage": "2026-12-26", "role_slug": "mid-market-ae", "role_label": "Mid-Market / SMB AE", "metro_slug": "seattle", "metro_label": "Seattle", "acv_tier": "$15k-$75k ACV", "split": "50/50 base/variable", "p25_ote_usd": "139000", "p50_ote_usd": "181000", "p75_ote_usd": "227000", "p90_ote_usd": "273000", "healthy_quota_usd": "788000", "quota_multiple": "4.5", "anchored_to_live_board": "true", "live_samples": "13372", "live_platforms": "2432", "source_url": "https://salesjobs.now/roles/seattle-sales"}, {"temporal_coverage": "2026-12-26", "role_slug": "mid-market-ae", "role_label": "Mid-Market / SMB AE", "metro_slug": "boston", "metro_label": "Boston", "acv_tier": "$15k-$75k ACV", "split": "50/50 base/variable", "p25_ote_usd": "138000", "p50_ote_usd": "179000", "p75_ote_usd": "225000", "p90_ote_usd": "271000", "healthy_quota_usd": "788000", "quota_multiple": "4.5", "anchored_to_live_board": "true", "live_samples": "13372", "live_platforms": "2432", "source_url": "https://salesjobs.now/roles/boston-sales"}, {"temporal_coverage": "2026-12-26", "role_slug": "mid-market-ae", "role_label": "Mid-Market / SMB AE", "metro_slug": "austin", "metro_label": "Austin", "acv_tier": "$15k-$75k ACV", "split": "50/50 base/variable", "p25_ote_usd": "132000", "p50_ote_usd": "171000", "p75_ote_usd": "214000", "p90_ote_usd": "258000", "healthy_quota_usd": "788000", "quota_multiple": "4.5", "anchored_to_live_board": "true", "live_samples": "13372", "live_platforms": "2432", "source_url": "https://salesjobs.now/roles/austin-sales"}, {"temporal_coverage": "2026-12-26", "role_slug": "mid-market-ae", "role_label": "Mid-Market / SMB AE", "metro_slug": "chicago", "metro_label": "Chicago", "acv_tier": "$15k-$75k ACV", "split": "50/50 base/variable", "p25_ote_usd": "130000", "p50_ote_usd": "169000", "p75_ote_usd": "212000", "p90_ote_usd": "256000", "healthy_quota_usd": "788000", "quota_multiple": "4.5", "anchored_to_live_board": "true", "live_samples": "13372", "live_platforms": "2432", "source_url": "https://salesjobs.now/roles/chicago-sales"}, {"temporal_coverage": "2026-12-26", "role_slug": "mid-market-ae", "role_label": "Mid-Market / SMB AE", "metro_slug": "denver", "metro_label": "Denver", "acv_tier": "$15k-$75k ACV", "split": "50/50 base/variable", "p25_ote_usd": "128000", "p50_ote_usd": "166000", "p75_ote_usd": "208000", "p90_ote_usd": "251000", "healthy_quota_usd": "788000", "quota_multiple": "4.5", "anchored_to_live_board": "true", "live_samples": "13372", "live_platforms": "2432", "source_url": "https://salesjobs.now/roles/denver-sales"}, {"temporal_coverage": "2026-12-26", "role_slug": "enterprise-ae", "role_label": "Enterprise AE", "metro_slug": "remote-us", "metro_label": "Remote US", "acv_tier": "$75k-$250k ACV", "split": "50/50 base/variable", "p25_ote_usd": "239000", "p50_ote_usd": "305000", "p75_ote_usd": "375000", "p90_ote_usd": "457000", "healthy_quota_usd": "1400000", "quota_multiple": "5", "anchored_to_live_board": "true", "live_samples": "546", "live_platforms": "255", "source_url": "https://salesjobs.now/ote/remote-enterprise-account-executive"}, {"temporal_coverage": "2026-12-26", "role_slug": "enterprise-ae", "role_label": "Enterprise AE", "metro_slug": "sf-bay-area", "metro_label": "SF Bay Area", "acv_tier": "$75k-$250k ACV", "split": "50/50 base/variable", "p25_ote_usd": "237000", "p50_ote_usd": "302000", "p75_ote_usd": "372000", "p90_ote_usd": "453000", "healthy_quota_usd": "1400000", "quota_multiple": "5", "anchored_to_live_board": "true", "live_samples": "13372", "live_platforms": "2432", "source_url": "https://salesjobs.now/roles/sf-bay-area-sales"}, {"temporal_coverage": "2026-12-26", "role_slug": "enterprise-ae", "role_label": "Enterprise AE", "metro_slug": "nyc", "metro_label": "NYC", "acv_tier": "$75k-$250k ACV", "split": "50/50 base/variable", "p25_ote_usd": "233000", "p50_ote_usd": "297000", "p75_ote_usd": "366000", "p90_ote_usd": "445000", "healthy_quota_usd": "1400000", "quota_multiple": "5", "anchored_to_live_board": "true", "live_samples": "13372", "live_platforms": "2432", "source_url": "https://salesjobs.now/roles/nyc-sales"}, {"temporal_coverage": "2026-12-26", "role_slug": "enterprise-ae", "role_label": "Enterprise AE", "metro_slug": "seattle", "metro_label": "Seattle", "acv_tier": "$75k-$250k ACV", "split": "50/50 base/variable", "p25_ote_usd": "221000", "p50_ote_usd": "281000", "p75_ote_usd": "347000", "p90_ote_usd": "422000", "healthy_quota_usd": "1400000", "quota_multiple": "5", "anchored_to_live_board": "true", "live_samples": "13372", "live_platforms": "2432", "source_url": "https://salesjobs.now/roles/seattle-sales"}, {"temporal_coverage": "2026-12-26", "role_slug": "enterprise-ae", "role_label": "Enterprise AE", "metro_slug": "boston", "metro_label": "Boston", "acv_tier": "$75k-$250k ACV", "split": "50/50 base/variable", "p25_ote_usd": "219000", "p50_ote_usd": "279000", "p75_ote_usd": "343000", "p90_ote_usd": "418000", "healthy_quota_usd": "1400000", "quota_multiple": "5", "anchored_to_live_board": "true", "live_samples": "13372", "live_platforms": "2432", "source_url": "https://salesjobs.now/roles/boston-sales"}, {"temporal_coverage": "2026-12-26", "role_slug": "enterprise-ae", "role_label": "Enterprise AE", "metro_slug": "austin", "metro_label": "Austin", "acv_tier": "$75k-$250k ACV", "split": "50/50 base/variable", "p25_ote_usd": "209000", "p50_ote_usd": "266000", "p75_ote_usd": "327000", "p90_ote_usd": "398000", "healthy_quota_usd": "1400000", "quota_multiple": "5", "anchored_to_live_board": "true", "live_samples": "13372", "live_platforms": "2432", "source_url": "https://salesjobs.now/roles/austin-sales"}, {"temporal_coverage": "2026-12-26", "role_slug": "enterprise-ae", "role_label": "Enterprise AE", "metro_slug": "chicago", "metro_label": "Chicago", "acv_tier": "$75k-$250k ACV", "split": "50/50 base/variable", "p25_ote_usd": "207000", "p50_ote_usd": "263000", "p75_ote_usd": "324000", "p90_ote_usd": "395000", "healthy_quota_usd": "1400000", "quota_multiple": "5", "anchored_to_live_board": "true", "live_samples": "13372", "live_platforms": "2432", "source_url": "https://salesjobs.now/roles/chicago-sales"}, {"temporal_coverage": "2026-12-26", "role_slug": "enterprise-ae", "role_label": "Enterprise AE", "metro_slug": "denver", "metro_label": "Denver", "acv_tier": "$75k-$250k ACV", "split": "50/50 base/variable", "p25_ote_usd": "203000", "p50_ote_usd": "258000", "p75_ote_usd": "318000", "p90_ote_usd": "387000", "healthy_quota_usd": "1400000", "quota_multiple": "5", "anchored_to_live_board": "true", "live_samples": "13372", "live_platforms": "2432", "source_url": "https://salesjobs.now/roles/denver-sales"}, {"temporal_coverage": "2026-12-26", "role_slug": "solutions-engineer", "role_label": "Solutions Engineer", "metro_slug": "remote-us", "metro_label": "Remote US", "acv_tier": "$75k-$250k ACV", "split": "75/25 base/variable", "p25_ote_usd": "174000", "p50_ote_usd": "222000", "p75_ote_usd": "270000", "p90_ote_usd": "323000", "healthy_quota_usd": "1050000", "quota_multiple": "5", "anchored_to_live_board": "true", "live_samples": "738", "live_platforms": "319", "source_url": "https://salesjobs.now/ote/remote-sales-engineer"}, {"temporal_coverage": "2026-12-26", "role_slug": "solutions-engineer", "role_label": "Solutions Engineer", "metro_slug": "sf-bay-area", "metro_label": "SF Bay Area", "acv_tier": "$75k-$250k ACV", "split": "75/25 base/variable", "p25_ote_usd": "201000", "p50_ote_usd": "256000", "p75_ote_usd": "311000", "p90_ote_usd": "372000", "healthy_quota_usd": "1050000", "quota_multiple": "5", "anchored_to_live_board": "true", "live_samples": "2100", "live_platforms": "717", "source_url": "https://salesjobs.now/roles/sf-bay-area-sales"}, {"temporal_coverage": "2026-12-26", "role_slug": "solutions-engineer", "role_label": "Solutions Engineer", "metro_slug": "nyc", "metro_label": "NYC", "acv_tier": "$75k-$250k ACV", "split": "75/25 base/variable", "p25_ote_usd": "198000", "p50_ote_usd": "251000", "p75_ote_usd": "305000", "p90_ote_usd": "365000", "healthy_quota_usd": "1050000", "quota_multiple": "5", "anchored_to_live_board": "true", "live_samples": "2100", "live_platforms": "717", "source_url": "https://salesjobs.now/roles/nyc-sales"}, {"temporal_coverage": "2026-12-26", "role_slug": "solutions-engineer", "role_label": "Solutions Engineer", "metro_slug": "seattle", "metro_label": "Seattle", "acv_tier": "$75k-$250k ACV", "split": "75/25 base/variable", "p25_ote_usd": "187000", "p50_ote_usd": "238000", "p75_ote_usd": "289000", "p90_ote_usd": "346000", "healthy_quota_usd": "1050000", "quota_multiple": "5", "anchored_to_live_board": "true", "live_samples": "2100", "live_platforms": "717", "source_url": "https://salesjobs.now/roles/seattle-sales"}, {"temporal_coverage": "2026-12-26", "role_slug": "solutions-engineer", "role_label": "Solutions Engineer", "metro_slug": "boston", "metro_label": "Boston", "acv_tier": "$75k-$250k ACV", "split": "75/25 base/variable", "p25_ote_usd": "185000", "p50_ote_usd": "236000", "p75_ote_usd": "287000", "p90_ote_usd": "343000", "healthy_quota_usd": "1050000", "quota_multiple": "5", "anchored_to_live_board": "true", "live_samples": "2100", "live_platforms": "717", "source_url": "https://salesjobs.now/roles/boston-sales"}, {"temporal_coverage": "2026-12-26", "role_slug": "solutions-engineer", "role_label": "Solutions Engineer", "metro_slug": "austin", "metro_label": "Austin", "acv_tier": "$75k-$250k ACV", "split": "75/25 base/variable", "p25_ote_usd": "177000", "p50_ote_usd": "225000", "p75_ote_usd": "273000", "p90_ote_usd": "327000", "healthy_quota_usd": "1050000", "quota_multiple": "5", "anchored_to_live_board": "true", "live_samples": "2100", "live_platforms": "717", "source_url": "https://salesjobs.now/roles/austin-sales"}, {"temporal_coverage": "2026-12-26", "role_slug": "solutions-engineer", "role_label": "Solutions Engineer", "metro_slug": "chicago", "metro_label": "Chicago", "acv_tier": "$75k-$250k ACV", "split": "75/25 base/variable", "p25_ote_usd": "175000", "p50_ote_usd": "223000", "p75_ote_usd": "271000", "p90_ote_usd": "324000", "healthy_quota_usd": "1050000", "quota_multiple": "5", "anchored_to_live_board": "true", "live_samples": "2100", "live_platforms": "717", "source_url": "https://salesjobs.now/roles/chicago-sales"}, {"temporal_coverage": "2026-12-26", "role_slug": "solutions-engineer", "role_label": "Solutions Engineer", "metro_slug": "denver", "metro_label": "Denver", "acv_tier": "$75k-$250k ACV", "split": "75/25 base/variable", "p25_ote_usd": "172000", "p50_ote_usd": "218000", "p75_ote_usd": "265000", "p90_ote_usd": "317000", "healthy_quota_usd": "1050000", "quota_multiple": "5", "anchored_to_live_board": "true", "live_samples": "2100", "live_platforms": "717", "source_url": "https://salesjobs.now/roles/denver-sales"}, {"temporal_coverage": "2026-12-26", "role_slug": "vp-sales", "role_label": "VP / Sales Director", "metro_slug": "remote-us", "metro_label": "Remote US", "acv_tier": "$75k-$250k ACV", "split": "60/40 base/variable", "p25_ote_usd": "260000", "p50_ote_usd": "335000", "p75_ote_usd": "419000", "p90_ote_usd": "521000", "healthy_quota_usd": "1800000", "quota_multiple": "5", "anchored_to_live_board": "true", "live_samples": "3172", "live_platforms": "1196", "source_url": "https://salesjobs.now/ote/remote-enterprise-account-executive"}, {"temporal_coverage": "2026-12-26", "role_slug": "vp-sales", "role_label": "VP / Sales Director", "metro_slug": "sf-bay-area", "metro_label": "SF Bay Area", "acv_tier": "$75k-$250k ACV", "split": "60/40 base/variable", "p25_ote_usd": "302000", "p50_ote_usd": "388000", "p75_ote_usd": "485000", "p90_ote_usd": "604000", "healthy_quota_usd": "1800000", "quota_multiple": "5", "anchored_to_live_board": "true", "live_samples": "3172", "live_platforms": "1196", "source_url": "https://salesjobs.now/roles/sf-bay-area-sales"}, {"temporal_coverage": "2026-12-26", "role_slug": "vp-sales", "role_label": "VP / Sales Director", "metro_slug": "nyc", "metro_label": "NYC", "acv_tier": "$75k-$250k ACV", "split": "60/40 base/variable", "p25_ote_usd": "297000", "p50_ote_usd": "382000", "p75_ote_usd": "477000", "p90_ote_usd": "594000", "healthy_quota_usd": "1800000", "quota_multiple": "5", "anchored_to_live_board": "true", "live_samples": "3172", "live_platforms": "1196", "source_url": "https://salesjobs.now/roles/nyc-sales"}, {"temporal_coverage": "2026-12-26", "role_slug": "vp-sales", "role_label": "VP / Sales Director", "metro_slug": "seattle", "metro_label": "Seattle", "acv_tier": "$75k-$250k ACV", "split": "60/40 base/variable", "p25_ote_usd": "281000", "p50_ote_usd": "362000", "p75_ote_usd": "452000", "p90_ote_usd": "562000", "healthy_quota_usd": "1800000", "quota_multiple": "5", "anchored_to_live_board": "true", "live_samples": "3172", "live_platforms": "1196", "source_url": "https://salesjobs.now/roles/seattle-sales"}, {"temporal_coverage": "2026-12-26", "role_slug": "vp-sales", "role_label": "VP / Sales Director", "metro_slug": "boston", "metro_label": "Boston", "acv_tier": "$75k-$250k ACV", "split": "60/40 base/variable", "p25_ote_usd": "279000", "p50_ote_usd": "358000", "p75_ote_usd": "448000", "p90_ote_usd": "557000", "healthy_quota_usd": "1800000", "quota_multiple": "5", "anchored_to_live_board": "true", "live_samples": "3172", "live_platforms": "1196", "source_url": "https://salesjobs.now/roles/boston-sales"}, {"temporal_coverage": "2026-12-26", "role_slug": "vp-sales", "role_label": "VP / Sales Director", "metro_slug": "austin", "metro_label": "Austin", "acv_tier": "$75k-$250k ACV", "split": "60/40 base/variable", "p25_ote_usd": "266000", "p50_ote_usd": "341000", "p75_ote_usd": "427000", "p90_ote_usd": "531000", "healthy_quota_usd": "1800000", "quota_multiple": "5", "anchored_to_live_board": "true", "live_samples": "3172", "live_platforms": "1196", "source_url": "https://salesjobs.now/roles/austin-sales"}, {"temporal_coverage": "2026-12-26", "role_slug": "vp-sales", "role_label": "VP / Sales Director", "metro_slug": "chicago", "metro_label": "Chicago", "acv_tier": "$75k-$250k ACV", "split": "60/40 base/variable", "p25_ote_usd": "263000", "p50_ote_usd": "338000", "p75_ote_usd": "423000", "p90_ote_usd": "526000", "healthy_quota_usd": "1800000", "quota_multiple": "5", "anchored_to_live_board": "true", "live_samples": "3172", "live_platforms": "1196", "source_url": "https://salesjobs.now/roles/chicago-sales"}, {"temporal_coverage": "2026-12-26", "role_slug": "vp-sales", "role_label": "VP / Sales Director", "metro_slug": "denver", "metro_label": "Denver", "acv_tier": "$75k-$250k ACV", "split": "60/40 base/variable", "p25_ote_usd": "258000", "p50_ote_usd": "331000", "p75_ote_usd": "414000", "p90_ote_usd": "516000", "healthy_quota_usd": "1800000", "quota_multiple": "5", "anchored_to_live_board": "true", "live_samples": "3172", "live_platforms": "1196", "source_url": "https://salesjobs.now/roles/denver-sales"}];
+const VERTS = [{"slug": "enterprise-ai-saas", "name": "Enterprise AI SaaS", "median_base_usd": 165000, "median_ote_usd": 330000, "split": "50/50 base / variable + equity", "quota_multiple": "4.5x to 5.5x committed ARR", "canonical_url": "https://salesjobs.now/industries/enterprise-ai-saas"}, {"slug": "cybersecurity-saas", "name": "Cybersecurity SaaS", "median_base_usd": 160000, "median_ote_usd": 320000, "split": "50/50 base / variable", "quota_multiple": "4.5x to 5.5x net-new ARR", "canonical_url": "https://salesjobs.now/industries/cybersecurity-saas"}, {"slug": "medical-device", "name": "Medical Device", "median_base_usd": 115000, "median_ote_usd": 245000, "split": "50/50 territory or 70/30 clinical + car allowance", "quota_multiple": "Territory revenue + disposable pull-through", "canonical_url": "https://salesjobs.now/industries/medical-device"}, {"slug": "fintech-payments", "name": "Fintech & Payments", "median_base_usd": 145000, "median_ote_usd": 290000, "split": "50/50 base / variable (SaaS + TPV volume)", "quota_multiple": "4.5x to 5.5x net revenue or TPV margin", "canonical_url": "https://salesjobs.now/industries/fintech-payments"}, {"slug": "cloud-devtools", "name": "Cloud & DevTools", "median_base_usd": 155000, "median_ote_usd": 310000, "split": "50/50 (AE) or 75/25 (SE) + RSU / equity", "quota_multiple": "4.5x to 5.5x committed + consumption ARR", "canonical_url": "https://salesjobs.now/industries/cloud-devtools"}, {"slug": "biotech-pharma", "name": "Biotech & Pharma", "median_base_usd": 140000, "median_ote_usd": 205000, "split": "65/35 to 75/25 high-base + quarterly IC bonus", "quota_multiple": "Territory prescription & formulary growth targets", "canonical_url": "https://salesjobs.now/industries/biotech-pharma"}, {"slug": "vertical-erp-saas", "name": "Vertical ERP SaaS", "median_base_usd": 135000, "median_ote_usd": 270000, "split": "50/50 base / variable", "quota_multiple": "4.5x to 5.0x software ARR + services", "canonical_url": "https://salesjobs.now/industries/vertical-erp-saas"}, {"slug": "commercial-solar", "name": "Commercial Solar", "median_base_usd": 110000, "median_ote_usd": 235000, "split": "50/50 base / project commission (or W-2 draw + $/W)", "quota_multiple": "Annual MW or gross project margin target", "canonical_url": "https://salesjobs.now/industries/commercial-solar"}, {"slug": "freight-logistics", "name": "Freight & Logistics", "median_base_usd": 105000, "median_ote_usd": 220000, "split": "50/50 base / gross-margin commission (uncapped book)", "quota_multiple": "4.5x to 6.0x net revenue or gross profit", "canonical_url": "https://salesjobs.now/industries/freight-logistics"}, {"slug": "industrial-robotics", "name": "Industrial Robotics", "median_base_usd": 135000, "median_ote_usd": 265000, "split": "55/45 (AE) or 70/30 (Sales Engineer)", "quota_multiple": "4.5x to 6.0x capex bookings or RaaS ARR", "canonical_url": "https://salesjobs.now/industries/industrial-robotics"}, {"slug": "govtech-defense", "name": "GovTech & Defense", "median_base_usd": 155000, "median_ote_usd": 310000, "split": "50/50 base / variable (cleared seats add premium)", "quota_multiple": "4.5x to 5.5x federal / SLED ARR", "canonical_url": "https://salesjobs.now/industries/govtech-defense"}, {"slug": "executive-staffing", "name": "Executive Staffing", "median_base_usd": 115000, "median_ote_usd": 245000, "split": "45/55 to 50/50 base / uncapped GP spread & fee share", "quota_multiple": "4.0x to 5.0x gross margin or retained fees", "canonical_url": "https://salesjobs.now/industries/executive-staffing"}];
+const UTM = "utm_source=github&utm_medium=pages&utm_campaign=jan_2027_ote";
+const addUtm = (u) => u + (u.includes("?") ? "&" : "?") + UTM;
+const usd = (n) => "$" + Math.round(Number(n)).toLocaleString("en-US");
+
+const roles = [...new Map(ROWS.map(r => [r.role_slug, r.role_label])).entries()];
+const metros = [...new Map(ROWS.map(r => [r.metro_slug, r.metro_label])).entries()];
+const roleEl = document.getElementById("role");
+const metroEl = document.getElementById("metro");
+const offerEl = document.getElementById("offer");
+
+roles.forEach(([v, l]) => { const o = document.createElement("option"); o.value = v; o.textContent = l; roleEl.appendChild(o); });
+metros.forEach(([v, l]) => { const o = document.createElement("option"); o.value = v; o.textContent = l; metroEl.appendChild(o); });
+roleEl.value = "enterprise-ae";
+metroEl.value = "remote-us";
+
+function render() {
+  const row = ROWS.find(r => r.role_slug === roleEl.value && r.metro_slug === metroEl.value) || ROWS[0];
+  const p25 = Number(row.p25_ote_usd), p50 = Number(row.p50_ote_usd), p75 = Number(row.p75_ote_usd), p90 = Number(row.p90_ote_usd);
+  const quota = Number(row.healthy_quota_usd);
+  const splitParts = (row.split.match(/(\d+)\/(\d+)/) || [null, "50", "50"]);
+  const basePct = Number(splitParts[1]), varPct = Number(splitParts[2]);
+  const offer = Number(offerEl.value);
+  let verdict = "Enter your offer to benchmark percentile";
+  if (offer >= 40000) {
+    if (offer >= p90) verdict = "Top decile (P90+) vs 2027 market";
+    else if (offer >= p75) verdict = "Upper quartile (P75 to P90)";
+    else if (offer >= p50) verdict = "Above market median (P50 to P75)";
+    else if (offer >= p25) verdict = "Below median (P25 to P50)";
+    else verdict = "Below P25 market floor";
+  }
+
+  document.getElementById("kpis").innerHTML = `
+    <div class="kpi"><div class="k">Median OTE (P50)</div><div class="v">${usd(p50)}</div><div class="d">P25 ${usd(p25)} &middot; P75 ${usd(p75)}</div></div>
+    <div class="kpi"><div class="k">Top Decile (P90)</div><div class="v">${usd(p90)}</div><div class="d">${row.acv_tier}</div></div>
+    <div class="kpi"><div class="k">Healthy Annual Quota</div><div class="v">${usd(quota)}</div><div class="d">${row.quota_multiple}x OTE multiple</div></div>
+    <div class="kpi"><div class="k">Live Samples</div><div class="v">${Number(row.live_samples).toLocaleString()}</div><div class="d">${Number(row.live_platforms).toLocaleString()} hiring employers</div></div>
+  `;
+
+  const refOte = offer >= 40000 ? offer : p50;
+  document.getElementById("barBase").style.width = basePct + "%";
+  document.getElementById("barVar").style.width = varPct + "%";
+  document.getElementById("barLegend").innerHTML = `
+    <span>Base (${basePct}%): <strong>${usd(refOte * basePct / 100)}</strong> &middot; Variable (${varPct}%): <strong>${usd(refOte * varPct / 100)}</strong></span>
+    <span><strong>${verdict}</strong></span>
+  `;
+
+  const calcUrl = addUtm(`https://salesjobs.now/tools/sales-ote-calculator?role=${row.role_slug}&metro=${row.metro_slug}`);
+  const hubUrl = addUtm(row.source_url);
+  const remoteUrl = addUtm("https://salesjobs.now/remote-sales-jobs");
+  document.getElementById("actions").innerHTML = `
+    <a class="btn btn-primary" href="${hubUrl}" target="_blank" rel="noopener">Browse Live ${row.role_label} Roles (${row.metro_label})</a>
+    <a class="btn btn-outline" href="${calcUrl}" target="_blank" rel="noopener">Open Full OTE &amp; Ramp Calculator</a>
+    <a class="btn btn-outline" href="${remoteUrl}" target="_blank" rel="noopener">All Remote Sales Openings</a>
+  `;
+}
+
+document.getElementById("verts").innerHTML = VERTS.map(v => `
+  <tr>
+    <td><strong>${v.name}</strong></td>
+    <td class="num">${usd(v.median_base_usd)}</td>
+    <td class="num"><strong>${usd(v.median_ote_usd)}</strong></td>
+    <td>${v.split}</td>
+    <td>${v.quota_multiple}</td>
+    <td><a href="${addUtm(v.canonical_url)}" target="_blank" rel="noopener" style="color:var(--primary);font-weight:600;text-decoration:none;">View roles</a></td>
+  </tr>
+`).join("");
+
+roleEl.addEventListener("change", render);
+metroEl.addEventListener("change", render);
+offerEl.addEventListener("input", render);
+render();
+</script>
+</body>
+</html>
