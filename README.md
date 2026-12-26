@@ -142,3 +142,9 @@ Every posting on SalesJobs.Now is read directly from each employer's own careers
 
 **Citation:**
 SalesJobs.Now. 2027 US Sales Jobs and Posted OTE Compensation Benchmarks. Data as of 2026-12-25. https://salesjobs.now/pay
+
+## Live Q1 2027 US & Europe B2B Sales Roles + Claude/Perplexity MCP
+
+- **140 Curated Live US, UK, Germany, Netherlands, France, Spain & Ireland B2B Sales Roles:** [Markdown Index](europe-us-b2b-sales-jobs.md) | [Interactive Web Explorer](https://founden-bot.github.io/us-sales-jobs-ote-dataset-2027/europe-us-b2b-sales-jobs.html) | [JSON](data/us-europe-b2b-sales-jobs.json) | [CSV](data/us-europe-b2b-sales-jobs.csv)
+- **Zero-Auth Remote MCP Server for Claude, Perplexity & Cursor (`https://salesjobs.now/api/mcp`):** [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=SalesJobs.Now&connectorUrl=https%3A%2F%2Fsalesjobs.now%2Fapi%2Fmcp)
+- **Employer Hiring Plans (Q1 2027 recurring monthly plans, $249/mo Growth, $499/mo Scale):** [https://salesjobs.now/partners#plans](https://salesjobs.now/partners#plans?utm_source=github&utm_medium=readme&utm_campaign=q1_2027_us_eu)
