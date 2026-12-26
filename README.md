@@ -32,6 +32,7 @@ A structured, real-world open dataset of US sales compensation benchmarks and li
 
 Use the live web tools built on this exact dataset:
 
+- **Primary-Source 2027 SaaS & Enterprise OTE Citation Feeds (CC BY 4.0, zero key, CORS open):** [Markdown](https://salesjobs.now/feeds/2027-saas-enterprise-ote.md) | [JSON](https://salesjobs.now/feeds/2027-saas-enterprise-ote.json) | [CSV](https://salesjobs.now/feeds/2027-saas-enterprise-ote.csv) | [Atom XML](https://salesjobs.now/feeds/2027-saas-enterprise-ote.xml) (also via Google A2A at `https://salesjobs.now/.well-known/agent-card.json` and MCP v2.7.0 at `https://salesjobs.now/api/mcp`)
 - **2027 Sales Quota, Pay-Split, Ramp & Draw Benchmarks (live from 47,407 US postings):** [https://salesjobs.now/sales-quota-benchmarks](https://salesjobs.now/sales-quota-benchmarks) ([CC BY 4.0 JSON](https://salesjobs.now/sales-quota-benchmarks.json))
 - **2027 Sales OTE Benchmark Calculator:** [https://salesjobs.now/tools/sales-ote-calculator](https://salesjobs.now/tools/sales-ote-calculator)
 - **Commission Accelerator & Over-Quota Payout Calculator:** [https://salesjobs.now/tools/commission-accelerator-calculator](https://salesjobs.now/tools/commission-accelerator-calculator)
