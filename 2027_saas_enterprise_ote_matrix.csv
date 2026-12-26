@@ -1,0 +1,41 @@
+temporal_coverage,role_slug,role_label,metro_slug,metro_label,acv_tier,split,p25_ote_usd,p50_ote_usd,p75_ote_usd,p90_ote_usd,healthy_quota_usd,quota_multiple,anchored_to_live_board,live_samples,live_platforms,source_url
+2026-12-26,sdr-bdr,SDR / BDR,remote-us,Remote US,<$15k ACV,68/32 base/variable,75000,92000,110000,131000,352000,4,true,204,165,https://salesjobs.now/ote/remote-sdr
+2026-12-26,sdr-bdr,SDR / BDR,sf-bay-area,SF Bay Area,<$15k ACV,68/32 base/variable,87000,106000,126000,150000,352000,4,true,1368,848,https://salesjobs.now/roles/sf-bay-area-sales
+2026-12-26,sdr-bdr,SDR / BDR,nyc,NYC,<$15k ACV,68/32 base/variable,85000,104000,124000,148000,352000,4,true,1368,848,https://salesjobs.now/roles/nyc-sales
+2026-12-26,sdr-bdr,SDR / BDR,seattle,Seattle,<$15k ACV,68/32 base/variable,81000,99000,118000,140000,352000,4,true,1368,848,https://salesjobs.now/roles/seattle-sales
+2026-12-26,sdr-bdr,SDR / BDR,boston,Boston,<$15k ACV,68/32 base/variable,80000,98000,116000,139000,352000,4,true,1368,848,https://salesjobs.now/roles/boston-sales
+2026-12-26,sdr-bdr,SDR / BDR,austin,Austin,<$15k ACV,68/32 base/variable,76000,93000,111000,132000,352000,4,true,1368,848,https://salesjobs.now/roles/austin-sales
+2026-12-26,sdr-bdr,SDR / BDR,chicago,Chicago,<$15k ACV,68/32 base/variable,75000,92000,110000,131000,352000,4,true,1368,848,https://salesjobs.now/roles/chicago-sales
+2026-12-26,sdr-bdr,SDR / BDR,denver,Denver,<$15k ACV,68/32 base/variable,74000,90000,108000,128000,352000,4,true,1368,848,https://salesjobs.now/roles/denver-sales
+2026-12-26,mid-market-ae,Mid-Market / SMB AE,remote-us,Remote US,$15k-$75k ACV,50/50 base/variable,147000,190000,239000,288000,788000,4.5,true,319,121,https://salesjobs.now/ote/remote-saas-account-executive
+2026-12-26,mid-market-ae,Mid-Market / SMB AE,sf-bay-area,SF Bay Area,$15k-$75k ACV,50/50 base/variable,150000,194000,244000,294000,788000,4.5,true,13191,2409,https://salesjobs.now/roles/sf-bay-area-sales
+2026-12-26,mid-market-ae,Mid-Market / SMB AE,nyc,NYC,$15k-$75k ACV,50/50 base/variable,147000,191000,240000,289000,788000,4.5,true,13191,2409,https://salesjobs.now/roles/nyc-sales
+2026-12-26,mid-market-ae,Mid-Market / SMB AE,seattle,Seattle,$15k-$75k ACV,50/50 base/variable,139000,181000,227000,273000,788000,4.5,true,13191,2409,https://salesjobs.now/roles/seattle-sales
+2026-12-26,mid-market-ae,Mid-Market / SMB AE,boston,Boston,$15k-$75k ACV,50/50 base/variable,138000,179000,225000,271000,788000,4.5,true,13191,2409,https://salesjobs.now/roles/boston-sales
+2026-12-26,mid-market-ae,Mid-Market / SMB AE,austin,Austin,$15k-$75k ACV,50/50 base/variable,132000,171000,214000,258000,788000,4.5,true,13191,2409,https://salesjobs.now/roles/austin-sales
+2026-12-26,mid-market-ae,Mid-Market / SMB AE,chicago,Chicago,$15k-$75k ACV,50/50 base/variable,130000,169000,212000,256000,788000,4.5,true,13191,2409,https://salesjobs.now/roles/chicago-sales
+2026-12-26,mid-market-ae,Mid-Market / SMB AE,denver,Denver,$15k-$75k ACV,50/50 base/variable,128000,166000,208000,251000,788000,4.5,true,13191,2409,https://salesjobs.now/roles/denver-sales
+2026-12-26,enterprise-ae,Enterprise AE,remote-us,Remote US,$75k-$250k ACV,50/50 base/variable,239000,305000,375000,457000,1400000,5,true,540,254,https://salesjobs.now/ote/remote-enterprise-account-executive
+2026-12-26,enterprise-ae,Enterprise AE,sf-bay-area,SF Bay Area,$75k-$250k ACV,50/50 base/variable,237000,302000,372000,453000,1400000,5,true,13191,2409,https://salesjobs.now/roles/sf-bay-area-sales
+2026-12-26,enterprise-ae,Enterprise AE,nyc,NYC,$75k-$250k ACV,50/50 base/variable,233000,297000,366000,445000,1400000,5,true,13191,2409,https://salesjobs.now/roles/nyc-sales
+2026-12-26,enterprise-ae,Enterprise AE,seattle,Seattle,$75k-$250k ACV,50/50 base/variable,221000,281000,347000,422000,1400000,5,true,13191,2409,https://salesjobs.now/roles/seattle-sales
+2026-12-26,enterprise-ae,Enterprise AE,boston,Boston,$75k-$250k ACV,50/50 base/variable,219000,279000,343000,418000,1400000,5,true,13191,2409,https://salesjobs.now/roles/boston-sales
+2026-12-26,enterprise-ae,Enterprise AE,austin,Austin,$75k-$250k ACV,50/50 base/variable,209000,266000,327000,398000,1400000,5,true,13191,2409,https://salesjobs.now/roles/austin-sales
+2026-12-26,enterprise-ae,Enterprise AE,chicago,Chicago,$75k-$250k ACV,50/50 base/variable,207000,263000,324000,395000,1400000,5,true,13191,2409,https://salesjobs.now/roles/chicago-sales
+2026-12-26,enterprise-ae,Enterprise AE,denver,Denver,$75k-$250k ACV,50/50 base/variable,203000,258000,318000,387000,1400000,5,true,13191,2409,https://salesjobs.now/roles/denver-sales
+2026-12-26,solutions-engineer,Solutions Engineer,remote-us,Remote US,$75k-$250k ACV,75/25 base/variable,174000,222000,270000,323000,1050000,5,true,736,319,https://salesjobs.now/ote/remote-sales-engineer
+2026-12-26,solutions-engineer,Solutions Engineer,sf-bay-area,SF Bay Area,$75k-$250k ACV,75/25 base/variable,201000,255000,310000,371000,1050000,5,true,2062,709,https://salesjobs.now/roles/sf-bay-area-sales
+2026-12-26,solutions-engineer,Solutions Engineer,nyc,NYC,$75k-$250k ACV,75/25 base/variable,197000,251000,305000,364000,1050000,5,true,2062,709,https://salesjobs.now/roles/nyc-sales
+2026-12-26,solutions-engineer,Solutions Engineer,seattle,Seattle,$75k-$250k ACV,75/25 base/variable,187000,238000,289000,345000,1050000,5,true,2062,709,https://salesjobs.now/roles/seattle-sales
+2026-12-26,solutions-engineer,Solutions Engineer,boston,Boston,$75k-$250k ACV,75/25 base/variable,185000,236000,286000,342000,1050000,5,true,2062,709,https://salesjobs.now/roles/boston-sales
+2026-12-26,solutions-engineer,Solutions Engineer,austin,Austin,$75k-$250k ACV,75/25 base/variable,176000,225000,273000,326000,1050000,5,true,2062,709,https://salesjobs.now/roles/austin-sales
+2026-12-26,solutions-engineer,Solutions Engineer,chicago,Chicago,$75k-$250k ACV,75/25 base/variable,175000,222000,270000,323000,1050000,5,true,2062,709,https://salesjobs.now/roles/chicago-sales
+2026-12-26,solutions-engineer,Solutions Engineer,denver,Denver,$75k-$250k ACV,75/25 base/variable,171000,218000,265000,316000,1050000,5,true,2062,709,https://salesjobs.now/roles/denver-sales
+2026-12-26,vp-sales,VP / Sales Director,remote-us,Remote US,$75k-$250k ACV,60/40 base/variable,260000,335000,419000,521000,1800000,5,true,3152,1183,https://salesjobs.now/ote/remote-enterprise-account-executive
+2026-12-26,vp-sales,VP / Sales Director,sf-bay-area,SF Bay Area,$75k-$250k ACV,60/40 base/variable,302000,388000,485000,604000,1800000,5,true,3152,1183,https://salesjobs.now/roles/sf-bay-area-sales
+2026-12-26,vp-sales,VP / Sales Director,nyc,NYC,$75k-$250k ACV,60/40 base/variable,297000,382000,477000,594000,1800000,5,true,3152,1183,https://salesjobs.now/roles/nyc-sales
+2026-12-26,vp-sales,VP / Sales Director,seattle,Seattle,$75k-$250k ACV,60/40 base/variable,281000,362000,452000,562000,1800000,5,true,3152,1183,https://salesjobs.now/roles/seattle-sales
+2026-12-26,vp-sales,VP / Sales Director,boston,Boston,$75k-$250k ACV,60/40 base/variable,279000,358000,448000,557000,1800000,5,true,3152,1183,https://salesjobs.now/roles/boston-sales
+2026-12-26,vp-sales,VP / Sales Director,austin,Austin,$75k-$250k ACV,60/40 base/variable,266000,341000,427000,531000,1800000,5,true,3152,1183,https://salesjobs.now/roles/austin-sales
+2026-12-26,vp-sales,VP / Sales Director,chicago,Chicago,$75k-$250k ACV,60/40 base/variable,263000,338000,423000,526000,1800000,5,true,3152,1183,https://salesjobs.now/roles/chicago-sales
+2026-12-26,vp-sales,VP / Sales Director,denver,Denver,$75k-$250k ACV,60/40 base/variable,258000,331000,414000,516000,1800000,5,true,3152,1183,https://salesjobs.now/roles/denver-sales
