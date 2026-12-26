@@ -115,6 +115,18 @@ print(pay[["role_category", "median_usd_per_year", "typical_low_usd_per_year", "
 print("Remote share in sample:", round(jobs["is_remote"].mean() * 100, 1), "%")
 ```
 
+## Live Role & Pay Hubs (Jan 1 Quota-Reset Hiring Wave)
+
+Browse live, employer-posted US and remote sales openings updated every 16 hours alongside each role's posted OTE bands:
+
+- **All Remote Sales Jobs (US & Global):** [https://salesjobs.now/remote-sales-jobs](https://salesjobs.now/remote-sales-jobs)
+- **Enterprise & SaaS Account Executive:** [Enterprise SaaS AE roles](https://salesjobs.now/roles/enterprise-saas-ae) | [Enterprise AE OTE](https://salesjobs.now/ote/enterprise-account-executive) | [Remote SaaS AE OTE](https://salesjobs.now/ote/remote-saas-account-executive)
+- **Medical Device & MedTech Sales:** [Live MedTech roles](https://salesjobs.now/roles/medical-device-sales) | [2027 MedTech OTE](https://salesjobs.now/ote/medical-device-sales)
+- **SDR / BDR (Remote & Entry-Level):** [Live US SDR/BDR roles](https://salesjobs.now/roles/sdr-bdr) | [Remote SDR OTE](https://salesjobs.now/ote/remote-sdr) | [Career Switcher Hub](https://salesjobs.now/remote-sdr-career-switcher)
+- **Solutions / Sales Engineer:** [Live SE roles](https://salesjobs.now/roles/solutions-engineer) | [2027 SE OTE](https://salesjobs.now/ote/sales-engineer)
+- **2027 Quota, Split, Ramp & Draw Benchmarks:** [Interactive report](https://salesjobs.now/sales-quota-benchmarks) | [CC BY 4.0 JSON](https://salesjobs.now/sales-quota-benchmarks.json) | [OTE Calculator](https://salesjobs.now/tools/sales-ote-calculator)
+- **Official MCP Registry (`now.salesjobs/mcp` v2.6.0):** [Registry record](https://registry.modelcontextprotocol.io/v0.1/servers/now.salesjobs%2Fmcp/versions) | Endpoint: `https://salesjobs.now/api/mcp`
+
 ## Methodology & Attribution
 
 Every posting on SalesJobs.Now is read directly from each employer's own careers system every 16 hours, with closed roles removed automatically on the next pass. Posted hourly, weekly, or monthly rates are normalized to a full-time annual figure (2,080 hours, 52 weeks, or 12 months). Category typical bands span the 25th percentile of posted midpoints to the 90th percentile of posted ceilings, and categories with fewer than 3 reporting employers are excluded rather than estimated.
