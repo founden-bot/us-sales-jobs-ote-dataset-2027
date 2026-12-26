@@ -1,4 +1,10 @@
 ---
+
+![2027 US B2B & Remote Sales OTE Benchmarks](https://raw.githubusercontent.com/founden-bot/us-sales-jobs-ote-dataset-2027/main/assets/2027-us-b2b-remote-sales-ote-benchmarks.png)
+
+> **Download the 6-slide Q1 2027 Playbook (PDF, CC BY 4.0):** [2027 US B2B & Remote Sales OTE, Quota & Hiring Playbook (PDF)](https://github.com/founden-bot/us-sales-jobs-ote-dataset-2027/blob/main/assets/2027-us-b2b-sales-ote-quota-playbook.pdf)
+> **Browse live remote openings & partner boards:** [Remote Sales Jobs](https://salesjobs.now/remote-sales-jobs?utm_source=github&utm_medium=readme&utm_campaign=q1_2027_playbook) | [Quota & Split Benchmarks](https://salesjobs.now/sales-quota-benchmarks?utm_source=github&utm_medium=readme&utm_campaign=q1_2027_playbook) | [Interactive OTE Calculator](https://salesjobs.now/tools/sales-ote-calculator?utm_source=github&utm_medium=readme&utm_campaign=q1_2027_playbook) | [Sales Job Search Tools](https://salesjobs.now/sales-job-search-tools?utm_source=github&utm_medium=readme&utm_campaign=q1_2027_playbook)
+
 license: cc-by-4.0
 task_categories:
 - tabular-classification
