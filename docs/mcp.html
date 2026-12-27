@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SalesJobs.Now Free Zero-Auth MCP Server &amp; Open Sales Jobs API (Claude, Perplexity, Cursor)</title>
+<meta name="description" content="Connect the free zero-auth Streamable HTTP MCP server at https://salesjobs.now/api/mcp to Claude, Cursor, Windsurf, or Perplexity to search 171,752 live US and European B2B sales jobs and 2027 OTE benchmarks.">
+<style>
+  :root { --bg:#ffffff; --surface:#f8f9fa; --border:#e2e8f0; --ink:#111827; --muted:#4b5563; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--ink); line-height:1.55; }
+  .wrap { max-width:860px; margin:0 auto; padding:24px 16px 48px; }
+  h1 { font-size:clamp(1.5rem,4vw,2rem); line-height:1.2; margin:0 0 10px; }
+  h2 { font-size:1.15rem; margin:26px 0 10px; }
+  p { margin:0 0 14px; color:var(--muted); max-width:72ch; }
+  .nav { display:flex; flex-wrap:wrap; gap:8px; margin:16px 0 24px; }
+  .btn { display:inline-block; padding:10px 15px; border-radius:10px; border:1px solid var(--border); background:var(--bg); color:var(--ink); text-decoration:none; font-size:0.9rem; font-weight:600; }
+  .btn.primary { background:var(--ink); color:#ffffff; border-color:var(--ink); }
+  .card { background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:16px; margin:14px 0; }
+  pre { overflow-x:auto; background:#ffffff; border:1px solid var(--border); border-radius:8px; padding:12px; font-size:0.84rem; margin:8px 0 0; }
+  code { font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:0.88em; }
+  ul { margin:8px 0 14px; padding-left:20px; color:var(--muted); }
+  footer { margin-top:32px; padding-top:16px; border-top:1px solid var(--border); font-size:0.85rem; color:var(--muted); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>SalesJobs.Now Free Zero-Auth MCP Server &amp; Open API</h1>
+  <p>Query 171,752 live US and European B2B sales openings (Enterprise AE, Mid-Market AE, SDR/BDR, Account Manager, Sales Engineer) and 2027 employer-posted OTE and quota benchmarks straight from Claude, Cursor, Windsurf, or any HTTP client. No API key, no signup, CORS enabled.</p>
+  <div class="nav">
+    <a class="btn primary" href="https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=SalesJobs.Now&connectorUrl=https%3A%2F%2Fsalesjobs.now%2Fapi%2Fmcp" rel="noopener">Add to Claude (1-click)</a>
+    <a class="btn" href="./europe-us-b2b-sales-jobs.html">US &amp; Europe Live B2B Roles</a>
+    <a class="btn" href="./">2027 OTE &amp; Quota Explorer</a>
+    <a class="btn" href="./employers.html">Q1 Employer Plans ($249/$499 mo)</a>
+  </div>
+
+  <div class="card">
+    <strong>Discovery Endpoints (all live HTTP 200)</strong>
+    <ul>
+      <li>Streamable HTTP MCP endpoint: <code>https://salesjobs.now/api/mcp</code></li>
+      <li>MCP manifest: <a href="https://salesjobs.now/.well-known/mcp.json">https://salesjobs.now/.well-known/mcp.json</a></li>
+      <li>Open REST API: <a href="https://salesjobs.now/api/v1/jobs?q=Account+Executive&amp;remote=true&amp;limit=10">https://salesjobs.now/api/v1/jobs</a></li>
+      <li>OpenAPI 3.1 spec: <a href="https://salesjobs.now/openapi.json">https://salesjobs.now/openapi.json</a></li>
+      <li>CC BY 4.0 Pay &amp; Role JSON feeds: <a href="https://salesjobs.now/pay.json">pay.json</a> | <a href="https://salesjobs.now/roles.json">roles.json</a> | <a href="https://salesjobs.now/llms.txt">llms.txt</a></li>
+    </ul>
+  </div>
+
+  <h2>1. Claude Code CLI</h2>
+  <pre>claude mcp add --transport http salesjobs-now https://salesjobs.now/api/mcp</pre>
+
+  <h2>2. Claude Desktop / Cursor / Windsurf JSON</h2>
+  <pre>{
+  "mcpServers": {
+    "salesjobs-now": {
+      "url": "https://salesjobs.now/api/mcp"
+    }
+  }
+}</pre>
+
+  <h2>3. Direct REST Examples (US &amp; Europe)</h2>
+  <pre># Remote Enterprise Account Executive roles with posted OTE
+curl -s "https://salesjobs.now/api/v1/jobs?q=Enterprise+Account+Executive&amp;remote=true&amp;limit=10"
+
+# Account Executive roles in Germany, UK, or Netherlands
+curl -s "https://salesjobs.now/api/v1/jobs?q=Account+Executive+Germany&amp;limit=10"
+curl -s "https://salesjobs.now/api/v1/jobs?q=Account+Executive+United+Kingdom&amp;limit=10"
+curl -s "https://salesjobs.now/api/v1/jobs?q=Account+Executive+Netherlands&amp;limit=10"
+
+# Employer-posted 2027 pay medians and typical bands
+curl -s "https://salesjobs.now/pay.json"</pre>
+
+  <h2>4. Browse Live on SalesJobs.Now</h2>
+  <ul>
+    <li><a href="https://salesjobs.now/remote-sales-jobs?utm_source=github&amp;utm_medium=mcp_page">Remote Sales Jobs (US &amp; Global)</a></li>
+    <li><a href="https://salesjobs.now/sales-jobs-in-europe?utm_source=github&amp;utm_medium=mcp_page">Sales Jobs in Europe (UK, Germany, Netherlands, France, Spain, Ireland)</a></li>
+    <li><a href="https://salesjobs.now/sales-quota-benchmarks?utm_source=github&amp;utm_medium=mcp_page">2027 US Sales Quota &amp; Ramp Benchmarks</a></li>
+    <li><a href="https://salesjobs.now/partners#plans?utm_source=github&amp;utm_medium=mcp_page">Employer Hiring Plans ($249/mo Growth, $499/mo Scale, cancel anytime)</a></li>
+  </ul>
+
+  <footer>
+    Official MCP version 2.7.0 operated by <a href="https://salesjobs.now/?utm_source=github&amp;utm_medium=mcp_page">SalesJobs.Now</a>.
+  </footer>
+</div>
+</body>
+</html>
