@@ -1,13 +1,4 @@
 ---
-
-![2027 US B2B & Remote Sales OTE Benchmarks](https://raw.githubusercontent.com/founden-bot/us-sales-jobs-ote-dataset-2027/main/assets/2027-us-b2b-remote-sales-ote-benchmarks.png)
-
-> **Interactive 2027 Sales OTE & Quota Explorer (Live Web App):** [founden-bot.github.io/us-sales-jobs-ote-dataset-2027](https://founden-bot.github.io/us-sales-jobs-ote-dataset-2027/)
-> **Download the 6-slide Q1 2027 Playbook (PDF, CC BY 4.0):** [2027 US B2B & Remote Sales OTE, Quota & Hiring Playbook (PDF)](https://github.com/founden-bot/us-sales-jobs-ote-dataset-2027/blob/main/assets/2027-us-b2b-sales-ote-quota-playbook.pdf)
-> **Browse live remote openings & partner boards:** [Remote Sales Jobs](https://salesjobs.now/remote-sales-jobs?utm_source=github&utm_medium=readme&utm_campaign=q1_2027_playbook) | [Quota & Split Benchmarks](https://salesjobs.now/sales-quota-benchmarks?utm_source=github&utm_medium=readme&utm_campaign=q1_2027_playbook) | [Interactive OTE Calculator](https://salesjobs.now/tools/sales-ote-calculator?utm_source=github&utm_medium=readme&utm_campaign=q1_2027_playbook) | [Sales Job Search Tools](https://salesjobs.now/sales-job-search-tools?utm_source=github&utm_medium=readme&utm_campaign=q1_2027_playbook)
-> **Deep-Dive Guides (DEV.to):** [2027 Remote Sales Engineer & Solutions Architect OTE Benchmarks ($176K Median, 1,079 Open Roles)](https://dev.to/salesjobsnow/2027-remote-sales-engineer-solutions-architect-ote-benchmarks-176k-median-7525-split-across-1no4) | [2027 Highest-Paying B2B SaaS Sales Verticals: Enterprise AI ($330K), Cybersecurity ($320K), Cloud & DevTools ($310K)](https://dev.to/salesjobsnow/2027-highest-paying-b2b-saas-sales-verticals-enterprise-ai-330k-ote-cybersecurity-320k-328j)
-
-
 license: cc-by-4.0
 task_categories:
 - tabular-classification
@@ -29,6 +20,15 @@ size_categories:
 ---
 
 # 2027 US Sales Jobs & Posted OTE Compensation Benchmarks
+
+**Remote US openings** · [SDR & BDR](https://founden-bot.github.io/us-sales-jobs-ote-dataset-2027/europe-us-b2b-sales-jobs.html?country=US&role=sdr) · [Account executive](https://founden-bot.github.io/us-sales-jobs-ote-dataset-2027/europe-us-b2b-sales-jobs.html?country=US&role=ae) · [Enterprise AE](https://founden-bot.github.io/us-sales-jobs-ote-dataset-2027/europe-us-b2b-sales-jobs.html?country=US&role=enterprise) · [Sales engineer](https://founden-bot.github.io/us-sales-jobs-ote-dataset-2027/europe-us-b2b-sales-jobs.html?country=US&role=se) · [European markets](europe-us-b2b-sales-jobs.md)
+
+![2027 US B2B & Remote Sales OTE Benchmarks](https://raw.githubusercontent.com/founden-bot/us-sales-jobs-ote-dataset-2027/main/assets/2027-us-b2b-remote-sales-ote-benchmarks.png)
+
+> **Interactive 2027 Sales OTE & Quota Explorer (Live Web App):** [founden-bot.github.io/us-sales-jobs-ote-dataset-2027](https://founden-bot.github.io/us-sales-jobs-ote-dataset-2027/)
+> **Download the 6-slide Q1 2027 Playbook (PDF, CC BY 4.0):** [2027 US B2B & Remote Sales OTE, Quota & Hiring Playbook (PDF)](https://github.com/founden-bot/us-sales-jobs-ote-dataset-2027/blob/main/assets/2027-us-b2b-sales-ote-quota-playbook.pdf)
+> **Browse live remote openings & partner boards:** [Remote Sales Jobs](https://salesjobs.now/remote-sales-jobs?utm_source=github&utm_medium=readme&utm_campaign=q1_2027_playbook) | [Quota & Split Benchmarks](https://salesjobs.now/sales-quota-benchmarks?utm_source=github&utm_medium=readme&utm_campaign=q1_2027_playbook) | [Interactive OTE Calculator](https://salesjobs.now/tools/sales-ote-calculator?utm_source=github&utm_medium=readme&utm_campaign=q1_2027_playbook) | [Sales Job Search Tools](https://salesjobs.now/sales-job-search-tools?utm_source=github&utm_medium=readme&utm_campaign=q1_2027_playbook)
+> **Deep-Dive Guides (DEV.to):** [2027 Remote Sales Engineer & Solutions Architect OTE Benchmarks ($176K Median, 1,079 Open Roles)](https://dev.to/salesjobsnow/2027-remote-sales-engineer-solutions-architect-ote-benchmarks-176k-median-7525-split-across-1no4) | [2027 Highest-Paying B2B SaaS Sales Verticals: Enterprise AI ($330K), Cybersecurity ($320K), Cloud & DevTools ($310K)](https://dev.to/salesjobsnow/2027-highest-paying-b2b-saas-sales-verticals-enterprise-ai-330k-ote-cybersecurity-320k-328j)
 
 A structured, real-world open dataset of US sales compensation benchmarks and live open sales postings compiled directly from employer career systems by [SalesJobs.Now](https://salesjobs.now).
 
@@ -143,8 +143,8 @@ Every posting on SalesJobs.Now is read directly from each employer's own careers
 **Citation:**
 SalesJobs.Now. 2027 US Sales Jobs and Posted OTE Compensation Benchmarks. Data as of 2026-12-25. https://salesjobs.now/pay
 
-## Live Q1 2027 US & Europe B2B Sales Roles + Claude/Perplexity MCP
+## Remote sales jobs in the US and Europe
 
-- **140 Curated Live US, UK, Germany, Netherlands, France, Spain & Ireland B2B Sales Roles:** [Markdown Index](europe-us-b2b-sales-jobs.md) | [Interactive Web Explorer](https://founden-bot.github.io/us-sales-jobs-ote-dataset-2027/europe-us-b2b-sales-jobs.html) | [JSON](data/us-europe-b2b-sales-jobs.json) | [CSV](data/us-europe-b2b-sales-jobs.csv)
+- [Search remote jobs by country and role](https://founden-bot.github.io/us-sales-jobs-ote-dataset-2027/europe-us-b2b-sales-jobs.html) or [browse the country index](europe-us-b2b-sales-jobs.md). The [CSV](data/us-europe-b2b-sales-jobs.csv) and [JSON](data/us-europe-b2b-sales-jobs.json) are historical samples from 2026-12-28.
 - **Zero-Auth Remote MCP Server for Claude, Perplexity & Cursor (`https://salesjobs.now/api/mcp`, [setup guide](https://founden-bot.github.io/us-sales-jobs-ote-dataset-2027/mcp.html)):** [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=SalesJobs.Now&connectorUrl=https%3A%2F%2Fsalesjobs.now%2Fapi%2Fmcp)
-- **Employer Hiring Plans (Q1 2027 recurring monthly plans, $249/mo Growth, $499/mo Scale):** [https://salesjobs.now/partners#plans](https://salesjobs.now/partners#plans?utm_source=github&utm_medium=readme&utm_campaign=q1_2027_us_eu) | [Q1 2027 B2B Sales Employer Hiring & OTE Guide](https://founden-bot.github.io/us-sales-jobs-ote-dataset-2027/employers.html)
+- **Employer Hiring Plans (Q1 2027 recurring monthly plans, $249/mo Growth, $499/mo Scale):** [https://salesjobs.now/partners#plans](https://salesjobs.now/partners?utm_source=github&utm_medium=readme&utm_campaign=q1_2027_us_eu#plans) | [Q1 2027 B2B Sales Employer Hiring & OTE Guide](https://founden-bot.github.io/us-sales-jobs-ote-dataset-2027/employers.html)
