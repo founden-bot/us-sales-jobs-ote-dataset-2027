@@ -12,6 +12,12 @@
 | France | [SDR & BDR](https://founden-bot.github.io/us-sales-jobs-ote-dataset-2027/europe-us-b2b-sales-jobs.html?country=FR&role=sdr) | [Account executive](https://founden-bot.github.io/us-sales-jobs-ote-dataset-2027/europe-us-b2b-sales-jobs.html?country=FR&role=ae) | [Enterprise AE](https://founden-bot.github.io/us-sales-jobs-ote-dataset-2027/europe-us-b2b-sales-jobs.html?country=FR&role=enterprise) | [Sales engineer](https://founden-bot.github.io/us-sales-jobs-ote-dataset-2027/europe-us-b2b-sales-jobs.html?country=FR&role=se) |
 | Spain | [SDR & BDR](https://founden-bot.github.io/us-sales-jobs-ote-dataset-2027/europe-us-b2b-sales-jobs.html?country=ES&role=sdr) | [Account executive](https://founden-bot.github.io/us-sales-jobs-ote-dataset-2027/europe-us-b2b-sales-jobs.html?country=ES&role=ae) | [Enterprise AE](https://founden-bot.github.io/us-sales-jobs-ote-dataset-2027/europe-us-b2b-sales-jobs.html?country=ES&role=enterprise) | [Sales engineer](https://founden-bot.github.io/us-sales-jobs-ote-dataset-2027/europe-us-b2b-sales-jobs.html?country=ES&role=se) |
 
+## Follow jobs without email
+
+Paste a US remote feed link into your RSS reader. For other countries, open the search above and choose **Follow by RSS**. The feeds cover each role category, including all levels of account executive.
+
+[SDR & BDR](https://salesjobs.now/feeds/rss.xml?source=github-rss&country=US&roles=sales-development&workplace=remote) · [Account executive](https://salesjobs.now/feeds/rss.xml?source=github-rss&country=US&roles=account-executive&workplace=remote) · [Sales engineer](https://salesjobs.now/feeds/rss.xml?source=github-rss&country=US&roles=sales-engineering&workplace=remote)
+
 ## How to read the listings
 
 Each search asks SalesJobs.Now for the latest remote jobs open to people in that country. The enterprise search narrows the account executive category to postings that mention enterprise. The listing gives the employer’s own requirements. A pay range marked “typical” estimates pay from other jobs at that company. On-target earnings (OTE) include commission for hitting quota.

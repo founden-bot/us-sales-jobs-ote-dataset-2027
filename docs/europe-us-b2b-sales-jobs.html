@@ -27,6 +27,8 @@ button:hover,.job:hover{background:var(--wash);border-color:#aaa}button[aria-pre
 .results-enter{animation:appear .18s ease-out}@keyframes appear{from{opacity:0;transform:translateY(3px)}}@media(prefers-reduced-motion:reduce){.results-enter{animation:none}}
 footer{border-top:1px solid var(--line);margin-block:26px;padding-block:22px} [hidden]{display:none!important}
 @media(max-width:540px){header{padding-block:13px;font-size:.82rem;gap:6px}.brand{font-size:.93rem;gap:6px}.brand img{width:26px;height:26px}h1{margin-top:24px}button{padding-inline:11px;font-size:.84rem}.row{align-items:flex-start;flex-direction:column;gap:10px}.primary{width:100%}.job{padding:13px;gap:9px}.mark{width:32px;height:32px;font-size:.77rem}.info strong{font-size:1rem}.arrow{display:none}.actions{gap:14px}}
+details{margin:0 0 15px;font-size:.9rem}summary{cursor:pointer;width:fit-content;text-decoration:underline;text-underline-offset:.2em}
+details p{margin:10px 0}.rss-link{display:block;overflow-wrap:anywhere;padding:10px 12px;background:var(--wash);border-radius:10px;font-size:.84rem;margin:10px 0;user-select:all}
 </style>
 </head>
 <body>
@@ -40,6 +42,13 @@ footer{border-top:1px solid var(--line);margin-block:26px;padding-block:22px} [h
 </div>
 <div class="row"><p id="summary" role="status" aria-live="polite"></p><a id="more" class="primary" href="https://salesjobs.now/?work=sales-development&amp;remote=1&amp;sort=recent&amp;country=US&amp;src=github&amp;utm_source=github&amp;utm_medium=pages&amp;utm_campaign=q1_2027_us_eu&amp;utm_content=us_sdr#live-roles">See all US remote SDR jobs</a></div>
 <noscript><p>Browse the <a href="https://github.com/founden-bot/us-sales-jobs-ote-dataset-2027/blob/main/europe-us-b2b-sales-jobs.md">job searches by country and role</a>.</p></noscript>
+<details id="feeds" hidden>
+<summary id="feedLabel">Follow by RSS</summary>
+<p>Paste this address into your feed reader to follow new openings without signing up for emails.</p>
+<a id="rss" class="rss-link"></a>
+<button id="copy" type="button">Copy feed link</button>
+<span id="copied" role="status"></span>
+</details>
 <section id="results" aria-label="Recent openings"></section>
 <div class="actions">
 <button type="button" class="link" hidden id="reset">Reset</button>
@@ -107,6 +116,21 @@ async function show(){
  const {signal}=controller;
  const {country,role}=selection(),[label,kind,q]=roles[role];
  const search=searches[country][role];
+ const feed=new URL('/feeds/rss.xml',origin);
+ feed.search=new URLSearchParams({source:'github-rss',country,roles:kind,workplace:'remote'});
+ $('rss').href=feed.href;
+ $('rss').textContent=feed.href;
+ $('copied').textContent='';
+ // This feed supports a whole role in a market. The enterprise search also has a text filter.
+ $('feeds').hidden=Boolean(q);
+ if(q)$('feeds').open=false;
+ $('feedLabel').textContent='Follow by RSS · '+label+' · '+places[country];
+ document.querySelector('link[rel=alternate]')?.remove();
+ if(!q){
+  const hint=document.createElement('link');
+  Object.assign(hint,{rel:'alternate',type:'application/rss+xml',href:feed.href,title:label+' · '+places[country]});
+  document.head.append(hint);
+ }
  for(const [group,value] of [['places',country],['roles',role]]){
   for(const b of $(group).children)b.setAttribute('aria-pressed',String(b.value===value));
  }
@@ -152,6 +176,17 @@ buttons('places',places,'country');buttons('roles',roles,'role');
 $('filters').hidden=false;
 $('reset').onclick=()=>choose({country:'US',role:'sdr'});
 $('again').onclick=show;
+$('copy').onclick=async()=>{
+ const url=$('rss').href;
+ try{
+  await navigator.clipboard.writeText(url);
+  if(url===$('rss').href)$('copied').textContent='Link copied.';
+ }catch{
+  if(url!==$('rss').href)return;
+  getSelection()?.selectAllChildren($('rss'));
+  $('copied').textContent='Select Copy to save this link.';
+ }
+};
 addEventListener('popstate',show);show();
 </script>
 </body>
