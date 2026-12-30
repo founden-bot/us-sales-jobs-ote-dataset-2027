@@ -111,7 +111,7 @@ Use the live web tools built on this exact dataset:
 | SDRs & BDRs | 2,523 | 16% | 19% | 70/30 (6 of 13 employers) |
 | Customer Success | 1,436 | 7% | 3% | 80/20 (6 of 13 employers) |
 
-Full interactive tool, live employer quotes, and MCP endpoint (`get_sales_quota_benchmarks` on `https://salesjobs.now/api/mcp` v2.6.0): [https://salesjobs.now/sales-quota-benchmarks](https://salesjobs.now/sales-quota-benchmarks).
+Full interactive tool, live employer quotes, and MCP endpoint (`get_sales_quota_benchmarks` on `https://salesjobs.now/api/mcp` v2.8.0): [https://salesjobs.now/sales-quota-benchmarks](https://salesjobs.now/sales-quota-benchmarks).
 
 ## Quickstart (Python / pandas)
 
@@ -136,7 +136,8 @@ Browse live, employer-posted US and remote sales openings updated every 16 hours
 - **SDR / BDR (Remote & Entry-Level):** [Live US SDR/BDR roles](https://salesjobs.now/roles/sdr-bdr) | [Remote SDR OTE](https://salesjobs.now/ote/remote-sdr) | [Career Switcher Hub](https://salesjobs.now/remote-sdr-career-switcher)
 - **Solutions / Sales Engineer:** [Live SE roles](https://salesjobs.now/roles/solutions-engineer) | [2027 SE OTE](https://salesjobs.now/ote/sales-engineer)
 - **2027 Quota, Split, Ramp & Draw Benchmarks:** [Interactive report](https://salesjobs.now/sales-quota-benchmarks) | [CC BY 4.0 JSON](https://salesjobs.now/sales-quota-benchmarks.json) | [OTE Calculator](https://salesjobs.now/tools/sales-ote-calculator)
-- **Official MCP Registry (`now.salesjobs/mcp` v2.6.0):** [Registry record](https://registry.modelcontextprotocol.io/v0.1/servers/now.salesjobs%2Fmcp/versions) | Endpoint: `https://salesjobs.now/api/mcp`
+- **Official MCP Registry (`now.salesjobs/mcp` v2.8.0, 13 tools):** [Registry record](https://registry.modelcontextprotocol.io/v0.1/servers/now.salesjobs%2Fmcp/versions) | Endpoint: `https://salesjobs.now/api/mcp` | Discovery: [/.well-known/mcp.json](https://salesjobs.now/.well-known/mcp.json), [/.well-known/ai-catalog.json](https://salesjobs.now/.well-known/ai-catalog.json), [/openapi.json](https://salesjobs.now/openapi.json)
+- **Free Twice-Daily XML & RSS Sales Job Feeds (for Job Boards & Aggregators):** [Build a free country or remote XML feed](https://salesjobs.now/job-feed) (US, UK, DE, NL, CA, FR, ES, IT, PL, SE, remote, entry-level, no-degree)
 
 ## Methodology & Attribution
 
