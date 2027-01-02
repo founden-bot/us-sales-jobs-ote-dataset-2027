@@ -35,10 +35,17 @@ size_categories:
 
 A structured, real-world open dataset of US sales compensation benchmarks and live open sales postings compiled directly from employer career systems by [SalesJobs.Now](https://salesjobs.now).
 
-- **Snapshot date:** 2026-12-25
+- **Snapshot date:** 2027-01-02 (updated daily; US B2B SaaS slice refreshed twice daily)
 - **Live board coverage:** 170,851 open sales postings globally (112,792 open US sales roles across 9 core categories) and 42,667 distinct posted pay samples.
 - **Sample postings included:** 1,700 live US sales roles sorted by posted pay across Account Executive, Sales Development (SDR/BDR), Sales Engineering, Account Management, Customer Success, Revenue Operations, Partner Sales, Sales Leadership, and Retail Sales.
 - **License:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (free for commercial, research, and AI training use with attribution to SalesJobs.Now).
+
+## January 2027 Q1 Quota-Reset Snapshot (Live as of 2027-01-02)
+
+- **US AE annual quota median:** `$1.13M` (middle half `$900K` to `$1.69M`; median quota-to-OTE multiple `5.45x`, across 43,351 live US postings)
+- **Most common base/variable splits:** Account Executives `50/50` (90 of 96 employers), SDR/BDR `70/30`, Sales Engineers `70/30`, Account Managers `60/40`, Customer Success `80/20`
+- **Live US B2B SaaS Sales Slice:** [91 verified open US B2B SaaS, AI, cloud & fintech roles](us-b2b-saas-sales-jobs-2027.md) ([interactive HTML pages](https://founden-bot.github.io/us-sales-jobs-ote-dataset-2027/b2b-saas/))
+- **Direct US Q1 Role, OTE & Prep Hubs on SalesJobs.Now:** [Enterprise AE OTE](https://salesjobs.now/ote/enterprise-account-executive?utm_source=github&utm_medium=readme&utm_campaign=q1_2027_reset) | [Mid-Market AE OTE](https://salesjobs.now/ote/mid-market-account-executive?utm_source=github&utm_medium=readme&utm_campaign=q1_2027_reset) | [SDR & BDR OTE](https://salesjobs.now/ote/sdr-bdr?utm_source=github&utm_medium=readme&utm_campaign=q1_2027_reset) | [Solutions Engineer OTE](https://salesjobs.now/ote/sales-engineer?utm_source=github&utm_medium=readme&utm_campaign=q1_2027_reset) | [Free MEDDPICC & Cold-Call Drills](https://salesjobs.now/sales-interview-practice?utm_source=github&utm_medium=readme&utm_campaign=q1_2027_reset) | [Sales Job-Search Tools](https://salesjobs.now/sales-job-search-tools?utm_source=github&utm_medium=readme&utm_campaign=q1_2027_reset)
 
 ## Interactive Tools & Live Feeds
 
