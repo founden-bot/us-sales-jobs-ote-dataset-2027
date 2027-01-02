@@ -11,13 +11,14 @@ Every role below was confirmed open on the verification date above. The Listed c
 - [Live 2027 US Sales Quota, Base/Variable Split & Ramp Benchmarks](https://salesjobs.now/sales-quota-benchmarks?utm_source=github&utm_medium=b2b-saas-sales-list&utm_campaign=q1-quota-reset-2027)
 - [Base Salary vs. OTE Comparison Across US Sales Roles](https://salesjobs.now/base-salary-vs-ote?utm_source=github&utm_medium=b2b-saas-sales-list&utm_campaign=q1-quota-reset-2027)
 - [Free MEDDPICC, Cold-Call & OTE Negotiation Interview Drills](https://salesjobs.now/sales-interview-practice?utm_source=github&utm_medium=b2b-saas-sales-list&utm_campaign=q1-quota-reset-2027)
+- [Sales Job-Search Tools, Resume & Interview Prep Directory](https://salesjobs.now/sales-job-search-tools?utm_source=github&utm_medium=b2b-saas-sales-list&utm_campaign=q1-quota-reset-2027)
 - [Open CC BY 4.0 JSON Feed](https://salesjobs.now/feeds/b2b-saas-sales-jobs.json) | [Public MCP Server (no API key)](https://salesjobs.now/api/mcp)
 
 ## Live 2027 US Sales Quota & Pay Snapshot
 
 - **Account Executive median annual quota:** $1,125,000
 - **Median quota-to-OTE multiple:** 5.45x OTE
-- **Employers stating base/variable split in open ads:** 121
+- **Employers stating base/variable split in open ads:** 122
 
 ## Browse by Role Track
 
@@ -35,7 +36,7 @@ Every role below was confirmed open on the verification date above. The Listed c
 
 ## Browse by US State
 
-- [New York](b2b-saas/states/ny.md) (13) | [California](b2b-saas/states/ca.md) (12) | [Texas](b2b-saas/states/tx.md) (5) | [Arizona](b2b-saas/states/az.md) (4) | [North Carolina](b2b-saas/states/nc.md) (4) | [Florida](b2b-saas/states/fl.md) (3) | [Pennsylvania](b2b-saas/states/pa.md) (3)
+- [New York](b2b-saas/states/ny.md) (14) | [California](b2b-saas/states/ca.md) (12) | [Texas](b2b-saas/states/tx.md) (5) | [Arizona](b2b-saas/states/az.md) (4) | [North Carolina](b2b-saas/states/nc.md) (4) | [Florida](b2b-saas/states/fl.md) (3)
 
 ## Latest Open US B2B SaaS Sales Roles
 
@@ -103,11 +104,11 @@ Every role below was confirmed open on the verification date above. The Listed c
 | Kemper | Sales Manager, Life Insurance | Sales Leadership (Manager, Director, VP, CRO) | Longview, Texas, United States | $47,600–$111,200/yr | 2026-12-29 | [View & apply](https://salesjobs.now/jobs/sales-manager-life-insurance-adf4b0bf9923?utm_source=github&utm_medium=b2b-saas-sales-list&utm_campaign=q1-quota-reset-2027) |
 | Sharp Electronics | Sales Manager - Selling Manager | Sales Leadership (Manager, Director, VP, CRO) | Tampa, Florida, United States | $60,000–$83,000/yr | 2026-07-23 | [View & apply](https://salesjobs.now/jobs/sales-manager-selling-manager-b58be8e3a47e?utm_source=github&utm_medium=b2b-saas-sales-list&utm_campaign=q1-quota-reset-2027) |
 | City Wide Facility Solutions | Sales Manager | Sales Leadership (Manager, Director, VP, CRO) | Oklahoma City, United States | $120,000–$175,000/yr | 2026-12-17 | [View & apply](https://salesjobs.now/jobs/sales-manager-daa1c9c82eec?utm_source=github&utm_medium=b2b-saas-sales-list&utm_campaign=q1-quota-reset-2027) |
-| Ciocca Automotive | Sales Manager - Ford | Sales Leadership (Manager, Director, VP, CRO) | Red Lion, PA, United States | Not stated | 2026-12-29 | [View & apply](https://salesjobs.now/jobs/sales-manager-ford-43f09aa96ec7?utm_source=github&utm_medium=b2b-saas-sales-list&utm_campaign=q1-quota-reset-2027) |
 | Solera | Sales Manager MSO Field | Sales Leadership (Manager, Director, VP, CRO) | Virtual US | Not stated | 2026-05-12 | [View & apply](https://salesjobs.now/jobs/sales-manager-mso-field-06e68265abad?utm_source=github&utm_medium=b2b-saas-sales-list&utm_campaign=q1-quota-reset-2027) |
 | Legends Global | Sales Manager, Premium & Tours | Sales Leadership (Manager, Director, VP, CRO) | Minneapolis, MN, United States | $60,000–$65,000/yr | 2026-12-27 | [View & apply](https://salesjobs.now/jobs/sales-manager-premium-tours-eb4e1d4b00e0?utm_source=github&utm_medium=b2b-saas-sales-list&utm_campaign=q1-quota-reset-2027) |
 | Kasa | Sales Manager | Sales Leadership (Manager, Director, VP, CRO) | Los Angeles, CA, United States | $75,000–$80,000/yr | 2026-09-25 | [View & apply](https://salesjobs.now/jobs/sales-manager-0df577609678?utm_source=github&utm_medium=b2b-saas-sales-list&utm_campaign=q1-quota-reset-2027) |
 | Microsoft | Sales Director- US Healthcare | Sales Leadership (Manager, Director, VP, CRO) | United States | $133,000–$222,700/yr | 2026-12-23 | [View & apply](https://salesjobs.now/jobs/sales-director-us-healthcare-1a03cc2ec8d8?utm_source=github&utm_medium=b2b-saas-sales-list&utm_campaign=q1-quota-reset-2027) |
+| Lalamove | Sales Manager | Sales Leadership (Manager, Director, VP, CRO) | New York, United States | $120,000–$140,000/yr | 2026-09-23 | [View & apply](https://salesjobs.now/jobs/sales-manager-ab77605760b3?utm_source=github&utm_medium=b2b-saas-sales-list&utm_campaign=q1-quota-reset-2027) |
 | Trend Micro | Enterprise Account Executive (Northeast) | Account Management, Renewals & Customer Success | US Off-Site | $114,000–$156,420/yr | 2026-12-30 | [View & apply](https://salesjobs.now/jobs/enterprise-account-executive-northeast-dc7debe9ba7e?utm_source=github&utm_medium=b2b-saas-sales-list&utm_campaign=q1-quota-reset-2027) |
 | PTC | Mid-Market Expansion Account Executive | Account Management, Renewals & Customer Success | Boston, MA, USA | $170,000–$220,000/yr | 2026-08-21 | [View & apply](https://salesjobs.now/jobs/mid-market-expansion-account-executive-9de7d30a16f7?utm_source=github&utm_medium=b2b-saas-sales-list&utm_campaign=q1-quota-reset-2027) |
 | micro1 (staff roles) | Enterprise Client Partner, Enterprise AI | Account Management, Renewals & Customer Success | Remote | $140,000–$200,000/yr | 2026-11-12 | [View & apply](https://salesjobs.now/jobs/enterprise-client-partner-enterprise-ai-f0cc9158aeb1?utm_source=github&utm_medium=b2b-saas-sales-list&utm_campaign=q1-quota-reset-2027) |
