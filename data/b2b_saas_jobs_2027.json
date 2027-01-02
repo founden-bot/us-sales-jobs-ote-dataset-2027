@@ -1,0 +1,2377 @@
+{
+ "site": "https://salesjobs.now",
+ "page": "https://salesjobs.now/tech-sales-jobs",
+ "repo": "https://github.com/founden-bot/us-sales-jobs-ote-dataset-2027",
+ "license": "CC BY 4.0, credit SalesJobs.Now",
+ "read": "2027-01-02",
+ "total_open_us_b2b_saas": 91,
+ "employers": 76,
+ "tracks": [
+  {
+   "id": "enterprise-ae",
+   "label": "Enterprise & Strategic Account Executive",
+   "open": 20,
+   "hub_url": "https://salesjobs.now/ote/enterprise-account-executive"
+  },
+  {
+   "id": "mid-market-ae",
+   "label": "Mid-Market & Commercial Account Executive",
+   "open": 7,
+   "hub_url": "https://salesjobs.now/ote/mid-market-account-executive"
+  },
+  {
+   "id": "solutions-engineer",
+   "label": "Solutions Engineer & Pre-Sales",
+   "open": 12,
+   "hub_url": "https://salesjobs.now/ote/sales-engineer"
+  },
+  {
+   "id": "saas-sdr-bdr",
+   "label": "SaaS SDR & BDR (Quota-Carrying Outbound)",
+   "open": 16,
+   "hub_url": "https://salesjobs.now/ote/sdr-bdr"
+  },
+  {
+   "id": "sales-leadership",
+   "label": "Sales Leadership (Manager, Director, VP, CRO)",
+   "open": 12,
+   "hub_url": "https://salesjobs.now/roles/sales-leadership"
+  },
+  {
+   "id": "account-management-cs",
+   "label": "Account Management, Renewals & Customer Success",
+   "open": 24,
+   "hub_url": "https://salesjobs.now/ote/customer-success-manager"
+  },
+  {
+   "id": "revenue-operations",
+   "label": "Revenue Operations & Sales Operations",
+   "open": 0,
+   "hub_url": "https://salesjobs.now/roles/revenue-operations"
+  }
+ ],
+ "pay_benchmarks": [
+  {
+   "work_type": null,
+   "label": "Sales Development (SDR & BDR)",
+   "median_usd": 70000,
+   "typical_low_usd": 55000,
+   "typical_high_usd": 130000,
+   "rate_samples": 1256,
+   "employers": 812
+  },
+  {
+   "work_type": null,
+   "label": "Account Executive",
+   "median_usd": 110000,
+   "typical_low_usd": 75000,
+   "typical_high_usd": 280000,
+   "rate_samples": 12618,
+   "employers": 2323
+  },
+  {
+   "work_type": null,
+   "label": "Account Management & Renewals",
+   "median_usd": 105000,
+   "typical_low_usd": 76500,
+   "typical_high_usd": 230000,
+   "rate_samples": 3213,
+   "employers": 987
+  },
+  {
+   "work_type": null,
+   "label": "Customer Success",
+   "median_usd": 134000,
+   "typical_low_usd": 103000,
+   "typical_high_usd": 248000,
+   "rate_samples": 961,
+   "employers": 531
+  },
+  {
+   "work_type": null,
+   "label": "Sales Engineering & Solutions",
+   "median_usd": 173000,
+   "typical_low_usd": 133000,
+   "typical_high_usd": 300000,
+   "rate_samples": 1992,
+   "employers": 696
+  },
+  {
+   "work_type": null,
+   "label": "Partner, Channel & Alliances",
+   "median_usd": 173000,
+   "typical_low_usd": 129000,
+   "typical_high_usd": 340000,
+   "rate_samples": 1162,
+   "employers": 597
+  },
+  {
+   "work_type": null,
+   "label": "Revenue Operations & Enablement",
+   "median_usd": 153000,
+   "typical_low_usd": 115000,
+   "typical_high_usd": 270000,
+   "rate_samples": 1322,
+   "employers": 742
+  },
+  {
+   "work_type": null,
+   "label": "Sales Leadership",
+   "median_usd": 164000,
+   "typical_low_usd": 118000,
+   "typical_high_usd": 361000,
+   "rate_samples": 2917,
+   "employers": 1126
+  },
+  {
+   "work_type": null,
+   "label": "Retail & Consumer Sales",
+   "median_usd": 37400,
+   "typical_low_usd": 32800,
+   "typical_high_usd": 90000,
+   "rate_samples": 14790,
+   "employers": 555
+  }
+ ],
+ "quota_benchmarks": {
+  "ae_median_quota_usd": 1125000,
+  "quota_to_ote_median": 5.45,
+  "employers_stating_split": 121,
+  "employers_stating_quota": 35,
+  "employers_stating_ramp": 19,
+  "source_url": "https://salesjobs.now/sales-quota-benchmarks"
+ },
+ "jobs": [
+  {
+   "id": "alwayshired-enterprise-account-executive-0",
+   "company": "AlwaysHired",
+   "company_slug": "alwayshired",
+   "title": "Enterprise Account Executive",
+   "track": "enterprise-ae",
+   "work_type": "AE",
+   "markets": [
+    "saas"
+   ],
+   "place": "San Francisco, CA",
+   "states": [
+    "CA"
+   ],
+   "remote": false,
+   "pay_text": "$145,000–$155,000/yr",
+   "annual_low_usd": 145000,
+   "annual_high_usd": 155000,
+   "is_ote": false,
+   "pay_floors": [
+    150000
+   ],
+   "direct_partner": true,
+   "posted": "2026-10-03",
+   "url": "https://salesjobs.now/jobs/enterprise-account-executive-9baad6bea353"
+  },
+  {
+   "id": "alwayshired-enterprise-account-executive-1",
+   "company": "AlwaysHired",
+   "company_slug": "alwayshired",
+   "title": "Enterprise Account Executive",
+   "track": "enterprise-ae",
+   "work_type": "AE",
+   "markets": [
+    "saas"
+   ],
+   "place": "Remote – US (near a major city; travel every 2 weeks)",
+   "states": [],
+   "remote": true,
+   "pay_text": "$150,000–$200,000/yr",
+   "annual_low_usd": 150000,
+   "annual_high_usd": 200000,
+   "is_ote": false,
+   "pay_floors": [
+    150000,
+    200000
+   ],
+   "direct_partner": true,
+   "posted": "2026-11-03",
+   "url": "https://salesjobs.now/jobs/enterprise-account-executive-cc36ea826c04"
+  },
+  {
+   "id": "alwayshired-strategic-account-executive-ai-product-2",
+   "company": "AlwaysHired",
+   "company_slug": "alwayshired",
+   "title": "Strategic Account Executive – AI Product",
+   "track": "enterprise-ae",
+   "work_type": "AE",
+   "markets": [
+    "saas"
+   ],
+   "place": "New York, NY",
+   "states": [
+    "NY"
+   ],
+   "remote": false,
+   "pay_text": "$88,000–$175,000/yr",
+   "annual_low_usd": 88000,
+   "annual_high_usd": 175000,
+   "is_ote": false,
+   "pay_floors": [
+    150000
+   ],
+   "direct_partner": true,
+   "posted": "2026-11-03",
+   "url": "https://salesjobs.now/jobs/strategic-account-executive-ai-product-8e2b27a0f1f0"
+  },
+  {
+   "id": "alwayshired-enterprise-account-executive-3",
+   "company": "AlwaysHired",
+   "company_slug": "alwayshired",
+   "title": "Enterprise Account Executive",
+   "track": "enterprise-ae",
+   "work_type": "AE",
+   "markets": [
+    "saas"
+   ],
+   "place": "San Francisco, CA",
+   "states": [
+    "CA"
+   ],
+   "remote": false,
+   "pay_text": "$140,000–$175,000/yr",
+   "annual_low_usd": 140000,
+   "annual_high_usd": 175000,
+   "is_ote": false,
+   "pay_floors": [
+    150000
+   ],
+   "direct_partner": true,
+   "posted": "2026-11-03",
+   "url": "https://salesjobs.now/jobs/enterprise-account-executive-0b33863e3a4b"
+  },
+  {
+   "id": "alwayshired-enterprise-account-executive-4",
+   "company": "AlwaysHired",
+   "company_slug": "alwayshired",
+   "title": "Enterprise Account Executive",
+   "track": "enterprise-ae",
+   "work_type": "AE",
+   "markets": [
+    "saas"
+   ],
+   "place": "New York, NY",
+   "states": [
+    "NY"
+   ],
+   "remote": false,
+   "pay_text": "$135,000–$170,000/yr",
+   "annual_low_usd": 135000,
+   "annual_high_usd": 170000,
+   "is_ote": false,
+   "pay_floors": [
+    150000
+   ],
+   "direct_partner": true,
+   "posted": "2026-10-03",
+   "url": "https://salesjobs.now/jobs/enterprise-account-executive-fd9c1d700823"
+  },
+  {
+   "id": "alwayshired-enterprise-account-executive-5",
+   "company": "AlwaysHired",
+   "company_slug": "alwayshired",
+   "title": "Enterprise Account Executive",
+   "track": "enterprise-ae",
+   "work_type": "AE",
+   "markets": [
+    "saas"
+   ],
+   "place": "Redwood City, CA",
+   "states": [
+    "CA"
+   ],
+   "remote": false,
+   "pay_text": "$180,000/yr",
+   "annual_low_usd": 180000,
+   "annual_high_usd": 180000,
+   "is_ote": false,
+   "pay_floors": [
+    150000
+   ],
+   "direct_partner": true,
+   "posted": "2026-10-03",
+   "url": "https://salesjobs.now/jobs/enterprise-account-executive-a8b6aa4766dc"
+  },
+  {
+   "id": "alwayshired-founding-account-executive-enterprise-ai-6",
+   "company": "AlwaysHired",
+   "company_slug": "alwayshired",
+   "title": "Founding Account Executive (Enterprise AI)",
+   "track": "enterprise-ae",
+   "work_type": "AE",
+   "markets": [
+    "saas"
+   ],
+   "place": "New York, NY",
+   "states": [
+    "NY"
+   ],
+   "remote": false,
+   "pay_text": "$140,000–$180,000/yr",
+   "annual_low_usd": 140000,
+   "annual_high_usd": 180000,
+   "is_ote": false,
+   "pay_floors": [
+    150000
+   ],
+   "direct_partner": true,
+   "posted": "2026-11-03",
+   "url": "https://salesjobs.now/jobs/founding-account-executive-enterprise-ai-274ecedf0b20"
+  },
+  {
+   "id": "alwayshired-enterprise-account-executive-7",
+   "company": "AlwaysHired",
+   "company_slug": "alwayshired",
+   "title": "Enterprise Account Executive",
+   "track": "enterprise-ae",
+   "work_type": "AE",
+   "markets": [
+    "saas"
+   ],
+   "place": "New York, NY",
+   "states": [
+    "NY"
+   ],
+   "remote": false,
+   "pay_text": "$140,000–$175,000/yr",
+   "annual_low_usd": 140000,
+   "annual_high_usd": 175000,
+   "is_ote": false,
+   "pay_floors": [
+    150000
+   ],
+   "direct_partner": true,
+   "posted": "2026-11-03",
+   "url": "https://salesjobs.now/jobs/enterprise-account-executive-0b4059c9c19a"
+  },
+  {
+   "id": "alwayshired-enterprise-account-executive-west-coast-8",
+   "company": "AlwaysHired",
+   "company_slug": "alwayshired",
+   "title": "Enterprise Account Executive (West Coast)",
+   "track": "enterprise-ae",
+   "work_type": "AE",
+   "markets": [
+    "saas"
+   ],
+   "place": "Remote – California only (SF office available)",
+   "states": [
+    "CA"
+   ],
+   "remote": true,
+   "pay_text": "$155,000–$165,000/yr",
+   "annual_low_usd": 155000,
+   "annual_high_usd": 165000,
+   "is_ote": false,
+   "pay_floors": [
+    150000
+   ],
+   "direct_partner": true,
+   "posted": "2026-11-03",
+   "url": "https://salesjobs.now/jobs/enterprise-account-executive-west-coast-52a734adbead"
+  },
+  {
+   "id": "alwayshired-account-executive-mid-market-9",
+   "company": "AlwaysHired",
+   "company_slug": "alwayshired",
+   "title": "Account Executive (Mid-Market)",
+   "track": "enterprise-ae",
+   "work_type": "AE",
+   "markets": [
+    "saas"
+   ],
+   "place": "Remote – US (Eastern/Central time zone states only)",
+   "states": [],
+   "remote": true,
+   "pay_text": "$120,000–$140,000/yr",
+   "annual_low_usd": 120000,
+   "annual_high_usd": 140000,
+   "is_ote": false,
+   "pay_floors": [],
+   "direct_partner": true,
+   "posted": "2026-11-03",
+   "url": "https://salesjobs.now/jobs/account-executive-mid-market-dc8c0511e220"
+  },
+  {
+   "id": "marsh-mclennan-account-executive-middle-market-10",
+   "company": "Marsh McLennan",
+   "company_slug": "marsh-mclennan",
+   "title": "Account Executive - Middle Market",
+   "track": "enterprise-ae",
+   "work_type": "AE",
+   "markets": [
+    "saas"
+   ],
+   "place": "Conshohocken - Washington, United States",
+   "states": [
+    "WA"
+   ],
+   "remote": false,
+   "pay_text": "$140,000–$180,000/yr",
+   "annual_low_usd": 140000,
+   "annual_high_usd": 180000,
+   "is_ote": false,
+   "pay_floors": [
+    150000
+   ],
+   "direct_partner": false,
+   "posted": "2026-11-03",
+   "url": "https://salesjobs.now/jobs/account-executive-middle-market-4c8acacd8a39"
+  },
+  {
+   "id": "allegion-account-executive-midmarket-11",
+   "company": "Allegion",
+   "company_slug": "allegion",
+   "title": "Account Executive - Midmarket",
+   "track": "enterprise-ae",
+   "work_type": "AE",
+   "markets": [
+    "saas"
+   ],
+   "place": "Chicago, IL, United States",
+   "states": [
+    "IL"
+   ],
+   "remote": false,
+   "pay_text": "$80,000–$100,000/yr",
+   "annual_low_usd": 80000,
+   "annual_high_usd": 100000,
+   "is_ote": false,
+   "pay_floors": [],
+   "direct_partner": false,
+   "posted": "2026-12-15",
+   "url": "https://salesjobs.now/jobs/account-executive-midmarket-a165af3b15e9"
+  },
+  {
+   "id": "oracle-account-executive-mid-market-12",
+   "company": "Oracle",
+   "company_slug": "oracle",
+   "title": "Account Executive - Mid Market",
+   "track": "enterprise-ae",
+   "work_type": "AE",
+   "markets": [
+    "saas"
+   ],
+   "place": "United States",
+   "states": [],
+   "remote": false,
+   "pay_text": "$26.97–$45.29/hr",
+   "annual_low_usd": null,
+   "annual_high_usd": null,
+   "is_ote": false,
+   "pay_floors": [],
+   "direct_partner": false,
+   "posted": "2026-10-26",
+   "url": "https://salesjobs.now/jobs/account-executive-mid-market-15dea98e5cf3"
+  },
+  {
+   "id": "genesys-senior-account-executive-mid-market-13",
+   "company": "Genesys",
+   "company_slug": "genesys",
+   "title": "Senior Account Executive - Mid-Market",
+   "track": "enterprise-ae",
+   "work_type": "AE",
+   "markets": [
+    "saas"
+   ],
+   "place": "Flexible Office | Durham, NC, USA",
+   "states": [
+    "NC"
+   ],
+   "remote": false,
+   "pay_text": "$84,100.00–$147,900.00/yr",
+   "annual_low_usd": 84100,
+   "annual_high_usd": 147900,
+   "is_ote": false,
+   "pay_floors": [],
+   "direct_partner": false,
+   "posted": "2026-12-24",
+   "url": "https://salesjobs.now/jobs/senior-account-executive-mid-market-6f7639b7c2ba"
+  },
+  {
+   "id": "spectrum-charter-communications-mid-market-account-executive-14",
+   "company": "Spectrum (Charter Communications)",
+   "company_slug": "spectrum-charter-communications",
+   "title": "Mid Market Account Executive",
+   "track": "enterprise-ae",
+   "work_type": "AE",
+   "markets": [
+    "saas"
+   ],
+   "place": "Portland, Maine, United States",
+   "states": [
+    "ME"
+   ],
+   "remote": false,
+   "pay_text": "$47,800–$79,100/yr",
+   "annual_low_usd": 47800,
+   "annual_high_usd": 79100,
+   "is_ote": false,
+   "pay_floors": [],
+   "direct_partner": false,
+   "posted": "2026-12-31",
+   "url": "https://salesjobs.now/jobs/mid-market-account-executive-0589eb7d8f5e"
+  },
+  {
+   "id": "segra-mid-market-account-executive-15",
+   "company": "Segra",
+   "company_slug": "segra",
+   "title": "Mid Market Account Executive",
+   "track": "enterprise-ae",
+   "work_type": "AE",
+   "markets": [
+    "saas"
+   ],
+   "place": "Des Moines, IA, United States",
+   "states": [
+    "IA"
+   ],
+   "remote": false,
+   "pay_text": "$65,000–$80,000/yr",
+   "annual_low_usd": 65000,
+   "annual_high_usd": 80000,
+   "is_ote": false,
+   "pay_floors": [],
+   "direct_partner": false,
+   "posted": "2026-10-06",
+   "url": "https://salesjobs.now/jobs/mid-market-account-executive-e2057cf535b8"
+  },
+  {
+   "id": "gartner-account-executive-midsize-enterprise-16",
+   "company": "Gartner",
+   "company_slug": "gartner",
+   "title": "Account Executive Midsize Enterprise",
+   "track": "enterprise-ae",
+   "work_type": "AE",
+   "markets": [
+    "saas"
+   ],
+   "place": "Fort Myers, FL, United States of America",
+   "states": [
+    "FL"
+   ],
+   "remote": false,
+   "pay_text": "$53,000–$69,000/yr",
+   "annual_low_usd": 53000,
+   "annual_high_usd": 69000,
+   "is_ote": false,
+   "pay_floors": [],
+   "direct_partner": false,
+   "posted": "2026-11-12",
+   "url": "https://salesjobs.now/jobs/account-executive-midsize-enterprise-443a519b927b"
+  },
+  {
+   "id": "zones-field-account-executive-mid-market-17",
+   "company": "Zones",
+   "company_slug": "zones",
+   "title": "Field Account Executive – Mid Market",
+   "track": "enterprise-ae",
+   "work_type": "AE",
+   "markets": [
+    "saas"
+   ],
+   "place": "New York, New York +5 more",
+   "states": [
+    "NY"
+   ],
+   "remote": false,
+   "pay_text": "$90,000/yr",
+   "annual_low_usd": 90000,
+   "annual_high_usd": 90000,
+   "is_ote": false,
+   "pay_floors": [],
+   "direct_partner": false,
+   "posted": "2026-11-16",
+   "url": "https://salesjobs.now/jobs/field-account-executive-mid-market-3ddbf7a515d7"
+  },
+  {
+   "id": "sectigo-midmarket-account-executive-18",
+   "company": "Sectigo",
+   "company_slug": "sectigo",
+   "title": "MidMarket Account Executive",
+   "track": "enterprise-ae",
+   "work_type": "AE",
+   "markets": [
+    "saas"
+   ],
+   "place": "Scottsdale, AZ, United States",
+   "states": [
+    "AZ"
+   ],
+   "remote": false,
+   "pay_text": "$210,000–$240,000/yr",
+   "annual_low_usd": 210000,
+   "annual_high_usd": 240000,
+   "is_ote": false,
+   "pay_floors": [
+    150000,
+    200000
+   ],
+   "direct_partner": false,
+   "posted": "2026-12-05",
+   "url": "https://salesjobs.now/jobs/midmarket-account-executive-39fae9cfb82e"
+  },
+  {
+   "id": "blackline-enterprise-account-executive-19",
+   "company": "BlackLine",
+   "company_slug": "blackline",
+   "title": "Enterprise Account Executive",
+   "track": "enterprise-ae",
+   "work_type": "AE",
+   "markets": [
+    "saas"
+   ],
+   "place": "New York",
+   "states": [
+    "NY"
+   ],
+   "remote": false,
+   "pay_text": "$123,000–$145,000/yr",
+   "annual_low_usd": 123000,
+   "annual_high_usd": 145000,
+   "is_ote": false,
+   "pay_floors": [],
+   "direct_partner": false,
+   "posted": "2026-12-28",
+   "url": "https://salesjobs.now/jobs/enterprise-account-executive-be3ab82284fc"
+  },
+  {
+   "id": "alwayshired-smb-mid-market-account-executive-20",
+   "company": "AlwaysHired",
+   "company_slug": "alwayshired",
+   "title": "SMB/Mid-Market Account Executive",
+   "track": "mid-market-ae",
+   "work_type": "AE",
+   "markets": [
+    "saas"
+   ],
+   "place": "San Francisco, CA",
+   "states": [
+    "CA"
+   ],
+   "remote": false,
+   "pay_text": "$130,000–$160,000/yr",
+   "annual_low_usd": 130000,
+   "annual_high_usd": 160000,
+   "is_ote": false,
+   "pay_floors": [
+    150000
+   ],
+   "direct_partner": true,
+   "posted": "2026-11-03",
+   "url": "https://salesjobs.now/jobs/smb-mid-market-account-executive-295838c33e02"
+  },
+  {
+   "id": "unitedhealth-group-account-executive-mid-market-phoenix-az-21",
+   "company": "UnitedHealth Group",
+   "company_slug": "unitedhealth-group",
+   "title": "Account Executive, Mid-Market - Phoenix, AZ",
+   "track": "mid-market-ae",
+   "work_type": "AE",
+   "markets": [
+    "saas"
+   ],
+   "place": "Tempe, Arizona, United States",
+   "states": [
+    "AZ"
+   ],
+   "remote": false,
+   "pay_text": "$60,000–$130,000/yr",
+   "annual_low_usd": 60000,
+   "annual_high_usd": 130000,
+   "is_ote": false,
+   "pay_floors": [],
+   "direct_partner": false,
+   "posted": "2026-12-09",
+   "url": "https://salesjobs.now/jobs/account-executive-mid-market-phoenix-az-14691900ca43"
+  },
+  {
+   "id": "monday-com-account-executive-mid-market-22",
+   "company": "monday.com",
+   "company_slug": "monday-com",
+   "title": "Account Executive Mid-Market",
+   "track": "mid-market-ae",
+   "work_type": "AE",
+   "markets": [
+    "saas"
+   ],
+   "place": "New York, United States",
+   "states": [
+    "NY"
+   ],
+   "remote": false,
+   "pay_text": "$163,000–$210,000/yr",
+   "annual_low_usd": 163000,
+   "annual_high_usd": 210000,
+   "is_ote": false,
+   "pay_floors": [
+    150000,
+    200000
+   ],
+   "direct_partner": false,
+   "posted": "2026-10-27",
+   "url": "https://salesjobs.now/jobs/account-executive-mid-market-fda64b2d0024"
+  },
+  {
+   "id": "vendelux-account-executive-mid-market-23",
+   "company": "Vendelux",
+   "company_slug": "vendelux",
+   "title": "Account Executive (Mid-Market)",
+   "track": "mid-market-ae",
+   "work_type": "AE",
+   "markets": [
+    "saas"
+   ],
+   "place": "New York, NY, United States",
+   "states": [
+    "NY"
+   ],
+   "remote": false,
+   "pay_text": "$80,000–$100,000/yr",
+   "annual_low_usd": 80000,
+   "annual_high_usd": 100000,
+   "is_ote": false,
+   "pay_floors": [],
+   "direct_partner": false,
+   "posted": "2026-06-16",
+   "url": "https://salesjobs.now/jobs/account-executive-mid-market-eef4c84d4fbe"
+  },
+  {
+   "id": "intuit-mid-market-account-executive-24",
+   "company": "Intuit",
+   "company_slug": "intuit",
+   "title": "Mid-Market Account Executive",
+   "track": "mid-market-ae",
+   "work_type": "AE",
+   "markets": [
+    "saas"
+   ],
+   "place": "Atlanta, Georgia, United States",
+   "states": [
+    "GA"
+   ],
+   "remote": false,
+   "pay_text": null,
+   "annual_low_usd": null,
+   "annual_high_usd": null,
+   "is_ote": false,
+   "pay_floors": [],
+   "direct_partner": false,
+   "posted": "2026-12-03",
+   "url": "https://salesjobs.now/jobs/mid-market-account-executive-dfa53d073657"
+  },
+  {
+   "id": "freshworks-mid-market-account-executive-25",
+   "company": "Freshworks",
+   "company_slug": "freshworks",
+   "title": "Mid-Market Account Executive",
+   "track": "mid-market-ae",
+   "work_type": "AE",
+   "markets": [
+    "saas"
+   ],
+   "place": "Boston, MA, United States",
+   "states": [
+    "MA"
+   ],
+   "remote": false,
+   "pay_text": "$200,000–$260,000/yr",
+   "annual_low_usd": 200000,
+   "annual_high_usd": 260000,
+   "is_ote": false,
+   "pay_floors": [
+    150000,
+    200000,
+    250000
+   ],
+   "direct_partner": false,
+   "posted": "2026-12-14",
+   "url": "https://salesjobs.now/jobs/mid-market-account-executive-f3723a71671b"
+  },
+  {
+   "id": "remarcable-account-executive-mid-market-26",
+   "company": "Remarcable",
+   "company_slug": "remarcable",
+   "title": "Account Executive (Mid Market)",
+   "track": "mid-market-ae",
+   "work_type": "AE",
+   "markets": [
+    "saas"
+   ],
+   "place": "Remote - United States",
+   "states": [],
+   "remote": true,
+   "pay_text": null,
+   "annual_low_usd": null,
+   "annual_high_usd": null,
+   "is_ote": false,
+   "pay_floors": [],
+   "direct_partner": false,
+   "posted": "2026-09-16",
+   "url": "https://salesjobs.now/jobs/account-executive-mid-market-7e2d30a64907"
+  },
+  {
+   "id": "st-ubli-sales-engineer-plastics-medical-devices-27",
+   "company": "Stäubli",
+   "company_slug": "st-ubli",
+   "title": "Sales Engineer - Plastics (Medical Devices)",
+   "track": "solutions-engineer",
+   "work_type": "Sales engineering",
+   "markets": [
+    "saas"
+   ],
+   "place": "Remote, United States",
+   "states": [],
+   "remote": true,
+   "pay_text": null,
+   "annual_low_usd": null,
+   "annual_high_usd": null,
+   "is_ote": false,
+   "pay_floors": [],
+   "direct_partner": false,
+   "posted": "2026-11-23",
+   "url": "https://salesjobs.now/jobs/sales-engineer-plastics-medical-devices-a894dd19c26b"
+  },
+  {
+   "id": "elsevier-sales-engineer-clinicalkey-28",
+   "company": "Elsevier",
+   "company_slug": "elsevier",
+   "title": "Sales Engineer – ClinicalKey",
+   "track": "solutions-engineer",
+   "work_type": "Sales engineering",
+   "markets": [
+    "saas"
+   ],
+   "place": "Home based-Ohio, United States",
+   "states": [
+    "OH"
+   ],
+   "remote": false,
+   "pay_text": "$81,400–$151,100/yr",
+   "annual_low_usd": 81400,
+   "annual_high_usd": 151100,
+   "is_ote": false,
+   "pay_floors": [
+    150000
+   ],
+   "direct_partner": false,
+   "posted": "2026-09-17",
+   "url": "https://salesjobs.now/jobs/sales-engineer-clinicalkey-e71e31f408d5"
+  },
+  {
+   "id": "teledyne-applications-engineer-technical-sales-export-classification-focus-29",
+   "company": "Teledyne",
+   "company_slug": "teledyne",
+   "title": "Applications Engineer (Technical Sales & Export Classification Focus)",
+   "track": "solutions-engineer",
+   "work_type": "Sales engineering",
+   "markets": [
+    "saas"
+   ],
+   "place": "San Diego, CA, United States",
+   "states": [
+    "CA"
+   ],
+   "remote": false,
+   "pay_text": "$62,800–$83,700/yr",
+   "annual_low_usd": 62800,
+   "annual_high_usd": 83700,
+   "is_ote": false,
+   "pay_floors": [],
+   "direct_partner": false,
+   "posted": "2026-11-17",
+   "url": "https://salesjobs.now/jobs/applications-engineer-technical-sales-export-classification-focus-814fca514290"
+  },
+  {
+   "id": "s-cheron-hasler-group-electrical-sales-engineer-30",
+   "company": "Sécheron Hasler Group",
+   "company_slug": "s-cheron-hasler-group",
+   "title": "Electrical Sales Engineer",
+   "track": "solutions-engineer",
+   "work_type": "Sales engineering",
+   "markets": [
+    "saas"
+   ],
+   "place": "Pittsburgh, PA, United States",
+   "states": [
+    "PA"
+   ],
+   "remote": false,
+   "pay_text": "$100,000–$120,000/yr",
+   "annual_low_usd": 100000,
+   "annual_high_usd": 120000,
+   "is_ote": false,
+   "pay_floors": [],
+   "direct_partner": false,
+   "posted": "2026-08-31",
+   "url": "https://salesjobs.now/jobs/electrical-sales-engineer-55ac606c99d3"
+  },
+  {
+   "id": "albert-invent-scientific-solutions-architect-31",
+   "company": "Albert Invent",
+   "company_slug": "albert-invent",
+   "title": "Scientific Solutions Architect",
+   "track": "solutions-engineer",
+   "work_type": "Sales engineering",
+   "markets": [
+    "saas"
+   ],
+   "place": "Remote (United States)",
+   "states": [],
+   "remote": true,
+   "pay_text": null,
+   "annual_low_usd": null,
+   "annual_high_usd": null,
+   "is_ote": false,
+   "pay_floors": [],
+   "direct_partner": false,
+   "posted": "2026-03-03",
+   "url": "https://salesjobs.now/jobs/scientific-solutions-architect-0368cc06a94c"
+  },
+  {
+   "id": "vertiv-technical-sales-engineer-thermal-32",
+   "company": "Vertiv",
+   "company_slug": "vertiv",
+   "title": "Technical Sales Engineer - Thermal",
+   "track": "solutions-engineer",
+   "work_type": "Sales engineering",
+   "markets": [
+    "saas"
+   ],
+   "place": "Westerville, OH, United States",
+   "states": [
+    "OH"
+   ],
+   "remote": false,
+   "pay_text": null,
+   "annual_low_usd": null,
+   "annual_high_usd": null,
+   "is_ote": false,
+   "pay_floors": [],
+   "direct_partner": false,
+   "posted": "2026-10-29",
+   "url": "https://salesjobs.now/jobs/technical-sales-engineer-thermal-30ab69253ef4"
+  },
+  {
+   "id": "captiveaire-technical-sales-and-field-service-engineer-33",
+   "company": "CaptiveAire",
+   "company_slug": "captiveaire",
+   "title": "Technical Sales and Field Service Engineer",
+   "track": "solutions-engineer",
+   "work_type": "Sales engineering",
+   "markets": [
+    "saas"
+   ],
+   "place": "Charlotte, NC, United States",
+   "states": [
+    "NC"
+   ],
+   "remote": false,
+   "pay_text": "$70,000–$100,000/yr",
+   "annual_low_usd": 70000,
+   "annual_high_usd": 100000,
+   "is_ote": false,
+   "pay_floors": [],
+   "direct_partner": false,
+   "posted": "2026-08-11",
+   "url": "https://salesjobs.now/jobs/technical-sales-and-field-service-engineer-88413fc04a40"
+  },
+  {
+   "id": "plaid-sales-engineer-regulated-industries-34",
+   "company": "Plaid",
+   "company_slug": "plaid",
+   "title": "Sales Engineer - Regulated Industries",
+   "track": "solutions-engineer",
+   "work_type": "Sales engineering",
+   "markets": [
+    "saas"
+   ],
+   "place": "District of Columbia Office, United States",
+   "states": [
+    "DC"
+   ],
+   "remote": false,
+   "pay_text": "$196,800–$322,800/yr",
+   "annual_low_usd": 196800,
+   "annual_high_usd": 322800,
+   "is_ote": false,
+   "pay_floors": [
+    150000,
+    200000,
+    250000,
+    300000
+   ],
+   "direct_partner": false,
+   "posted": "2026-10-22",
+   "url": "https://salesjobs.now/jobs/sales-engineer-regulated-industries-0d8ec3cc211d"
+  },
+  {
+   "id": "nvidia-solutions-architect-llm-model-builder-35",
+   "company": "NVIDIA",
+   "company_slug": "nvidia",
+   "title": "Solutions Architect, LLM Model Builder",
+   "track": "solutions-engineer",
+   "work_type": "Sales engineering",
+   "markets": [
+    "saas"
+   ],
+   "place": "US, CA, Santa Clara",
+   "states": [
+    "CA"
+   ],
+   "remote": false,
+   "pay_text": "$157,500–$299,000/yr",
+   "annual_low_usd": 157500,
+   "annual_high_usd": 299000,
+   "is_ote": false,
+   "pay_floors": [
+    150000,
+    200000,
+    250000
+   ],
+   "direct_partner": false,
+   "posted": "2026-11-25",
+   "url": "https://salesjobs.now/jobs/solutions-architect-llm-model-builder-e63c7f06b4b7"
+  },
+  {
+   "id": "hydac-sales-engineer-product-manager-fluid-power-36",
+   "company": "HYDAC",
+   "company_slug": "hydac",
+   "title": "Sales Engineer / Product Manager - Fluid Power",
+   "track": "solutions-engineer",
+   "work_type": "Sales engineering",
+   "markets": [
+    "saas"
+   ],
+   "place": "Bethlehem, PA, United States",
+   "states": [
+    "PA"
+   ],
+   "remote": false,
+   "pay_text": null,
+   "annual_low_usd": null,
+   "annual_high_usd": null,
+   "is_ote": false,
+   "pay_floors": [],
+   "direct_partner": false,
+   "posted": "2026-08-13",
+   "url": "https://salesjobs.now/jobs/sales-engineer-product-manager-fluid-power-d5c7c1f9087a"
+  },
+  {
+   "id": "acceldata-sales-engineer-xlake-data-ai-platform-37",
+   "company": "Acceldata",
+   "company_slug": "acceldata",
+   "title": "Sales Engineer  | xLake: Data & AI Platform",
+   "track": "solutions-engineer",
+   "work_type": "Sales engineering",
+   "markets": [
+    "saas"
+   ],
+   "place": "Remote (United States; Kitchener)",
+   "states": [],
+   "remote": true,
+   "pay_text": "$200,000–$250,000/yr",
+   "annual_low_usd": 200000,
+   "annual_high_usd": 250000,
+   "is_ote": false,
+   "pay_floors": [
+    150000,
+    200000,
+    250000
+   ],
+   "direct_partner": false,
+   "posted": "2024-01-20",
+   "url": "https://salesjobs.now/jobs/sales-engineer-xlake-data-ai-platform-1ab784047300"
+  },
+  {
+   "id": "monolithic-power-systems-technical-sales-engineer-mpsnow-38",
+   "company": "Monolithic Power Systems",
+   "company_slug": "monolithic-power-systems",
+   "title": "Technical Sales Engineer (MPSNow)",
+   "track": "solutions-engineer",
+   "work_type": "Sales engineering",
+   "markets": [
+    "saas"
+   ],
+   "place": "San Jose, CA, United States of America",
+   "states": [
+    "CA"
+   ],
+   "remote": false,
+   "pay_text": "$80,000–$120,000/yr",
+   "annual_low_usd": 80000,
+   "annual_high_usd": 120000,
+   "is_ote": false,
+   "pay_floors": [],
+   "direct_partner": false,
+   "posted": "2026-07-30",
+   "url": "https://salesjobs.now/jobs/technical-sales-engineer-mpsnow-7c8dd13bef94"
+  },
+  {
+   "id": "alwayshired-founding-outbound-sdr-enterprise-39",
+   "company": "AlwaysHired",
+   "company_slug": "alwayshired",
+   "title": "Founding Outbound SDR (Enterprise)",
+   "track": "saas-sdr-bdr",
+   "work_type": "SDR & BDR",
+   "markets": [
+    "saas"
+   ],
+   "place": "Austin, TX",
+   "states": [
+    "TX"
+   ],
+   "remote": false,
+   "pay_text": "$63,000/yr",
+   "annual_low_usd": 63000,
+   "annual_high_usd": 63000,
+   "is_ote": false,
+   "pay_floors": [],
+   "direct_partner": true,
+   "posted": "2026-10-03",
+   "url": "https://salesjobs.now/jobs/founding-outbound-sdr-enterprise-028c83fafdfc"
+  },
+  {
+   "id": "alwayshired-bdr-40",
+   "company": "AlwaysHired",
+   "company_slug": "alwayshired",
+   "title": "BDR",
+   "track": "saas-sdr-bdr",
+   "work_type": "SDR & BDR",
+   "markets": [
+    "saas"
+   ],
+   "place": "Irving, TX",
+   "states": [
+    "TX"
+   ],
+   "remote": false,
+   "pay_text": "$55,000/yr",
+   "annual_low_usd": 55000,
+   "annual_high_usd": 55000,
+   "is_ote": false,
+   "pay_floors": [],
+   "direct_partner": true,
+   "posted": "2026-12-07",
+   "url": "https://salesjobs.now/jobs/bdr-3bfff372d6bd"
+  },
+  {
+   "id": "alwayshired-sdr-41",
+   "company": "AlwaysHired",
+   "company_slug": "alwayshired",
+   "title": "SDR",
+   "track": "saas-sdr-bdr",
+   "work_type": "SDR & BDR",
+   "markets": [
+    "saas"
+   ],
+   "place": "New York, NY",
+   "states": [
+    "NY"
+   ],
+   "remote": false,
+   "pay_text": "$70,000/yr",
+   "annual_low_usd": 70000,
+   "annual_high_usd": 70000,
+   "is_ote": false,
+   "pay_floors": [],
+   "direct_partner": true,
+   "posted": "2026-11-19",
+   "url": "https://salesjobs.now/jobs/sdr-5565dcca09ec"
+  },
+  {
+   "id": "alwayshired-senior-sdr-42",
+   "company": "AlwaysHired",
+   "company_slug": "alwayshired",
+   "title": "Senior SDR",
+   "track": "saas-sdr-bdr",
+   "work_type": "SDR & BDR",
+   "markets": [
+    "saas"
+   ],
+   "place": "New York, NY",
+   "states": [
+    "NY"
+   ],
+   "remote": false,
+   "pay_text": "$65,000–$80,000/yr",
+   "annual_low_usd": 65000,
+   "annual_high_usd": 80000,
+   "is_ote": false,
+   "pay_floors": [],
+   "direct_partner": true,
+   "posted": "2026-11-03",
+   "url": "https://salesjobs.now/jobs/senior-sdr-d743a046f883"
+  },
+  {
+   "id": "barracuda-networks-sales-development-intern-43",
+   "company": "Barracuda Networks",
+   "company_slug": "barracuda-networks",
+   "title": "Sales Development Intern",
+   "track": "saas-sdr-bdr",
+   "work_type": "SDR & BDR",
+   "markets": [
+    "saas"
+   ],
+   "place": "Campbell, CA, United States",
+   "states": [
+    "CA"
+   ],
+   "remote": false,
+   "pay_text": "$25.00–$31.00/hr OTE",
+   "annual_low_usd": null,
+   "annual_high_usd": null,
+   "is_ote": true,
+   "pay_floors": [],
+   "direct_partner": false,
+   "posted": "2026-11-23",
+   "url": "https://salesjobs.now/jobs/sales-development-intern-2341b799cae3"
+  },
+  {
+   "id": "veradigm-sales-development-intern-vpi-operations-44",
+   "company": "Veradigm",
+   "company_slug": "veradigm",
+   "title": "Sales Development Intern - VPI Operations",
+   "track": "saas-sdr-bdr",
+   "work_type": "SDR & BDR",
+   "markets": [
+    "saas"
+   ],
+   "place": "Raleigh, NC, United States",
+   "states": [
+    "NC"
+   ],
+   "remote": false,
+   "pay_text": null,
+   "annual_low_usd": null,
+   "annual_high_usd": null,
+   "is_ote": false,
+   "pay_floors": [],
+   "direct_partner": false,
+   "posted": "2026-12-18",
+   "url": "https://salesjobs.now/jobs/sales-development-intern-vpi-operations-001097ca7e33"
+  },
+  {
+   "id": "sparklight-business-development-intern-45",
+   "company": "Sparklight",
+   "company_slug": "sparklight",
+   "title": "Business Development Intern",
+   "track": "saas-sdr-bdr",
+   "work_type": "SDR & BDR",
+   "markets": [
+    "saas"
+   ],
+   "place": "Phoenix, AZ, United States",
+   "states": [
+    "AZ"
+   ],
+   "remote": false,
+   "pay_text": null,
+   "annual_low_usd": null,
+   "annual_high_usd": null,
+   "is_ote": false,
+   "pay_floors": [],
+   "direct_partner": false,
+   "posted": "2026-11-11",
+   "url": "https://salesjobs.now/jobs/business-development-intern-ed515166314e"
+  },
+  {
+   "id": "crane-business-development-intern-46",
+   "company": "Crane",
+   "company_slug": "crane",
+   "title": "Business Development Intern",
+   "track": "saas-sdr-bdr",
+   "work_type": "SDR & BDR",
+   "markets": [
+    "saas"
+   ],
+   "place": "Saddle Brook, New Jersey, United States",
+   "states": [
+    "NJ"
+   ],
+   "remote": false,
+   "pay_text": "$25.00/hr",
+   "annual_low_usd": null,
+   "annual_high_usd": null,
+   "is_ote": false,
+   "pay_floors": [],
+   "direct_partner": false,
+   "posted": "2026-12-18",
+   "url": "https://salesjobs.now/jobs/business-development-intern-ac7dd9bf5ad7"
+  },
+  {
+   "id": "tractian-sales-development-intern-47",
+   "company": "Tractian",
+   "company_slug": "tractian",
+   "title": "Sales Development Intern",
+   "track": "saas-sdr-bdr",
+   "work_type": "SDR & BDR",
+   "markets": [
+    "saas"
+   ],
+   "place": "Remote (United States - Remote)",
+   "states": [],
+   "remote": true,
+   "pay_text": null,
+   "annual_low_usd": null,
+   "annual_high_usd": null,
+   "is_ote": false,
+   "pay_floors": [],
+   "direct_partner": false,
+   "posted": "2026-10-01",
+   "url": "https://salesjobs.now/jobs/sales-development-intern-3c4fa502f45a"
+  },
+  {
+   "id": "bask-health-sales-development-intern-48",
+   "company": "Bask Health",
+   "company_slug": "bask-health",
+   "title": "Sales Development Intern",
+   "track": "saas-sdr-bdr",
+   "work_type": "SDR & BDR",
+   "markets": [
+    "saas"
+   ],
+   "place": "Remote (United States)",
+   "states": [],
+   "remote": true,
+   "pay_text": null,
+   "annual_low_usd": null,
+   "annual_high_usd": null,
+   "is_ote": false,
+   "pay_floors": [],
+   "direct_partner": false,
+   "posted": "2026-11-17",
+   "url": "https://salesjobs.now/jobs/sales-development-intern-bea49c8b5da9"
+  },
+  {
+   "id": "promach-intern-inside-sales-specialist-49",
+   "company": "ProMach",
+   "company_slug": "promach",
+   "title": "Intern - Inside Sales Specialist",
+   "track": "saas-sdr-bdr",
+   "work_type": "SDR & BDR",
+   "markets": [
+    "saas"
+   ],
+   "place": "Pewaukee, WI, USA",
+   "states": [
+    "WI"
+   ],
+   "remote": false,
+   "pay_text": null,
+   "annual_low_usd": null,
+   "annual_high_usd": null,
+   "is_ote": false,
+   "pay_floors": [],
+   "direct_partner": false,
+   "posted": "2026-10-19",
+   "url": "https://salesjobs.now/jobs/intern-inside-sales-specialist-0b6625c5e3b5"
+  },
+  {
+   "id": "mccormick-company-business-development-intern-50",
+   "company": "McCormick & Company",
+   "company_slug": "mccormick-company",
+   "title": "Business Development Intern",
+   "track": "saas-sdr-bdr",
+   "work_type": "SDR & BDR",
+   "markets": [
+    "saas"
+   ],
+   "place": "Geneva, IL, United States",
+   "states": [
+    "IL"
+   ],
+   "remote": false,
+   "pay_text": "$20–$22/hr",
+   "annual_low_usd": null,
+   "annual_high_usd": null,
+   "is_ote": false,
+   "pay_floors": [],
+   "direct_partner": false,
+   "posted": "2026-12-17",
+   "url": "https://salesjobs.now/jobs/business-development-intern-ba1803d3ea4b"
+  },
+  {
+   "id": "swank-motion-pictures-sales-development-intern-summer-2027-51",
+   "company": "Swank Motion Pictures",
+   "company_slug": "swank-motion-pictures",
+   "title": "Sales Development Intern - Summer 2027",
+   "track": "saas-sdr-bdr",
+   "work_type": "SDR & BDR",
+   "markets": [
+    "saas"
+   ],
+   "place": "St. Louis, MO, United States",
+   "states": [
+    "MO"
+   ],
+   "remote": false,
+   "pay_text": null,
+   "annual_low_usd": null,
+   "annual_high_usd": null,
+   "is_ote": false,
+   "pay_floors": [],
+   "direct_partner": false,
+   "posted": "2026-12-01",
+   "url": "https://salesjobs.now/jobs/sales-development-intern-summer-2027-02f1402372f3"
+  },
+  {
+   "id": "gravitee-bdr-team-lead-52",
+   "company": "Gravitee",
+   "company_slug": "gravitee",
+   "title": "BDR Team Lead",
+   "track": "saas-sdr-bdr",
+   "work_type": "SDR & BDR",
+   "markets": [
+    "saas"
+   ],
+   "place": "Denver, CO, United States",
+   "states": [
+    "CO"
+   ],
+   "remote": false,
+   "pay_text": "$95,000/yr",
+   "annual_low_usd": 95000,
+   "annual_high_usd": 95000,
+   "is_ote": false,
+   "pay_floors": [],
+   "direct_partner": false,
+   "posted": "2026-07-21",
+   "url": "https://salesjobs.now/jobs/bdr-team-lead-551e694a340e"
+  },
+  {
+   "id": "marsh-mclennan-sales-intern-sales-53",
+   "company": "Marsh McLennan",
+   "company_slug": "marsh-mclennan",
+   "title": "Sales Intern - Sales",
+   "track": "saas-sdr-bdr",
+   "work_type": "SDR & BDR",
+   "markets": [
+    "saas"
+   ],
+   "place": "Golden Valley - Golden",
+   "states": [],
+   "remote": false,
+   "pay_text": "$20/hr",
+   "annual_low_usd": null,
+   "annual_high_usd": null,
+   "is_ote": false,
+   "pay_floors": [],
+   "direct_partner": false,
+   "posted": "2026-09-11",
+   "url": "https://salesjobs.now/jobs/sales-intern-sales-f9377719ccf1"
+  },
+  {
+   "id": "bosch-sales-intern-54",
+   "company": "Bosch",
+   "company_slug": "bosch",
+   "title": "Sales Intern",
+   "track": "saas-sdr-bdr",
+   "work_type": "SDR & BDR",
+   "markets": [
+    "saas"
+   ],
+   "place": "Plymouth, MI, United States",
+   "states": [
+    "MI"
+   ],
+   "remote": false,
+   "pay_text": null,
+   "annual_low_usd": null,
+   "annual_high_usd": null,
+   "is_ote": false,
+   "pay_floors": [],
+   "direct_partner": false,
+   "posted": "2026-11-17",
+   "url": "https://salesjobs.now/jobs/sales-intern-30433976ff09"
+  },
+  {
+   "id": "afterquery-sales-manager-expert-55",
+   "company": "AfterQuery",
+   "company_slug": "afterquery",
+   "title": "Sales Manager Expert",
+   "track": "sales-leadership",
+   "work_type": "Sales leadership",
+   "markets": [
+    "saas"
+   ],
+   "place": "Remote",
+   "states": [],
+   "remote": true,
+   "pay_text": "$93/hr",
+   "annual_low_usd": null,
+   "annual_high_usd": null,
+   "is_ote": false,
+   "pay_floors": [],
+   "direct_partner": false,
+   "posted": "2026-02-16",
+   "url": "https://salesjobs.now/jobs/sales-manager-expert-06334a813b60"
+  },
+  {
+   "id": "informa-sales-director-aesthetic-medicine-56",
+   "company": "Informa",
+   "company_slug": "informa",
+   "title": "Sales Director, Aesthetic Medicine",
+   "track": "sales-leadership",
+   "work_type": "Sales leadership",
+   "markets": [
+    "saas"
+   ],
+   "place": "Boca Raton, FL, United States",
+   "states": [
+    "FL"
+   ],
+   "remote": false,
+   "pay_text": "$130,000–$150,000/yr",
+   "annual_low_usd": 130000,
+   "annual_high_usd": 150000,
+   "is_ote": false,
+   "pay_floors": [
+    150000
+   ],
+   "direct_partner": false,
+   "posted": "2026-12-17",
+   "url": "https://salesjobs.now/jobs/sales-director-aesthetic-medicine-8384c4c26552"
+  },
+  {
+   "id": "dane-street-vice-president-of-sales-pbm-pharmacy-benefits-57",
+   "company": "Dane Street",
+   "company_slug": "dane-street",
+   "title": "Vice President of Sales (PBM / Pharmacy Benefits)",
+   "track": "sales-leadership",
+   "work_type": "Sales leadership",
+   "markets": [
+    "saas"
+   ],
+   "place": "Remote (United States)",
+   "states": [],
+   "remote": true,
+   "pay_text": null,
+   "annual_low_usd": null,
+   "annual_high_usd": null,
+   "is_ote": false,
+   "pay_floors": [],
+   "direct_partner": false,
+   "posted": "2026-07-28",
+   "url": "https://salesjobs.now/jobs/vice-president-of-sales-pbm-pharmacy-benefits-f61fbbcdf32a"
+  },
+  {
+   "id": "gotion-sales-manager-gendome-58",
+   "company": "Gotion",
+   "company_slug": "gotion",
+   "title": "Sales Manager (Gendome)",
+   "track": "sales-leadership",
+   "work_type": "Sales leadership",
+   "markets": [
+    "saas"
+   ],
+   "place": "Fremont, California, United States",
+   "states": [
+    "CA"
+   ],
+   "remote": false,
+   "pay_text": "$110,000–$140,000/yr",
+   "annual_low_usd": 110000,
+   "annual_high_usd": 140000,
+   "is_ote": false,
+   "pay_floors": [],
+   "direct_partner": false,
+   "posted": "2023-06-22",
+   "url": "https://salesjobs.now/jobs/sales-manager-gendome-f224e5f40909"
+  },
+  {
+   "id": "kemper-sales-manager-life-insurance-59",
+   "company": "Kemper",
+   "company_slug": "kemper",
+   "title": "Sales Manager, Life Insurance",
+   "track": "sales-leadership",
+   "work_type": "Sales leadership",
+   "markets": [
+    "saas"
+   ],
+   "place": "Longview, Texas, United States",
+   "states": [
+    "TX"
+   ],
+   "remote": false,
+   "pay_text": "$47,600–$111,200/yr",
+   "annual_low_usd": 47600,
+   "annual_high_usd": 111200,
+   "is_ote": false,
+   "pay_floors": [],
+   "direct_partner": false,
+   "posted": "2026-12-29",
+   "url": "https://salesjobs.now/jobs/sales-manager-life-insurance-adf4b0bf9923"
+  },
+  {
+   "id": "sharp-electronics-sales-manager-selling-manager-60",
+   "company": "Sharp Electronics",
+   "company_slug": "sharp-electronics",
+   "title": "Sales Manager - Selling Manager",
+   "track": "sales-leadership",
+   "work_type": "Sales leadership",
+   "markets": [
+    "saas"
+   ],
+   "place": "Tampa, Florida, United States",
+   "states": [
+    "FL"
+   ],
+   "remote": false,
+   "pay_text": "$60,000–$83,000/yr",
+   "annual_low_usd": 60000,
+   "annual_high_usd": 83000,
+   "is_ote": false,
+   "pay_floors": [],
+   "direct_partner": false,
+   "posted": "2026-07-23",
+   "url": "https://salesjobs.now/jobs/sales-manager-selling-manager-b58be8e3a47e"
+  },
+  {
+   "id": "city-wide-facility-solutions-sales-manager-61",
+   "company": "City Wide Facility Solutions",
+   "company_slug": "city-wide-facility-solutions",
+   "title": "Sales Manager",
+   "track": "sales-leadership",
+   "work_type": "Sales leadership",
+   "markets": [
+    "saas"
+   ],
+   "place": "Oklahoma City, United States",
+   "states": [
+    "OK"
+   ],
+   "remote": false,
+   "pay_text": "$120,000–$175,000/yr",
+   "annual_low_usd": 120000,
+   "annual_high_usd": 175000,
+   "is_ote": false,
+   "pay_floors": [
+    150000
+   ],
+   "direct_partner": false,
+   "posted": "2026-12-17",
+   "url": "https://salesjobs.now/jobs/sales-manager-daa1c9c82eec"
+  },
+  {
+   "id": "ciocca-automotive-sales-manager-ford-62",
+   "company": "Ciocca Automotive",
+   "company_slug": "ciocca-automotive",
+   "title": "Sales Manager - Ford",
+   "track": "sales-leadership",
+   "work_type": "Sales leadership",
+   "markets": [
+    "saas"
+   ],
+   "place": "Red Lion, PA, United States",
+   "states": [
+    "PA"
+   ],
+   "remote": false,
+   "pay_text": null,
+   "annual_low_usd": null,
+   "annual_high_usd": null,
+   "is_ote": false,
+   "pay_floors": [],
+   "direct_partner": false,
+   "posted": "2026-12-29",
+   "url": "https://salesjobs.now/jobs/sales-manager-ford-43f09aa96ec7"
+  },
+  {
+   "id": "solera-sales-manager-mso-field-63",
+   "company": "Solera",
+   "company_slug": "solera",
+   "title": "Sales Manager MSO Field",
+   "track": "sales-leadership",
+   "work_type": "Sales leadership",
+   "markets": [
+    "saas"
+   ],
+   "place": "Virtual US",
+   "states": [],
+   "remote": false,
+   "pay_text": null,
+   "annual_low_usd": null,
+   "annual_high_usd": null,
+   "is_ote": false,
+   "pay_floors": [],
+   "direct_partner": false,
+   "posted": "2026-05-12",
+   "url": "https://salesjobs.now/jobs/sales-manager-mso-field-06e68265abad"
+  },
+  {
+   "id": "legends-global-sales-manager-premium-tours-64",
+   "company": "Legends Global",
+   "company_slug": "legends-global",
+   "title": "Sales Manager, Premium & Tours",
+   "track": "sales-leadership",
+   "work_type": "Sales leadership",
+   "markets": [
+    "saas"
+   ],
+   "place": "Minneapolis, MN, United States",
+   "states": [
+    "MN"
+   ],
+   "remote": false,
+   "pay_text": "$60,000–$65,000/yr",
+   "annual_low_usd": 60000,
+   "annual_high_usd": 65000,
+   "is_ote": false,
+   "pay_floors": [],
+   "direct_partner": false,
+   "posted": "2026-12-27",
+   "url": "https://salesjobs.now/jobs/sales-manager-premium-tours-eb4e1d4b00e0"
+  },
+  {
+   "id": "kasa-sales-manager-65",
+   "company": "Kasa",
+   "company_slug": "kasa",
+   "title": "Sales Manager",
+   "track": "sales-leadership",
+   "work_type": "Sales leadership",
+   "markets": [
+    "saas"
+   ],
+   "place": "Los Angeles, CA, United States",
+   "states": [
+    "CA"
+   ],
+   "remote": false,
+   "pay_text": "$75,000–$80,000/yr",
+   "annual_low_usd": 75000,
+   "annual_high_usd": 80000,
+   "is_ote": false,
+   "pay_floors": [],
+   "direct_partner": false,
+   "posted": "2026-09-25",
+   "url": "https://salesjobs.now/jobs/sales-manager-0df577609678"
+  },
+  {
+   "id": "microsoft-sales-director-us-healthcare-66",
+   "company": "Microsoft",
+   "company_slug": "microsoft",
+   "title": "Sales Director- US Healthcare",
+   "track": "sales-leadership",
+   "work_type": "Sales leadership",
+   "markets": [
+    "saas"
+   ],
+   "place": "United States",
+   "states": [],
+   "remote": false,
+   "pay_text": "$133,000–$222,700/yr",
+   "annual_low_usd": 133000,
+   "annual_high_usd": 222700,
+   "is_ote": false,
+   "pay_floors": [
+    150000,
+    200000
+   ],
+   "direct_partner": false,
+   "posted": "2026-12-23",
+   "url": "https://salesjobs.now/jobs/sales-director-us-healthcare-1a03cc2ec8d8"
+  },
+  {
+   "id": "trend-micro-enterprise-account-executive-northeast-67",
+   "company": "Trend Micro",
+   "company_slug": "trend-micro",
+   "title": "Enterprise Account Executive (Northeast)",
+   "track": "account-management-cs",
+   "work_type": "Account management",
+   "markets": [
+    "saas"
+   ],
+   "place": "US Off-Site",
+   "states": [],
+   "remote": false,
+   "pay_text": "$114,000–$156,420/yr",
+   "annual_low_usd": 114000,
+   "annual_high_usd": 156420,
+   "is_ote": false,
+   "pay_floors": [
+    150000
+   ],
+   "direct_partner": false,
+   "posted": "2026-12-30",
+   "url": "https://salesjobs.now/jobs/enterprise-account-executive-northeast-dc7debe9ba7e"
+  },
+  {
+   "id": "ptc-mid-market-expansion-account-executive-68",
+   "company": "PTC",
+   "company_slug": "ptc",
+   "title": "Mid-Market Expansion Account Executive",
+   "track": "account-management-cs",
+   "work_type": "Account management",
+   "markets": [
+    "saas"
+   ],
+   "place": "Boston, MA, USA",
+   "states": [
+    "MA"
+   ],
+   "remote": false,
+   "pay_text": "$170,000–$220,000/yr",
+   "annual_low_usd": 170000,
+   "annual_high_usd": 220000,
+   "is_ote": false,
+   "pay_floors": [
+    150000,
+    200000
+   ],
+   "direct_partner": false,
+   "posted": "2026-08-21",
+   "url": "https://salesjobs.now/jobs/mid-market-expansion-account-executive-9de7d30a16f7"
+  },
+  {
+   "id": "micro1-staff-roles-enterprise-client-partner-enterprise-ai-69",
+   "company": "micro1 (staff roles)",
+   "company_slug": "micro1-staff-roles",
+   "title": "Enterprise Client Partner, Enterprise AI",
+   "track": "account-management-cs",
+   "work_type": "Account management",
+   "markets": [
+    "saas"
+   ],
+   "place": "Remote",
+   "states": [],
+   "remote": true,
+   "pay_text": "$140,000–$200,000/yr",
+   "annual_low_usd": 140000,
+   "annual_high_usd": 200000,
+   "is_ote": false,
+   "pay_floors": [
+    150000,
+    200000
+   ],
+   "direct_partner": false,
+   "posted": "2026-11-12",
+   "url": "https://salesjobs.now/jobs/enterprise-client-partner-enterprise-ai-f0cc9158aeb1"
+  },
+  {
+   "id": "maintainx-expansion-account-executive-mid-market-70",
+   "company": "MaintainX",
+   "company_slug": "maintainx",
+   "title": "Expansion Account Executive, Mid-Market",
+   "track": "account-management-cs",
+   "work_type": "Account management",
+   "markets": [
+    "saas"
+   ],
+   "place": "Remote (Denver, CO, United States)",
+   "states": [
+    "CO"
+   ],
+   "remote": true,
+   "pay_text": "$126,000–$210,000/yr OTE",
+   "annual_low_usd": 126000,
+   "annual_high_usd": 210000,
+   "is_ote": true,
+   "pay_floors": [
+    150000,
+    200000
+   ],
+   "direct_partner": false,
+   "posted": "2026-12-21",
+   "url": "https://salesjobs.now/jobs/expansion-account-executive-mid-market-eb245791b931"
+  },
+  {
+   "id": "glg-enterprise-account-executive-global-corporate-71",
+   "company": "GLG",
+   "company_slug": "glg",
+   "title": "Enterprise Account Executive - Global Corporate",
+   "track": "account-management-cs",
+   "work_type": "Account management",
+   "markets": [
+    "saas"
+   ],
+   "place": "Austin",
+   "states": [],
+   "remote": false,
+   "pay_text": "$116,500–$175,000/yr",
+   "annual_low_usd": 116500,
+   "annual_high_usd": 175000,
+   "is_ote": false,
+   "pay_floors": [
+    150000
+   ],
+   "direct_partner": false,
+   "posted": "2026-10-23",
+   "url": "https://salesjobs.now/jobs/enterprise-account-executive-global-corporate-35a116900394"
+  },
+  {
+   "id": "nooks-expansion-account-executive-mid-market-72",
+   "company": "Nooks",
+   "company_slug": "nooks",
+   "title": "Expansion Account Executive, Mid-Market",
+   "track": "account-management-cs",
+   "work_type": "Account management",
+   "markets": [
+    "saas"
+   ],
+   "place": "Remote (United States (Any Time Zone))",
+   "states": [],
+   "remote": true,
+   "pay_text": null,
+   "annual_low_usd": null,
+   "annual_high_usd": null,
+   "is_ote": false,
+   "pay_floors": [],
+   "direct_partner": false,
+   "posted": "2026-03-30",
+   "url": "https://salesjobs.now/jobs/expansion-account-executive-mid-market-d6e071cfa297"
+  },
+  {
+   "id": "profound-enterprise-customer-account-executive-73",
+   "company": "Profound",
+   "company_slug": "profound",
+   "title": "Enterprise Customer Account Executive",
+   "track": "account-management-cs",
+   "work_type": "Account management",
+   "markets": [
+    "saas"
+   ],
+   "place": "New York, New York, United States",
+   "states": [
+    "NY"
+   ],
+   "remote": false,
+   "pay_text": "$100,000–$150,000/yr",
+   "annual_low_usd": 100000,
+   "annual_high_usd": 150000,
+   "is_ote": false,
+   "pay_floors": [
+    150000
+   ],
+   "direct_partner": false,
+   "posted": "2026-09-29",
+   "url": "https://salesjobs.now/jobs/enterprise-customer-account-executive-abcbd5286570"
+  },
+  {
+   "id": "a-lign-account-executive-expansion-mid-market-74",
+   "company": "A-LIGN",
+   "company_slug": "a-lign",
+   "title": "Account Executive, Expansion - Mid-Market",
+   "track": "account-management-cs",
+   "work_type": "Account management",
+   "markets": [
+    "saas"
+   ],
+   "place": "Remote, United States of America",
+   "states": [],
+   "remote": true,
+   "pay_text": null,
+   "annual_low_usd": null,
+   "annual_high_usd": null,
+   "is_ote": false,
+   "pay_floors": [],
+   "direct_partner": false,
+   "posted": "2026-12-15",
+   "url": "https://salesjobs.now/jobs/account-executive-expansion-mid-market-19bba71ec352"
+  },
+  {
+   "id": "stripe-account-executive-enterprise-grower-75",
+   "company": "Stripe",
+   "company_slug": "stripe",
+   "title": "Account Executive, Enterprise (Grower)",
+   "track": "account-management-cs",
+   "work_type": "Account management",
+   "markets": [
+    "saas"
+   ],
+   "place": "Chicago",
+   "states": [],
+   "remote": false,
+   "pay_text": null,
+   "annual_low_usd": null,
+   "annual_high_usd": null,
+   "is_ote": false,
+   "pay_floors": [],
+   "direct_partner": false,
+   "posted": "2026-12-16",
+   "url": "https://salesjobs.now/jobs/account-executive-enterprise-grower-3d1084df94f5"
+  },
+  {
+   "id": "wesco-enterprise-account-manager-hyperscale-data-center-solutions-76",
+   "company": "Wesco",
+   "company_slug": "wesco",
+   "title": "Enterprise Account Manager (Hyperscale Data Center Solutions)",
+   "track": "account-management-cs",
+   "work_type": "Account management",
+   "markets": [
+    "saas"
+   ],
+   "place": "Dallas, TX +3 more",
+   "states": [
+    "TX"
+   ],
+   "remote": false,
+   "pay_text": "$95,717–$143,576/yr",
+   "annual_low_usd": 95717,
+   "annual_high_usd": 143576,
+   "is_ote": false,
+   "pay_floors": [],
+   "direct_partner": false,
+   "posted": "2026-11-03",
+   "url": "https://salesjobs.now/jobs/enterprise-account-manager-hyperscale-data-center-solutions-ddf5a6f20c48"
+  },
+  {
+   "id": "hewlett-packard-enterprise-enterprise-account-manager-northern-california-77",
+   "company": "Hewlett Packard Enterprise",
+   "company_slug": "hewlett-packard-enterprise",
+   "title": "Enterprise Account Manager (Northern California)",
+   "track": "account-management-cs",
+   "work_type": "Account management",
+   "markets": [
+    "saas"
+   ],
+   "place": "All, California, United States of America",
+   "states": [
+    "CA"
+   ],
+   "remote": false,
+   "pay_text": "$263,000–$543,000/yr",
+   "annual_low_usd": 263000,
+   "annual_high_usd": 543000,
+   "is_ote": false,
+   "pay_floors": [
+    150000,
+    200000,
+    250000,
+    300000
+   ],
+   "direct_partner": false,
+   "posted": "2026-12-01",
+   "url": "https://salesjobs.now/jobs/enterprise-account-manager-northern-california-0a476a7bb8cc"
+  },
+  {
+   "id": "domino-data-lab-account-manager-life-sciences-78",
+   "company": "Domino Data Lab",
+   "company_slug": "domino-data-lab",
+   "title": "Account Manager, Life Sciences",
+   "track": "account-management-cs",
+   "work_type": "Account management",
+   "markets": [
+    "saas"
+   ],
+   "place": "Remote US",
+   "states": [],
+   "remote": true,
+   "pay_text": "$250,000–$300,000/yr OTE",
+   "annual_low_usd": 250000,
+   "annual_high_usd": 300000,
+   "is_ote": true,
+   "pay_floors": [
+    150000,
+    200000,
+    250000,
+    300000
+   ],
+   "direct_partner": false,
+   "posted": "2026-10-30",
+   "url": "https://salesjobs.now/jobs/account-manager-life-sciences-fe86af0bc050"
+  },
+  {
+   "id": "cisco-customer-experience-customer-success-specialist-79",
+   "company": "Cisco",
+   "company_slug": "cisco",
+   "title": "Customer Experience Customer Success Specialist",
+   "track": "account-management-cs",
+   "work_type": "Customer success",
+   "markets": [
+    "saas"
+   ],
+   "place": "RTP, North Carolina, US",
+   "states": [
+    "NC"
+   ],
+   "remote": false,
+   "pay_text": "$140,200–$190,600/yr",
+   "annual_low_usd": 140200,
+   "annual_high_usd": 190600,
+   "is_ote": false,
+   "pay_floors": [
+    150000
+   ],
+   "direct_partner": false,
+   "posted": "2026-12-22",
+   "url": "https://salesjobs.now/jobs/customer-experience-customer-success-specialist-3fd5100ec83e"
+  },
+  {
+   "id": "weave-customer-success-specialist-80",
+   "company": "Weave",
+   "company_slug": "weave",
+   "title": "Customer Success Specialist",
+   "track": "account-management-cs",
+   "work_type": "Customer success",
+   "markets": [
+    "saas"
+   ],
+   "place": "Weave - Headquarters (Lehi, UT), United States",
+   "states": [
+    "UT"
+   ],
+   "remote": false,
+   "pay_text": null,
+   "annual_low_usd": null,
+   "annual_high_usd": null,
+   "is_ote": false,
+   "pay_floors": [],
+   "direct_partner": false,
+   "posted": "2026-12-22",
+   "url": "https://salesjobs.now/jobs/customer-success-specialist-f5cdd6e83962"
+  },
+  {
+   "id": "lucid-customer-success-specialist-81",
+   "company": "Lucid",
+   "company_slug": "lucid",
+   "title": "Customer Success Specialist",
+   "track": "account-management-cs",
+   "work_type": "Customer success",
+   "markets": [
+    "saas"
+   ],
+   "place": "Salt Lake City, UT, United States",
+   "states": [
+    "UT"
+   ],
+   "remote": false,
+   "pay_text": null,
+   "annual_low_usd": null,
+   "annual_high_usd": null,
+   "is_ote": false,
+   "pay_floors": [],
+   "direct_partner": false,
+   "posted": "2025-07-25",
+   "url": "https://salesjobs.now/jobs/customer-success-specialist-c1e04e97538c"
+  },
+  {
+   "id": "kuehne-nagel-global-sales-customer-excellence-manager-tech-82",
+   "company": "Kuehne+Nagel",
+   "company_slug": "kuehne-nagel",
+   "title": "Global Sales Customer Excellence Manager Tech",
+   "track": "account-management-cs",
+   "work_type": "Customer success",
+   "markets": [
+    "saas"
+   ],
+   "place": "Jersey City, New Jersey +7 more",
+   "states": [
+    "NJ"
+   ],
+   "remote": false,
+   "pay_text": "$100,000–$120,000/yr",
+   "annual_low_usd": 100000,
+   "annual_high_usd": 120000,
+   "is_ote": false,
+   "pay_floors": [],
+   "direct_partner": false,
+   "posted": "2026-11-25",
+   "url": "https://salesjobs.now/jobs/global-sales-customer-excellence-manager-tech-a83eccdd6916"
+  },
+  {
+   "id": "bloomberg-industry-group-customer-success-manager-law-school-accounts-83",
+   "company": "Bloomberg Industry Group",
+   "company_slug": "bloomberg-industry-group",
+   "title": "Customer Success Manager, Law School Accounts",
+   "track": "account-management-cs",
+   "work_type": "Customer success",
+   "markets": [
+    "saas"
+   ],
+   "place": "Arlington, VA, United States",
+   "states": [
+    "VA"
+   ],
+   "remote": false,
+   "pay_text": "$80,000–$105,000/yr",
+   "annual_low_usd": 80000,
+   "annual_high_usd": 105000,
+   "is_ote": false,
+   "pay_floors": [],
+   "direct_partner": false,
+   "posted": "2026-11-19",
+   "url": "https://salesjobs.now/jobs/customer-success-manager-law-school-accounts-af3259d6d373"
+  },
+  {
+   "id": "thomson-reuters-legal-content-customer-success-manager-84",
+   "company": "Thomson Reuters",
+   "company_slug": "thomson-reuters",
+   "title": "Legal Content Customer Success Manager",
+   "track": "account-management-cs",
+   "work_type": "Customer success",
+   "markets": [
+    "saas"
+   ],
+   "place": "United States of America, Eagan, Minnesota",
+   "states": [
+    "MN"
+   ],
+   "remote": false,
+   "pay_text": "$93,100–$172,900/yr OTE",
+   "annual_low_usd": 93100,
+   "annual_high_usd": 172900,
+   "is_ote": true,
+   "pay_floors": [
+    150000
+   ],
+   "direct_partner": false,
+   "posted": "2026-11-10",
+   "url": "https://salesjobs.now/jobs/legal-content-customer-success-manager-c90fdcee8fa1"
+  },
+  {
+   "id": "rillet-customer-success-manager-finance-accounting-85",
+   "company": "Rillet",
+   "company_slug": "rillet",
+   "title": "Customer Success Manager, Finance & Accounting",
+   "track": "account-management-cs",
+   "work_type": "Customer success",
+   "markets": [
+    "saas"
+   ],
+   "place": "New York City, United States",
+   "states": [
+    "NY"
+   ],
+   "remote": false,
+   "pay_text": "$100,000–$150,000/yr",
+   "annual_low_usd": 100000,
+   "annual_high_usd": 150000,
+   "is_ote": false,
+   "pay_floors": [
+    150000
+   ],
+   "direct_partner": false,
+   "posted": "2026-10-16",
+   "url": "https://salesjobs.now/jobs/customer-success-manager-finance-accounting-172c849b078b"
+  },
+  {
+   "id": "rogo-client-strategy-enterprise-lead-86",
+   "company": "Rogo",
+   "company_slug": "rogo",
+   "title": "Client Strategy, Enterprise Lead",
+   "track": "account-management-cs",
+   "work_type": "Customer success",
+   "markets": [
+    "saas"
+   ],
+   "place": "New York City, United States",
+   "states": [
+    "NY"
+   ],
+   "remote": false,
+   "pay_text": null,
+   "annual_low_usd": null,
+   "annual_high_usd": null,
+   "is_ote": false,
+   "pay_floors": [],
+   "direct_partner": false,
+   "posted": "2026-11-20",
+   "url": "https://salesjobs.now/jobs/client-strategy-enterprise-lead-f5d5223dd9dd"
+  },
+  {
+   "id": "state-affairs-enterprise-account-manager-87",
+   "company": "State Affairs",
+   "company_slug": "state-affairs",
+   "title": "Enterprise Account Manager",
+   "track": "account-management-cs",
+   "work_type": "Customer success",
+   "markets": [
+    "saas"
+   ],
+   "place": "Washington, DC, United States",
+   "states": [
+    "DC",
+    "WA"
+   ],
+   "remote": false,
+   "pay_text": "$150,000–$160,000/yr OTE",
+   "annual_low_usd": 150000,
+   "annual_high_usd": 160000,
+   "is_ote": true,
+   "pay_floors": [
+    150000
+   ],
+   "direct_partner": false,
+   "posted": "2026-11-15",
+   "url": "https://salesjobs.now/jobs/enterprise-account-manager-11cef68dee69"
+  },
+  {
+   "id": "michaels-sales-customer-experience-manager-88",
+   "company": "Michaels",
+   "company_slug": "michaels",
+   "title": "Sales/Customer Experience Manager",
+   "track": "account-management-cs",
+   "work_type": "Customer success",
+   "markets": [
+    "saas"
+   ],
+   "place": "Monroe, LA, United States",
+   "states": [
+    "LA"
+   ],
+   "remote": false,
+   "pay_text": null,
+   "annual_low_usd": null,
+   "annual_high_usd": null,
+   "is_ote": false,
+   "pay_floors": [],
+   "direct_partner": false,
+   "posted": "2026-12-31",
+   "url": "https://salesjobs.now/jobs/sales-customer-experience-manager-b88acc78e934"
+  },
+  {
+   "id": "plutus-health-client-success-manager-medical-coding-89",
+   "company": "Plutus Health",
+   "company_slug": "plutus-health",
+   "title": "Client Success Manager (Medical Coding)",
+   "track": "account-management-cs",
+   "work_type": "Customer success",
+   "markets": [
+    "saas"
+   ],
+   "place": "Dallas, Texas, United States",
+   "states": [
+    "TX"
+   ],
+   "remote": false,
+   "pay_text": null,
+   "annual_low_usd": null,
+   "annual_high_usd": null,
+   "is_ote": false,
+   "pay_floors": [],
+   "direct_partner": false,
+   "posted": "2026-07-16",
+   "url": "https://salesjobs.now/jobs/client-success-manager-medical-coding-b211cd8699f8"
+  },
+  {
+   "id": "willscot-enterprise-account-customer-success-coordinator-90",
+   "company": "WillScot",
+   "company_slug": "willscot",
+   "title": "Enterprise Account Customer Success Coordinator",
+   "track": "account-management-cs",
+   "work_type": "Customer success",
+   "markets": [
+    "saas"
+   ],
+   "place": "Scottsdale, AZ, United States",
+   "states": [
+    "AZ"
+   ],
+   "remote": false,
+   "pay_text": null,
+   "annual_low_usd": null,
+   "annual_high_usd": null,
+   "is_ote": false,
+   "pay_floors": [],
+   "direct_partner": false,
+   "posted": "2026-12-05",
+   "url": "https://salesjobs.now/jobs/enterprise-account-customer-success-coordinator-1134ac01160d"
+  }
+ ]
+}

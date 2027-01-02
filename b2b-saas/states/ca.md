@@ -1,0 +1,27 @@
+# 2027 B2B SaaS Sales Jobs in California (CA)
+
+All 12 roles listed below were confirmed open on 2027-01-02. The Listed column is the date the employer posted or refreshed the role, never an application deadline.
+
+Live B2B SaaS Account Executive, Solutions Engineer, SDR, and Sales Leadership roles open in California.
+
+- [Filter and apply on SalesJobs.Now](https://salesjobs.now/california-sales-jobs?utm_source=github&utm_medium=b2b-saas-sales-list&utm_campaign=q1-quota-reset-2027)
+- [Benchmark your 2027 US SaaS OTE & percentile](https://salesjobs.now/tools/sales-ote-calculator?utm_source=github&utm_medium=b2b-saas-sales-list&utm_campaign=q1-quota-reset-2027)
+- [2027 US sales quota, split & ramp benchmarks](https://salesjobs.now/sales-quota-benchmarks?utm_source=github&utm_medium=b2b-saas-sales-list&utm_campaign=q1-quota-reset-2027)
+- [Practice MEDDPICC, cold-call, and OTE negotiation drills (free)](https://salesjobs.now/sales-interview-practice?utm_source=github&utm_medium=b2b-saas-sales-list&utm_campaign=q1-quota-reset-2027)
+
+| Company | Role | Track | Location | Posted Pay | Listed | Apply |
+| --- | --- | --- | --- | --- | --- | --- |
+| AlwaysHired | Enterprise Account Executive | Enterprise & Strategic Account Executive | San Francisco, CA | $145,000–$155,000/yr | 2026-10-03 | [View & apply](https://salesjobs.now/jobs/enterprise-account-executive-9baad6bea353?utm_source=github&utm_medium=b2b-saas-sales-list&utm_campaign=q1-quota-reset-2027) |
+| AlwaysHired | Enterprise Account Executive | Enterprise & Strategic Account Executive | San Francisco, CA | $140,000–$175,000/yr | 2026-11-03 | [View & apply](https://salesjobs.now/jobs/enterprise-account-executive-0b33863e3a4b?utm_source=github&utm_medium=b2b-saas-sales-list&utm_campaign=q1-quota-reset-2027) |
+| AlwaysHired | Enterprise Account Executive | Enterprise & Strategic Account Executive | Redwood City, CA | $180,000/yr | 2026-10-03 | [View & apply](https://salesjobs.now/jobs/enterprise-account-executive-a8b6aa4766dc?utm_source=github&utm_medium=b2b-saas-sales-list&utm_campaign=q1-quota-reset-2027) |
+| AlwaysHired | Enterprise Account Executive (West Coast) | Enterprise & Strategic Account Executive | Remote – California only (SF office available) | $155,000–$165,000/yr | 2026-11-03 | [View & apply](https://salesjobs.now/jobs/enterprise-account-executive-west-coast-52a734adbead?utm_source=github&utm_medium=b2b-saas-sales-list&utm_campaign=q1-quota-reset-2027) |
+| AlwaysHired | SMB/Mid-Market Account Executive | Mid-Market & Commercial Account Executive | San Francisco, CA | $130,000–$160,000/yr | 2026-11-03 | [View & apply](https://salesjobs.now/jobs/smb-mid-market-account-executive-295838c33e02?utm_source=github&utm_medium=b2b-saas-sales-list&utm_campaign=q1-quota-reset-2027) |
+| Teledyne | Applications Engineer (Technical Sales & Export Classification Focus) | Solutions Engineer & Pre-Sales | San Diego, CA, United States | $62,800–$83,700/yr | 2026-11-17 | [View & apply](https://salesjobs.now/jobs/applications-engineer-technical-sales-export-classification-focus-814fca514290?utm_source=github&utm_medium=b2b-saas-sales-list&utm_campaign=q1-quota-reset-2027) |
+| NVIDIA | Solutions Architect, LLM Model Builder | Solutions Engineer & Pre-Sales | US, CA, Santa Clara | $157,500–$299,000/yr | 2026-11-25 | [View & apply](https://salesjobs.now/jobs/solutions-architect-llm-model-builder-e63c7f06b4b7?utm_source=github&utm_medium=b2b-saas-sales-list&utm_campaign=q1-quota-reset-2027) |
+| Monolithic Power Systems | Technical Sales Engineer (MPSNow) | Solutions Engineer & Pre-Sales | San Jose, CA, United States of America | $80,000–$120,000/yr | 2026-07-30 | [View & apply](https://salesjobs.now/jobs/technical-sales-engineer-mpsnow-7c8dd13bef94?utm_source=github&utm_medium=b2b-saas-sales-list&utm_campaign=q1-quota-reset-2027) |
+| Barracuda Networks | Sales Development Intern | SaaS SDR & BDR (Quota-Carrying Outbound) | Campbell, CA, United States | $25.00–$31.00/hr OTE | 2026-11-23 | [View & apply](https://salesjobs.now/jobs/sales-development-intern-2341b799cae3?utm_source=github&utm_medium=b2b-saas-sales-list&utm_campaign=q1-quota-reset-2027) |
+| Gotion | Sales Manager (Gendome) | Sales Leadership (Manager, Director, VP, CRO) | Fremont, California, United States | $110,000–$140,000/yr | 2023-06-22 | [View & apply](https://salesjobs.now/jobs/sales-manager-gendome-f224e5f40909?utm_source=github&utm_medium=b2b-saas-sales-list&utm_campaign=q1-quota-reset-2027) |
+| Kasa | Sales Manager | Sales Leadership (Manager, Director, VP, CRO) | Los Angeles, CA, United States | $75,000–$80,000/yr | 2026-09-25 | [View & apply](https://salesjobs.now/jobs/sales-manager-0df577609678?utm_source=github&utm_medium=b2b-saas-sales-list&utm_campaign=q1-quota-reset-2027) |
+| Hewlett Packard Enterprise | Enterprise Account Manager (Northern California) | Account Management, Renewals & Customer Success | All, California, United States of America | $263,000–$543,000/yr | 2026-12-01 | [View & apply](https://salesjobs.now/jobs/enterprise-account-manager-northern-california-0a476a7bb8cc?utm_source=github&utm_medium=b2b-saas-sales-list&utm_campaign=q1-quota-reset-2027) |
+
+Back to [full US B2B SaaS Sales Jobs index](../../us-b2b-saas-sales-jobs-2027.md). Source: [SalesJobs.Now](https://salesjobs.now/tech-sales-jobs?utm_source=github&utm_medium=b2b-saas-sales-list&utm_campaign=q1-quota-reset-2027), CC BY 4.0.

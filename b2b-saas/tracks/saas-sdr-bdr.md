@@ -1,0 +1,31 @@
+# 2027 US SaaS SDR & BDR (Quota-Carrying Outbound) Jobs (Open Now)
+
+All 16 roles listed below were confirmed open on 2027-01-02. The Listed column is the date the employer posted or refreshed the role, never an application deadline.
+
+Live US and US-remote SaaS SDR & BDR (Quota-Carrying Outbound) seats at B2B SaaS, AI, cloud, cybersecurity, and fintech employers.
+
+- [Filter and apply on SalesJobs.Now](https://salesjobs.now/ote/sdr-bdr?utm_source=github&utm_medium=b2b-saas-sales-list&utm_campaign=q1-quota-reset-2027)
+- [Benchmark your 2027 US SaaS OTE & percentile](https://salesjobs.now/tools/sales-ote-calculator?utm_source=github&utm_medium=b2b-saas-sales-list&utm_campaign=q1-quota-reset-2027)
+- [2027 US sales quota, split & ramp benchmarks](https://salesjobs.now/sales-quota-benchmarks?utm_source=github&utm_medium=b2b-saas-sales-list&utm_campaign=q1-quota-reset-2027)
+- [Practice MEDDPICC, cold-call, and OTE negotiation drills (free)](https://salesjobs.now/sales-interview-practice?utm_source=github&utm_medium=b2b-saas-sales-list&utm_campaign=q1-quota-reset-2027)
+
+| Company | Role | Track | Location | Posted Pay | Listed | Apply |
+| --- | --- | --- | --- | --- | --- | --- |
+| AlwaysHired | Founding Outbound SDR (Enterprise) | SaaS SDR & BDR (Quota-Carrying Outbound) | Austin, TX | $63,000/yr | 2026-10-03 | [View & apply](https://salesjobs.now/jobs/founding-outbound-sdr-enterprise-028c83fafdfc?utm_source=github&utm_medium=b2b-saas-sales-list&utm_campaign=q1-quota-reset-2027) |
+| AlwaysHired | BDR | SaaS SDR & BDR (Quota-Carrying Outbound) | Irving, TX | $55,000/yr | 2026-12-07 | [View & apply](https://salesjobs.now/jobs/bdr-3bfff372d6bd?utm_source=github&utm_medium=b2b-saas-sales-list&utm_campaign=q1-quota-reset-2027) |
+| AlwaysHired | SDR | SaaS SDR & BDR (Quota-Carrying Outbound) | New York, NY | $70,000/yr | 2026-11-19 | [View & apply](https://salesjobs.now/jobs/sdr-5565dcca09ec?utm_source=github&utm_medium=b2b-saas-sales-list&utm_campaign=q1-quota-reset-2027) |
+| AlwaysHired | Senior SDR | SaaS SDR & BDR (Quota-Carrying Outbound) | New York, NY | $65,000–$80,000/yr | 2026-11-03 | [View & apply](https://salesjobs.now/jobs/senior-sdr-d743a046f883?utm_source=github&utm_medium=b2b-saas-sales-list&utm_campaign=q1-quota-reset-2027) |
+| Barracuda Networks | Sales Development Intern | SaaS SDR & BDR (Quota-Carrying Outbound) | Campbell, CA, United States | $25.00–$31.00/hr OTE | 2026-11-23 | [View & apply](https://salesjobs.now/jobs/sales-development-intern-2341b799cae3?utm_source=github&utm_medium=b2b-saas-sales-list&utm_campaign=q1-quota-reset-2027) |
+| Veradigm | Sales Development Intern - VPI Operations | SaaS SDR & BDR (Quota-Carrying Outbound) | Raleigh, NC, United States | Not stated | 2026-12-18 | [View & apply](https://salesjobs.now/jobs/sales-development-intern-vpi-operations-001097ca7e33?utm_source=github&utm_medium=b2b-saas-sales-list&utm_campaign=q1-quota-reset-2027) |
+| Sparklight | Business Development Intern | SaaS SDR & BDR (Quota-Carrying Outbound) | Phoenix, AZ, United States | Not stated | 2026-11-11 | [View & apply](https://salesjobs.now/jobs/business-development-intern-ed515166314e?utm_source=github&utm_medium=b2b-saas-sales-list&utm_campaign=q1-quota-reset-2027) |
+| Crane | Business Development Intern | SaaS SDR & BDR (Quota-Carrying Outbound) | Saddle Brook, New Jersey, United States | $25.00/hr | 2026-12-18 | [View & apply](https://salesjobs.now/jobs/business-development-intern-ac7dd9bf5ad7?utm_source=github&utm_medium=b2b-saas-sales-list&utm_campaign=q1-quota-reset-2027) |
+| Tractian | Sales Development Intern | SaaS SDR & BDR (Quota-Carrying Outbound) | Remote (United States - Remote) | Not stated | 2026-10-01 | [View & apply](https://salesjobs.now/jobs/sales-development-intern-3c4fa502f45a?utm_source=github&utm_medium=b2b-saas-sales-list&utm_campaign=q1-quota-reset-2027) |
+| Bask Health | Sales Development Intern | SaaS SDR & BDR (Quota-Carrying Outbound) | Remote (United States) | Not stated | 2026-11-17 | [View & apply](https://salesjobs.now/jobs/sales-development-intern-bea49c8b5da9?utm_source=github&utm_medium=b2b-saas-sales-list&utm_campaign=q1-quota-reset-2027) |
+| ProMach | Intern - Inside Sales Specialist | SaaS SDR & BDR (Quota-Carrying Outbound) | Pewaukee, WI, USA | Not stated | 2026-10-19 | [View & apply](https://salesjobs.now/jobs/intern-inside-sales-specialist-0b6625c5e3b5?utm_source=github&utm_medium=b2b-saas-sales-list&utm_campaign=q1-quota-reset-2027) |
+| McCormick & Company | Business Development Intern | SaaS SDR & BDR (Quota-Carrying Outbound) | Geneva, IL, United States | $20–$22/hr | 2026-12-17 | [View & apply](https://salesjobs.now/jobs/business-development-intern-ba1803d3ea4b?utm_source=github&utm_medium=b2b-saas-sales-list&utm_campaign=q1-quota-reset-2027) |
+| Swank Motion Pictures | Sales Development Intern - Summer 2027 | SaaS SDR & BDR (Quota-Carrying Outbound) | St. Louis, MO, United States | Not stated | 2026-12-01 | [View & apply](https://salesjobs.now/jobs/sales-development-intern-summer-2027-02f1402372f3?utm_source=github&utm_medium=b2b-saas-sales-list&utm_campaign=q1-quota-reset-2027) |
+| Gravitee | BDR Team Lead | SaaS SDR & BDR (Quota-Carrying Outbound) | Denver, CO, United States | $95,000/yr | 2026-07-21 | [View & apply](https://salesjobs.now/jobs/bdr-team-lead-551e694a340e?utm_source=github&utm_medium=b2b-saas-sales-list&utm_campaign=q1-quota-reset-2027) |
+| Marsh McLennan | Sales Intern - Sales | SaaS SDR & BDR (Quota-Carrying Outbound) | Golden Valley - Golden | $20/hr | 2026-09-11 | [View & apply](https://salesjobs.now/jobs/sales-intern-sales-f9377719ccf1?utm_source=github&utm_medium=b2b-saas-sales-list&utm_campaign=q1-quota-reset-2027) |
+| Bosch | Sales Intern | SaaS SDR & BDR (Quota-Carrying Outbound) | Plymouth, MI, United States | Not stated | 2026-11-17 | [View & apply](https://salesjobs.now/jobs/sales-intern-30433976ff09?utm_source=github&utm_medium=b2b-saas-sales-list&utm_campaign=q1-quota-reset-2027) |
+
+Back to [full US B2B SaaS Sales Jobs index](../../us-b2b-saas-sales-jobs-2027.md). Source: [SalesJobs.Now](https://salesjobs.now/tech-sales-jobs?utm_source=github&utm_medium=b2b-saas-sales-list&utm_campaign=q1-quota-reset-2027), CC BY 4.0.

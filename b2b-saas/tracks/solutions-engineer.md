@@ -1,0 +1,27 @@
+# 2027 US Solutions Engineer & Pre-Sales Jobs (Open Now)
+
+All 12 roles listed below were confirmed open on 2027-01-02. The Listed column is the date the employer posted or refreshed the role, never an application deadline.
+
+Live US and US-remote Solutions Engineer & Pre-Sales seats at B2B SaaS, AI, cloud, cybersecurity, and fintech employers.
+
+- [Filter and apply on SalesJobs.Now](https://salesjobs.now/ote/sales-engineer?utm_source=github&utm_medium=b2b-saas-sales-list&utm_campaign=q1-quota-reset-2027)
+- [Benchmark your 2027 US SaaS OTE & percentile](https://salesjobs.now/tools/sales-ote-calculator?utm_source=github&utm_medium=b2b-saas-sales-list&utm_campaign=q1-quota-reset-2027)
+- [2027 US sales quota, split & ramp benchmarks](https://salesjobs.now/sales-quota-benchmarks?utm_source=github&utm_medium=b2b-saas-sales-list&utm_campaign=q1-quota-reset-2027)
+- [Practice MEDDPICC, cold-call, and OTE negotiation drills (free)](https://salesjobs.now/sales-interview-practice?utm_source=github&utm_medium=b2b-saas-sales-list&utm_campaign=q1-quota-reset-2027)
+
+| Company | Role | Track | Location | Posted Pay | Listed | Apply |
+| --- | --- | --- | --- | --- | --- | --- |
+| Stäubli | Sales Engineer - Plastics (Medical Devices) | Solutions Engineer & Pre-Sales | Remote, United States | Not stated | 2026-11-23 | [View & apply](https://salesjobs.now/jobs/sales-engineer-plastics-medical-devices-a894dd19c26b?utm_source=github&utm_medium=b2b-saas-sales-list&utm_campaign=q1-quota-reset-2027) |
+| Elsevier | Sales Engineer – ClinicalKey | Solutions Engineer & Pre-Sales | Home based-Ohio, United States | $81,400–$151,100/yr | 2026-09-17 | [View & apply](https://salesjobs.now/jobs/sales-engineer-clinicalkey-e71e31f408d5?utm_source=github&utm_medium=b2b-saas-sales-list&utm_campaign=q1-quota-reset-2027) |
+| Teledyne | Applications Engineer (Technical Sales & Export Classification Focus) | Solutions Engineer & Pre-Sales | San Diego, CA, United States | $62,800–$83,700/yr | 2026-11-17 | [View & apply](https://salesjobs.now/jobs/applications-engineer-technical-sales-export-classification-focus-814fca514290?utm_source=github&utm_medium=b2b-saas-sales-list&utm_campaign=q1-quota-reset-2027) |
+| Sécheron Hasler Group | Electrical Sales Engineer | Solutions Engineer & Pre-Sales | Pittsburgh, PA, United States | $100,000–$120,000/yr | 2026-08-31 | [View & apply](https://salesjobs.now/jobs/electrical-sales-engineer-55ac606c99d3?utm_source=github&utm_medium=b2b-saas-sales-list&utm_campaign=q1-quota-reset-2027) |
+| Albert Invent | Scientific Solutions Architect | Solutions Engineer & Pre-Sales | Remote (United States) | Not stated | 2026-03-03 | [View & apply](https://salesjobs.now/jobs/scientific-solutions-architect-0368cc06a94c?utm_source=github&utm_medium=b2b-saas-sales-list&utm_campaign=q1-quota-reset-2027) |
+| Vertiv | Technical Sales Engineer - Thermal | Solutions Engineer & Pre-Sales | Westerville, OH, United States | Not stated | 2026-10-29 | [View & apply](https://salesjobs.now/jobs/technical-sales-engineer-thermal-30ab69253ef4?utm_source=github&utm_medium=b2b-saas-sales-list&utm_campaign=q1-quota-reset-2027) |
+| CaptiveAire | Technical Sales and Field Service Engineer | Solutions Engineer & Pre-Sales | Charlotte, NC, United States | $70,000–$100,000/yr | 2026-08-11 | [View & apply](https://salesjobs.now/jobs/technical-sales-and-field-service-engineer-88413fc04a40?utm_source=github&utm_medium=b2b-saas-sales-list&utm_campaign=q1-quota-reset-2027) |
+| Plaid | Sales Engineer - Regulated Industries | Solutions Engineer & Pre-Sales | District of Columbia Office, United States | $196,800–$322,800/yr | 2026-10-22 | [View & apply](https://salesjobs.now/jobs/sales-engineer-regulated-industries-0d8ec3cc211d?utm_source=github&utm_medium=b2b-saas-sales-list&utm_campaign=q1-quota-reset-2027) |
+| NVIDIA | Solutions Architect, LLM Model Builder | Solutions Engineer & Pre-Sales | US, CA, Santa Clara | $157,500–$299,000/yr | 2026-11-25 | [View & apply](https://salesjobs.now/jobs/solutions-architect-llm-model-builder-e63c7f06b4b7?utm_source=github&utm_medium=b2b-saas-sales-list&utm_campaign=q1-quota-reset-2027) |
+| HYDAC | Sales Engineer / Product Manager - Fluid Power | Solutions Engineer & Pre-Sales | Bethlehem, PA, United States | Not stated | 2026-08-13 | [View & apply](https://salesjobs.now/jobs/sales-engineer-product-manager-fluid-power-d5c7c1f9087a?utm_source=github&utm_medium=b2b-saas-sales-list&utm_campaign=q1-quota-reset-2027) |
+| Acceldata | Sales Engineer  \| xLake: Data & AI Platform | Solutions Engineer & Pre-Sales | Remote (United States; Kitchener) | $200,000–$250,000/yr | 2024-01-20 | [View & apply](https://salesjobs.now/jobs/sales-engineer-xlake-data-ai-platform-1ab784047300?utm_source=github&utm_medium=b2b-saas-sales-list&utm_campaign=q1-quota-reset-2027) |
+| Monolithic Power Systems | Technical Sales Engineer (MPSNow) | Solutions Engineer & Pre-Sales | San Jose, CA, United States of America | $80,000–$120,000/yr | 2026-07-30 | [View & apply](https://salesjobs.now/jobs/technical-sales-engineer-mpsnow-7c8dd13bef94?utm_source=github&utm_medium=b2b-saas-sales-list&utm_campaign=q1-quota-reset-2027) |
+
+Back to [full US B2B SaaS Sales Jobs index](../../us-b2b-saas-sales-jobs-2027.md). Source: [SalesJobs.Now](https://salesjobs.now/tech-sales-jobs?utm_source=github&utm_medium=b2b-saas-sales-list&utm_campaign=q1-quota-reset-2027), CC BY 4.0.

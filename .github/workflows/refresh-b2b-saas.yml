@@ -1,0 +1,26 @@
+name: Refresh 2027 US B2B SaaS Sales Jobs
+
+on:
+  schedule:
+    - cron: '37 9,19 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Rebuild US B2B SaaS sales jobs slices
+        run: ROOT="$PWD" python3 update_b2b_saas.py
+      - name: Commit updated roles
+        run: |
+          git config user.name "SalesJobs.Now Bot"
+          git config user.email "hello@salesjobs.now"
+          git add us-b2b-saas-sales-jobs-2027.md b2b-saas docs/b2b-saas data/b2b_saas_jobs_2027.json data/b2b_saas_jobs_2027.csv data/b2b_saas_pages.txt
+          git diff --cached --quiet || (git commit -m "Refresh live US B2B SaaS sales jobs" && git push)

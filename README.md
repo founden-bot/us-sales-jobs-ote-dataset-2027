@@ -22,6 +22,7 @@ size_categories:
 # 2027 US Sales Jobs & Posted OTE Compensation Benchmarks
 
 [**Remote US and UK sales jobs with published pay**](remote-sales-openings.md) · Roles posted in the past week, plus paid AI projects for sales professionals. Updated daily.
+- [2027 US B2B SaaS Sales Jobs (Enterprise AE, Mid-Market AE, SE, SDR & Leadership)](us-b2b-saas-sales-jobs-2027.md) ([HTML Pages](https://founden-bot.github.io/us-sales-jobs-ote-dataset-2027/b2b-saas/), updated twice daily from SalesJobs.Now)
 
 **Remote US openings** · [SDR & BDR](https://founden-bot.github.io/us-sales-jobs-ote-dataset-2027/europe-us-b2b-sales-jobs.html?country=US&role=sdr) · [Account executive](https://founden-bot.github.io/us-sales-jobs-ote-dataset-2027/europe-us-b2b-sales-jobs.html?country=US&role=ae) · [Enterprise AE](https://founden-bot.github.io/us-sales-jobs-ote-dataset-2027/europe-us-b2b-sales-jobs.html?country=US&role=enterprise) · [Sales engineer](https://founden-bot.github.io/us-sales-jobs-ote-dataset-2027/europe-us-b2b-sales-jobs.html?country=US&role=se) · [European markets](europe-us-b2b-sales-jobs.md)
 
