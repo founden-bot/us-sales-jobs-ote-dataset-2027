@@ -21,6 +21,8 @@ size_categories:
 
 # 2027 US Sales Jobs & Posted OTE Compensation Benchmarks
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/founden-bot/us-sales-jobs-ote-dataset-2027/blob/main/2027_us_b2b_saas_sales_ote_explorer.ipynb)
+
 [**Remote US and UK sales jobs with published pay**](remote-sales-openings.md) · Roles posted in the past week, plus paid AI projects for sales professionals. Updated daily.
 - [2027 US B2B SaaS Sales Jobs (Enterprise AE, Mid-Market AE, SE, SDR & Leadership)](us-b2b-saas-sales-jobs-2027.md) ([HTML Pages](https://founden-bot.github.io/us-sales-jobs-ote-dataset-2027/b2b-saas/), updated twice daily from SalesJobs.Now)
 
