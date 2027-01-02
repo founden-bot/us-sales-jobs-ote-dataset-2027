@@ -1,34 +1,34 @@
 {
  "site": "https://salesjobs.now",
  "page": "https://salesjobs.now/tech-sales-jobs",
- "repo": "https://github.com/founden-bot/us-sales-jobs-ote-dataset-2027",
+ "repo": "founden-bot/us-sales-jobs-ote-dataset-2027",
  "license": "CC BY 4.0, credit SalesJobs.Now",
  "read": "2027-01-02",
- "total_open_us_b2b_saas": 16143,
+ "total_open_us_b2b_saas": 16120,
  "employers": 1746,
  "tracks": [
   {
    "id": "enterprise-ae",
    "label": "Enterprise & Strategic Account Executive",
-   "open": 2310,
+   "open": 2309,
    "hub_url": "https://salesjobs.now/ote/enterprise-account-executive"
   },
   {
    "id": "mid-market-ae",
    "label": "Mid-Market & Commercial Account Executive",
-   "open": 4110,
+   "open": 4095,
    "hub_url": "https://salesjobs.now/ote/mid-market-account-executive"
   },
   {
    "id": "solutions-engineer",
    "label": "Solutions Engineer & Pre-Sales",
-   "open": 2190,
+   "open": 2191,
    "hub_url": "https://salesjobs.now/ote/sales-engineer"
   },
   {
    "id": "saas-sdr-bdr",
    "label": "SaaS SDR & BDR (Quota-Carrying Outbound)",
-   "open": 1027,
+   "open": 1025,
    "hub_url": "https://salesjobs.now/ote/sdr-bdr"
   },
   {
@@ -40,13 +40,13 @@
   {
    "id": "account-management-cs",
    "label": "Account Management, Renewals & Customer Success",
-   "open": 3321,
+   "open": 3317,
    "hub_url": "https://salesjobs.now/ote/customer-success-manager"
   },
   {
    "id": "revenue-operations",
    "label": "Revenue Operations & Sales Operations",
-   "open": 968,
+   "open": 966,
    "hub_url": "https://salesjobs.now/roles/revenue-operations"
   }
  ],
@@ -57,7 +57,7 @@
    "median_usd": 70000,
    "typical_low_usd": 55000,
    "typical_high_usd": 130000,
-   "rate_samples": 1255,
+   "rate_samples": 1256,
    "employers": 812
   },
   {
@@ -66,17 +66,17 @@
    "median_usd": 110000,
    "typical_low_usd": 75000,
    "typical_high_usd": 280000,
-   "rate_samples": 12617,
-   "employers": 2325
+   "rate_samples": 12592,
+   "employers": 2321
   },
   {
    "work_type": "account-management",
    "label": "Account Management & Renewals",
    "median_usd": 105000,
-   "typical_low_usd": 76500,
+   "typical_low_usd": 76800,
    "typical_high_usd": 230000,
-   "rate_samples": 3203,
-   "employers": 990
+   "rate_samples": 3193,
+   "employers": 986
   },
   {
    "work_type": "customer-success",
@@ -84,8 +84,8 @@
    "median_usd": 134000,
    "typical_low_usd": 103000,
    "typical_high_usd": 248000,
-   "rate_samples": 959,
-   "employers": 530
+   "rate_samples": 955,
+   "employers": 528
   },
   {
    "work_type": "sales-engineering",
@@ -93,17 +93,17 @@
    "median_usd": 173000,
    "typical_low_usd": 133000,
    "typical_high_usd": 300000,
-   "rate_samples": 1992,
-   "employers": 696
+   "rate_samples": 1993,
+   "employers": 695
   },
   {
    "work_type": "partner-sales",
    "label": "Partner, Channel & Alliances",
-   "median_usd": 173000,
-   "typical_low_usd": 130000,
+   "median_usd": 174000,
+   "typical_low_usd": 129000,
    "typical_high_usd": 340000,
-   "rate_samples": 1158,
-   "employers": 596
+   "rate_samples": 1157,
+   "employers": 594
   },
   {
    "work_type": "revenue-operations",
@@ -111,17 +111,17 @@
    "median_usd": 153000,
    "typical_low_usd": 115000,
    "typical_high_usd": 270000,
-   "rate_samples": 1319,
-   "employers": 742
+   "rate_samples": 1316,
+   "employers": 739
   },
   {
    "work_type": "sales-leadership",
    "label": "Sales Leadership",
    "median_usd": 164000,
-   "typical_low_usd": 117000,
-   "typical_high_usd": 362000,
-   "rate_samples": 2915,
-   "employers": 1125
+   "typical_low_usd": 118000,
+   "typical_high_usd": 360000,
+   "rate_samples": 2905,
+   "employers": 1121
   }
  ],
  "quota_benchmarks": {
@@ -133,6 +133,54 @@
   "source_url": "https://salesjobs.now/sales-quota-benchmarks"
  },
  "jobs": [
+  {
+   "id": "3bfff372-d6bd-490a-b0ca-a382bd1ac0d7",
+   "company": "AlwaysHired",
+   "company_slug": "alwayshired",
+   "title": "BDR",
+   "track": "saas-sdr-bdr",
+   "work_type": "sales-development",
+   "markets": [
+    "saas"
+   ],
+   "place": "Irving, TX",
+   "states": [
+    "TX"
+   ],
+   "remote": false,
+   "pay_text": "$55,000 per year",
+   "annual_low_usd": 55000,
+   "annual_high_usd": 55000,
+   "is_ote": false,
+   "pay_floors": [],
+   "direct_partner": true,
+   "posted": "2026-12-07",
+   "url": "https://salesjobs.now/jobs/bdr-3bfff372d6bd"
+  },
+  {
+   "id": "5565dcca-09ec-40a9-b54c-f158a1978b99",
+   "company": "AlwaysHired",
+   "company_slug": "alwayshired",
+   "title": "SDR",
+   "track": "saas-sdr-bdr",
+   "work_type": "sales-development",
+   "markets": [
+    "saas"
+   ],
+   "place": "New York, NY",
+   "states": [
+    "NY"
+   ],
+   "remote": false,
+   "pay_text": "$70,000 per year",
+   "annual_low_usd": 70000,
+   "annual_high_usd": 70000,
+   "is_ote": false,
+   "pay_floors": [],
+   "direct_partner": true,
+   "posted": "2026-11-19",
+   "url": "https://salesjobs.now/jobs/sdr-5565dcca09ec"
+  },
   {
    "id": "cc36ea82-6c04-4728-a0aa-aa71c69f1e80",
    "company": "AlwaysHired",
@@ -415,6 +463,58 @@
    "url": "https://salesjobs.now/jobs/founding-outbound-sdr-enterprise-028c83fafdfc"
   },
   {
+   "id": "d565b4dc-e56c-43e1-900d-3ec004f3c93e",
+   "company": "EliseAI",
+   "company_slug": "eliseai",
+   "title": "Customer Sentiment Specialist | Housing",
+   "track": "account-management-cs",
+   "work_type": "customer-success",
+   "markets": [
+    "vertical-saas"
+   ],
+   "place": "New York City, United States",
+   "states": [
+    "NY"
+   ],
+   "remote": false,
+   "pay_text": "$70,000-$85,000 per year",
+   "annual_low_usd": 70000,
+   "annual_high_usd": 85000,
+   "is_ote": false,
+   "pay_floors": [],
+   "direct_partner": false,
+   "posted": "2027-01-02",
+   "url": "https://salesjobs.now/jobs/customer-sentiment-specialist-housing-d565b4dce56c"
+  },
+  {
+   "id": "bdee4cf2-19c0-423b-ab0b-ea5b0908431a",
+   "company": "EliseAI",
+   "company_slug": "eliseai",
+   "title": "Solutions Consultant, Future Platforms (Accounting) | Housing",
+   "track": "solutions-engineer",
+   "work_type": "sales-engineering",
+   "markets": [
+    "vertical-saas"
+   ],
+   "place": "New York City, United States",
+   "states": [
+    "NY"
+   ],
+   "remote": false,
+   "pay_text": "$200,000-$275,000 per year OTE",
+   "annual_low_usd": 200000,
+   "annual_high_usd": 275000,
+   "is_ote": true,
+   "pay_floors": [
+    150000,
+    200000,
+    250000
+   ],
+   "direct_partner": false,
+   "posted": "2027-01-01",
+   "url": "https://salesjobs.now/jobs/solutions-consultant-future-platforms-accounting-housing-bdee4cf219c0"
+  },
+  {
    "id": "711a086d-739c-46ce-b1c0-cb2ff6470f52",
    "company": "EliseAI",
    "company_slug": "eliseai",
@@ -443,10 +543,10 @@
    "url": "https://salesjobs.now/jobs/gtm-narrative-senior-associate-manager-housing-711a086d739c"
   },
   {
-   "id": "b6df475f-db86-4866-b88e-e62bed310740",
+   "id": "f1d1bba1-4238-435a-be61-70f0cce03b05",
    "company": "EliseAI",
    "company_slug": "eliseai",
-   "title": "Field Enablement Specialist (Bilingual Spanish Speaking)",
+   "title": "Growth PM, Future Platforms | Housing",
    "track": "revenue-operations",
    "work_type": "revenue-operations",
    "markets": [
@@ -457,6 +557,287 @@
     "NY"
    ],
    "remote": false,
+   "pay_text": "$150,000-$250,000 per year",
+   "annual_low_usd": 150000,
+   "annual_high_usd": 250000,
+   "is_ote": false,
+   "pay_floors": [
+    150000,
+    200000,
+    250000
+   ],
+   "direct_partner": false,
+   "posted": "2027-01-01",
+   "url": "https://salesjobs.now/jobs/growth-pm-future-platforms-housing-f1d1bba14238"
+  },
+  {
+   "id": "66be8218-a19a-42b9-b743-54281187c917",
+   "company": "EliseAI",
+   "company_slug": "eliseai",
+   "title": "Compliance Officer, Financial Services and Bank Partnerships | Housing",
+   "track": "account-management-cs",
+   "work_type": "partner-sales",
+   "markets": [
+    "vertical-saas"
+   ],
+   "place": "New York City, United States",
+   "states": [
+    "NY"
+   ],
+   "remote": false,
+   "pay_text": "$165,000-$225,000 per year",
+   "annual_low_usd": 165000,
+   "annual_high_usd": 225000,
+   "is_ote": false,
+   "pay_floors": [
+    150000,
+    200000
+   ],
+   "direct_partner": false,
+   "posted": "2027-01-01",
+   "url": "https://salesjobs.now/jobs/compliance-officer-financial-services-and-bank-partnerships-housing-66be8218a19a"
+  },
+  {
+   "id": "81752a21-f4c1-4334-aeec-a7d970becd4b",
+   "company": "EliseAI",
+   "company_slug": "eliseai",
+   "title": "Senior Solutions Engineer (Product Expert) | Housing",
+   "track": "solutions-engineer",
+   "work_type": "sales-engineering",
+   "markets": [
+    "vertical-saas"
+   ],
+   "place": "New York City, United States",
+   "states": [
+    "NY"
+   ],
+   "remote": false,
+   "pay_text": "$170,000-$200,000 per year",
+   "annual_low_usd": 170000,
+   "annual_high_usd": 200000,
+   "is_ote": false,
+   "pay_floors": [
+    150000,
+    200000
+   ],
+   "direct_partner": false,
+   "posted": "2027-01-01",
+   "url": "https://salesjobs.now/jobs/senior-solutions-engineer-product-expert-housing-81752a21f4c1"
+  },
+  {
+   "id": "96876d4f-1fe6-4b2f-943c-16e6648b2532",
+   "company": "EliseAI",
+   "company_slug": "eliseai",
+   "title": "Corporate Development and Partnerships, Manager / Senior Manager | Housing",
+   "track": "account-management-cs",
+   "work_type": "partner-sales",
+   "markets": [
+    "vertical-saas"
+   ],
+   "place": "New York City, United States",
+   "states": [
+    "NY"
+   ],
+   "remote": false,
+   "pay_text": "$160,000-$200,000 per year",
+   "annual_low_usd": 160000,
+   "annual_high_usd": 200000,
+   "is_ote": false,
+   "pay_floors": [
+    150000,
+    200000
+   ],
+   "direct_partner": false,
+   "posted": "2027-01-01",
+   "url": "https://salesjobs.now/jobs/corporate-development-and-partnerships-manager-senior-manager-housing-96876d4f1fe6"
+  },
+  {
+   "id": "7a2d9d42-645d-4e71-8956-3b09989cb6af",
+   "company": "EliseAI",
+   "company_slug": "eliseai",
+   "title": "Deployment Strategist, Ecosystem Partnerships",
+   "track": "account-management-cs",
+   "work_type": "partner-sales",
+   "markets": [
+    "vertical-saas"
+   ],
+   "place": "New York City, United States",
+   "states": [
+    "NY"
+   ],
+   "remote": false,
+   "pay_text": "$140,000-$180,000 per year",
+   "annual_low_usd": 140000,
+   "annual_high_usd": 180000,
+   "is_ote": false,
+   "pay_floors": [
+    150000
+   ],
+   "direct_partner": false,
+   "posted": "2027-01-01",
+   "url": "https://salesjobs.now/jobs/deployment-strategist-ecosystem-partnerships-7a2d9d42645d"
+  },
+  {
+   "id": "9002e1de-5867-498f-8a09-c66f59dea92a",
+   "company": "EliseAI",
+   "company_slug": "eliseai",
+   "title": "GTM Strategy and Operations Senior Associate | Housing ",
+   "track": "revenue-operations",
+   "work_type": "revenue-operations",
+   "markets": [
+    "vertical-saas"
+   ],
+   "place": "New York City, United States",
+   "states": [
+    "NY"
+   ],
+   "remote": false,
+   "pay_text": "$120,000-$180,000 per year",
+   "annual_low_usd": 120000,
+   "annual_high_usd": 180000,
+   "is_ote": false,
+   "pay_floors": [
+    150000
+   ],
+   "direct_partner": false,
+   "posted": "2027-01-01",
+   "url": "https://salesjobs.now/jobs/gtm-strategy-and-operations-senior-associate-housing-9002e1de5867"
+  },
+  {
+   "id": "dcbd8c13-6fd3-4074-a864-ae43d46d41a9",
+   "company": "EliseAI",
+   "company_slug": "eliseai",
+   "title": "Solutions Engineer (Product Expert) | Housing",
+   "track": "solutions-engineer",
+   "work_type": "sales-engineering",
+   "markets": [
+    "vertical-saas"
+   ],
+   "place": "New York City, United States",
+   "states": [
+    "NY"
+   ],
+   "remote": false,
+   "pay_text": "$135,000-$170,000 per year",
+   "annual_low_usd": 135000,
+   "annual_high_usd": 170000,
+   "is_ote": false,
+   "pay_floors": [
+    150000
+   ],
+   "direct_partner": false,
+   "posted": "2027-01-01",
+   "url": "https://salesjobs.now/jobs/solutions-engineer-product-expert-housing-dcbd8c136fd3"
+  },
+  {
+   "id": "dd5a1d70-fe7a-44fc-a460-d45da4c584f4",
+   "company": "EliseAI",
+   "company_slug": "eliseai",
+   "title": "Growth Strategy Analyst, Future Platforms | Housing",
+   "track": "revenue-operations",
+   "work_type": "revenue-operations",
+   "markets": [
+    "vertical-saas"
+   ],
+   "place": "New York City, United States",
+   "states": [
+    "NY"
+   ],
+   "remote": false,
+   "pay_text": "$100,000-$140,000 per year",
+   "annual_low_usd": 100000,
+   "annual_high_usd": 140000,
+   "is_ote": false,
+   "pay_floors": [],
+   "direct_partner": false,
+   "posted": "2027-01-01",
+   "url": "https://salesjobs.now/jobs/growth-strategy-analyst-future-platforms-housing-dd5a1d70fe7a"
+  },
+  {
+   "id": "fb1c6d79-0647-4169-9a14-776f5e47e72a",
+   "company": "EliseAI",
+   "company_slug": "eliseai",
+   "title": "GTM Strategy and Operations Associate | Housing ",
+   "track": "revenue-operations",
+   "work_type": "revenue-operations",
+   "markets": [
+    "vertical-saas"
+   ],
+   "place": "New York City, United States",
+   "states": [
+    "NY"
+   ],
+   "remote": false,
+   "pay_text": "$110,000-$140,000 per year",
+   "annual_low_usd": 110000,
+   "annual_high_usd": 140000,
+   "is_ote": false,
+   "pay_floors": [],
+   "direct_partner": false,
+   "posted": "2027-01-01",
+   "url": "https://salesjobs.now/jobs/gtm-strategy-and-operations-associate-housing-fb1c6d790647"
+  },
+  {
+   "id": "1fb3f3e6-b9e3-4d47-9282-08d97e08395b",
+   "company": "EliseAI",
+   "company_slug": "eliseai",
+   "title": "Associate Solutions Engineer | Housing",
+   "track": "solutions-engineer",
+   "work_type": "sales-engineering",
+   "markets": [
+    "vertical-saas"
+   ],
+   "place": "New York City, United States",
+   "states": [
+    "NY"
+   ],
+   "remote": false,
+   "pay_text": "$100,000-$135,000 per year",
+   "annual_low_usd": 100000,
+   "annual_high_usd": 135000,
+   "is_ote": false,
+   "pay_floors": [],
+   "direct_partner": false,
+   "posted": "2027-01-01",
+   "url": "https://salesjobs.now/jobs/associate-solutions-engineer-housing-1fb3f3e6b9e3"
+  },
+  {
+   "id": "ebb817ee-9fda-41c1-81d8-a5552ae2e117",
+   "company": "EliseAI",
+   "company_slug": "eliseai",
+   "title": "Associate Solutions Engineer | Healthcare",
+   "track": "solutions-engineer",
+   "work_type": "sales-engineering",
+   "markets": [
+    "vertical-saas"
+   ],
+   "place": "New York City, United States",
+   "states": [
+    "NY"
+   ],
+   "remote": false,
+   "pay_text": "$100,000-$135,000 per year",
+   "annual_low_usd": 100000,
+   "annual_high_usd": 135000,
+   "is_ote": false,
+   "pay_floors": [],
+   "direct_partner": false,
+   "posted": "2027-01-01",
+   "url": "https://salesjobs.now/jobs/associate-solutions-engineer-healthcare-ebb817ee9fda"
+  },
+  {
+   "id": "4dfc442a-25c8-4e60-a38a-6b575f138a2f",
+   "company": "EliseAI",
+   "company_slug": "eliseai",
+   "title": "Field Enablement Specialist | Housing",
+   "track": "revenue-operations",
+   "work_type": "revenue-operations",
+   "markets": [
+    "vertical-saas"
+   ],
+   "place": "Remote",
+   "states": [],
+   "remote": true,
    "pay_text": "$70,000-$110,000 per year",
    "annual_low_usd": 70000,
    "annual_high_usd": 110000,
@@ -464,7 +845,7 @@
    "pay_floors": [],
    "direct_partner": false,
    "posted": "2027-01-01",
-   "url": "https://salesjobs.now/jobs/field-enablement-specialist-bilingual-spanish-speaking-b6df475fdb86"
+   "url": "https://salesjobs.now/jobs/field-enablement-specialist-housing-4dfc442a25c8"
   },
   {
    "id": "26c08909-04bb-48b6-a05d-2e550450ec96",
@@ -1922,6 +2303,28 @@
    "url": "https://salesjobs.now/jobs/sales-development-representative-sfo-8ebb447546ab"
   },
   {
+   "id": "3f8ee81c-dd5b-405b-9ad9-b21ac0b202af",
+   "company": "SewerAI",
+   "company_slug": "sewerai",
+   "title": "Technical Account Manager",
+   "track": "solutions-engineer",
+   "work_type": "customer-success",
+   "markets": [
+    "vertical-saas"
+   ],
+   "place": "Remote",
+   "states": [],
+   "remote": true,
+   "pay_text": "$90,000-$100,000 per year",
+   "annual_low_usd": 90000,
+   "annual_high_usd": 100000,
+   "is_ote": false,
+   "pay_floors": [],
+   "direct_partner": false,
+   "posted": "2026-12-31",
+   "url": "https://salesjobs.now/jobs/technical-account-manager-3f8ee81cdd5b"
+  },
+  {
    "id": "d22de09c-ef52-4097-aa2b-68c7fd7e1bef",
    "company": "Nexthink",
    "company_slug": "nexthink",
@@ -2279,35 +2682,6 @@
    "direct_partner": false,
    "posted": "2026-12-30",
    "url": "https://salesjobs.now/jobs/enterprise-account-executive-e484957e210a"
-  },
-  {
-   "id": "e0ed9e6b-13eb-48de-b728-12e9c7d849fd",
-   "company": "6sense",
-   "company_slug": "6sense",
-   "title": "Vice President, Professional Services & Support",
-   "track": "sales-leadership",
-   "work_type": "sales-leadership",
-   "markets": [
-    "saas"
-   ],
-   "place": "New York City, NY, United States",
-   "states": [
-    "NY"
-   ],
-   "remote": false,
-   "pay_text": "$191,079-$300,266 per year",
-   "annual_low_usd": 191079,
-   "annual_high_usd": 300266,
-   "is_ote": false,
-   "pay_floors": [
-    150000,
-    200000,
-    250000,
-    300000
-   ],
-   "direct_partner": false,
-   "posted": "2026-12-30",
-   "url": "https://salesjobs.now/jobs/vice-president-professional-services-support-e0ed9e6b13eb"
   },
   {
    "id": "48951f01-a495-4e3b-b48e-1c018911f501",
@@ -2891,31 +3265,6 @@
    "url": "https://salesjobs.now/jobs/strategic-account-director-new-business-f801767cf00f"
   },
   {
-   "id": "d2349337-07c8-44d4-9408-2315fdf856f2",
-   "company": "Ashby",
-   "company_slug": "ashby",
-   "title": "Manager, Strategic Implementations - Americas",
-   "track": "sales-leadership",
-   "work_type": "sales-leadership",
-   "markets": [
-    "saas"
-   ],
-   "place": "Remote - US",
-   "states": [],
-   "remote": true,
-   "pay_text": "$145,000-$235,750 per year OTE",
-   "annual_low_usd": 145000,
-   "annual_high_usd": 235750,
-   "is_ote": true,
-   "pay_floors": [
-    150000,
-    200000
-   ],
-   "direct_partner": false,
-   "posted": "2026-12-30",
-   "url": "https://salesjobs.now/jobs/manager-strategic-implementations-americas-d234933707c8"
-  },
-  {
    "id": "5d86720d-bb9b-4459-84fb-9e6377ef5ea9",
    "company": "Block",
    "company_slug": "block",
@@ -3026,8 +3375,8 @@
    "company": "Impiricus",
    "company_slug": "impiricus",
    "title": "Group Account Director, Client Services",
-   "track": "mid-market-ae",
-   "work_type": "account-executive",
+   "track": "sales-leadership",
+   "work_type": "sales-leadership",
    "markets": [
     "vertical-saas"
    ],
@@ -4511,33 +4860,6 @@
    "url": "https://salesjobs.now/jobs/enterprise-account-executive-south-florida-65e5aa5065e0"
   },
   {
-   "id": "42844233-9b21-4cea-b100-86cca0966286",
-   "company": "Engine",
-   "company_slug": "engine",
-   "title": "Sr Director, Corporate Development",
-   "track": "sales-leadership",
-   "work_type": "sales-leadership",
-   "markets": [
-    "saas"
-   ],
-   "place": "Remote - US",
-   "states": [],
-   "remote": true,
-   "pay_text": "$262,000-$300,000 per year",
-   "annual_low_usd": 262000,
-   "annual_high_usd": 300000,
-   "is_ote": false,
-   "pay_floors": [
-    150000,
-    200000,
-    250000,
-    300000
-   ],
-   "direct_partner": false,
-   "posted": "2026-12-29",
-   "url": "https://salesjobs.now/jobs/sr-director-corporate-development-428442339b21"
-  },
-  {
    "id": "fa3d09b8-c1ad-42e2-abf7-ec70f1a9e0a2",
    "company": "Mercor",
    "company_slug": "mercor",
@@ -4591,32 +4913,6 @@
    "direct_partner": false,
    "posted": "2026-12-29",
    "url": "https://salesjobs.now/jobs/regional-sales-manager-federal-civilian-agencies-47d93e44e7d6"
-  },
-  {
-   "id": "8077dee4-0b4c-491a-8cb6-50dcb49e0414",
-   "company": "Affirm",
-   "company_slug": "affirm",
-   "title": "Senior Manager, Operations Enablement",
-   "track": "revenue-operations",
-   "work_type": "revenue-operations",
-   "markets": [
-    "fintech"
-   ],
-   "place": "Remote US",
-   "states": [],
-   "remote": true,
-   "pay_text": "$195,000-$255,000 per year",
-   "annual_low_usd": 195000,
-   "annual_high_usd": 255000,
-   "is_ote": false,
-   "pay_floors": [
-    150000,
-    200000,
-    250000
-   ],
-   "direct_partner": false,
-   "posted": "2026-12-29",
-   "url": "https://salesjobs.now/jobs/senior-manager-operations-enablement-8077dee40b4c"
   },
   {
    "id": "9c352830-f216-46df-8900-1642ae849a20",
@@ -4786,6 +5082,33 @@
    "url": "https://salesjobs.now/jobs/sdr-manager-95039e3ba20c"
   },
   {
+   "id": "f56c77f3-e211-403d-8426-5be8e1f05183",
+   "company": "OpenAI",
+   "company_slug": "openai",
+   "title": "Deal Operations, AMER",
+   "track": "revenue-operations",
+   "work_type": "revenue-operations",
+   "markets": [
+    "ai"
+   ],
+   "place": "New York City, United States",
+   "states": [
+    "NY"
+   ],
+   "remote": false,
+   "pay_text": "$211,000-$234,000 per year",
+   "annual_low_usd": 211000,
+   "annual_high_usd": 234000,
+   "is_ote": false,
+   "pay_floors": [
+    150000,
+    200000
+   ],
+   "direct_partner": false,
+   "posted": "2026-12-29",
+   "url": "https://salesjobs.now/jobs/deal-operations-amer-f56c77f3e211"
+  },
+  {
    "id": "0e545521-05e0-4602-9547-acedbfd7aff0",
    "company": "Palo Alto Networks",
    "company_slug": "palo-alto-networks",
@@ -4892,33 +5215,6 @@
    "direct_partner": false,
    "posted": "2026-12-29",
    "url": "https://salesjobs.now/jobs/citrix-flex-sales-specialist-7383dc5c9447"
-  },
-  {
-   "id": "78d32907-c17e-4431-b361-51b7b95ff6d3",
-   "company": "EliseAI",
-   "company_slug": "eliseai",
-   "title": "GTM Strategy and Operations Manager / Senior Manager  | Housing",
-   "track": "revenue-operations",
-   "work_type": "revenue-operations",
-   "markets": [
-    "vertical-saas"
-   ],
-   "place": "New York City, United States",
-   "states": [
-    "NY"
-   ],
-   "remote": false,
-   "pay_text": "$150,000-$210,000 per year",
-   "annual_low_usd": 150000,
-   "annual_high_usd": 210000,
-   "is_ote": false,
-   "pay_floors": [
-    150000,
-    200000
-   ],
-   "direct_partner": false,
-   "posted": "2026-12-29",
-   "url": "https://salesjobs.now/jobs/gtm-strategy-and-operations-manager-senior-manager-housing-78d32907c17e"
   },
   {
    "id": "23311f5b-2fa6-4176-98e8-6fab3d97e87f",
@@ -5077,8 +5373,8 @@
    "company": "Visa",
    "company_slug": "visa",
    "title": "Business Development Associate",
-   "track": "mid-market-ae",
-   "work_type": "account-executive",
+   "track": "solutions-engineer",
+   "work_type": "sales-engineering",
    "markets": [
     "fintech"
    ],
@@ -5511,32 +5807,6 @@
    "url": "https://salesjobs.now/jobs/sales-engineer-1baf45027bb9"
   },
   {
-   "id": "e9080e47-2ba7-4629-9753-eae20caf5270",
-   "company": "Bobyard",
-   "company_slug": "bobyard",
-   "title": "GTM Engineer  ",
-   "track": "revenue-operations",
-   "work_type": "revenue-operations",
-   "markets": [
-    "vertical-saas"
-   ],
-   "place": "San Francisco, CA, United States",
-   "states": [
-    "CA"
-   ],
-   "remote": false,
-   "pay_text": "$130,000-$160,000 per year",
-   "annual_low_usd": 130000,
-   "annual_high_usd": 160000,
-   "is_ote": false,
-   "pay_floors": [
-    150000
-   ],
-   "direct_partner": false,
-   "posted": "2026-12-29",
-   "url": "https://salesjobs.now/jobs/gtm-engineer-e9080e472ba7"
-  },
-  {
    "id": "fbed1bb3-b72f-4e14-9f20-7ca42d30010c",
    "company": "Nexthink",
    "company_slug": "nexthink",
@@ -5852,8 +6122,8 @@
    "company": "Axis Communications",
    "company_slug": "axis-communications",
    "title": "Business Development Specialist, VSaaS",
-   "track": "mid-market-ae",
-   "work_type": "account-executive",
+   "track": "saas-sdr-bdr",
+   "work_type": "sales-development",
    "markets": [
     "cybersecurity"
    ],
@@ -5894,30 +6164,6 @@
    "direct_partner": false,
    "posted": "2026-12-29",
    "url": "https://salesjobs.now/jobs/account-executive-ally-dealership-insurance-adi-greater-charlotte-nc-sales-16f6f7817457"
-  },
-  {
-   "id": "4248e21c-1c5e-4a1d-980d-c4da292e46f5",
-   "company": "Kalshi",
-   "company_slug": "kalshi",
-   "title": "Event Operations",
-   "track": "mid-market-ae",
-   "work_type": "account-executive",
-   "markets": [
-    "fintech"
-   ],
-   "place": "New York Office, United States",
-   "states": [
-    "NY"
-   ],
-   "remote": false,
-   "pay_text": "$75,000-$100,000 per year",
-   "annual_low_usd": 75000,
-   "annual_high_usd": 100000,
-   "is_ote": false,
-   "pay_floors": [],
-   "direct_partner": false,
-   "posted": "2026-12-29",
-   "url": "https://salesjobs.now/jobs/event-operations-4248e21c1c5e"
   },
   {
    "id": "0428ab18-64fd-4bb6-b798-6cf4238dd696",
@@ -6020,8 +6266,8 @@
    "company": "CDK Global",
    "company_slug": "cdk-global",
    "title": "Existing Account Sales Executive - Automotive SaaS/Software",
-   "track": "mid-market-ae",
-   "work_type": "account-executive",
+   "track": "account-management-cs",
+   "work_type": "account-management",
    "markets": [
     "vertical-saas"
    ],
@@ -7078,32 +7324,6 @@
    "direct_partner": false,
    "posted": "2026-12-28",
    "url": "https://salesjobs.now/jobs/sr-solution-consultant-hcm-5805884a967f"
-  },
-  {
-   "id": "5846d6e3-97d4-4679-8273-d9e071862c00",
-   "company": "TD Bank Group",
-   "company_slug": "td-bank",
-   "title": "Sr. Mgr, Business Management - Sales Effectiveness Lead",
-   "track": "revenue-operations",
-   "work_type": "revenue-operations",
-   "markets": [
-    "fintech"
-   ],
-   "place": "Mount Laurel, New Jersey, United States of America",
-   "states": [
-    "NJ"
-   ],
-   "remote": false,
-   "pay_text": "$115,440-$186,160 per year",
-   "annual_low_usd": 115440,
-   "annual_high_usd": 186160,
-   "is_ote": false,
-   "pay_floors": [
-    150000
-   ],
-   "direct_partner": false,
-   "posted": "2026-12-28",
-   "url": "https://salesjobs.now/jobs/sr-mgr-business-management-sales-effectiveness-lead-5846d6e397d4"
   },
   {
    "id": "73a0b692-32ef-4cc9-9353-59a4c0bb5edd",
@@ -10402,32 +10622,6 @@
    "url": "https://salesjobs.now/jobs/director-account-management-digital-partnerships-fintech-3b15b94ce3a6"
   },
   {
-   "id": "f9c54625-a226-4b05-9b4b-5ab763181212",
-   "company": "Microsoft",
-   "company_slug": "microsoft",
-   "title": "Principal Cloud Solution Architect, Azure Cloud and AI Products",
-   "track": "solutions-engineer",
-   "work_type": "sales-engineering",
-   "markets": [
-    "cloud"
-   ],
-   "place": "United States",
-   "states": [],
-   "remote": false,
-   "pay_text": "$130,900 - $251,900 per year",
-   "annual_low_usd": 130900,
-   "annual_high_usd": 251900,
-   "is_ote": false,
-   "pay_floors": [
-    150000,
-    200000,
-    250000
-   ],
-   "direct_partner": false,
-   "posted": "2026-12-23",
-   "url": "https://salesjobs.now/jobs/principal-cloud-solution-architect-azure-cloud-and-ai-products-f9c54625a226"
-  },
-  {
    "id": "fda417db-a1fa-4221-9549-b4b63a6e70d6",
    "company": "Recorded Future",
    "company_slug": "recorded-future",
@@ -11539,32 +11733,6 @@
    "direct_partner": false,
    "posted": "2026-12-23",
    "url": "https://salesjobs.now/jobs/sales-enablement-manager-36f81f391539"
-  },
-  {
-   "id": "0e274ff8-a914-439e-82f3-a21ed9da572a",
-   "company": "PagerDuty",
-   "company_slug": "pagerduty",
-   "title": "Senior Sales and Strategy Operations Analyst",
-   "track": "revenue-operations",
-   "work_type": "revenue-operations",
-   "markets": [
-    "cloud"
-   ],
-   "place": "San Francisco",
-   "states": [
-    "CA"
-   ],
-   "remote": false,
-   "pay_text": "$99,000-$166,100 per year",
-   "annual_low_usd": 99000,
-   "annual_high_usd": 166100,
-   "is_ote": false,
-   "pay_floors": [
-    150000
-   ],
-   "direct_partner": false,
-   "posted": "2026-12-23",
-   "url": "https://salesjobs.now/jobs/senior-sales-and-strategy-operations-analyst-0e274ff8a914"
   },
   {
    "id": "38f27344-b253-4799-91fe-d9c5494be733",
@@ -19537,30 +19705,6 @@
    "url": "https://salesjobs.now/jobs/revenue-operations-manager-sales-f2e54fcbfa3f"
   },
   {
-   "id": "00dbbd40-74e4-4ea8-8a73-b046b5d08fed",
-   "company": "Empower",
-   "company_slug": "empower",
-   "title": "Premier Wealth Advisor - Personal Strategy - Tampa FL area",
-   "track": "account-management-cs",
-   "work_type": "account-management",
-   "markets": [
-    "fintech"
-   ],
-   "place": "Tampa - Remote, FL, United States of America",
-   "states": [
-    "FL"
-   ],
-   "remote": true,
-   "pay_text": "$98,000-$138,425 per year",
-   "annual_low_usd": 98000,
-   "annual_high_usd": 138425,
-   "is_ote": false,
-   "pay_floors": [],
-   "direct_partner": false,
-   "posted": "2026-12-21",
-   "url": "https://salesjobs.now/jobs/premier-wealth-advisor-personal-strategy-tampa-fl-area-00dbbd4074e4"
-  },
-  {
    "id": "4bd678b5-37cf-4338-8b49-1757431c97e3",
    "company": "Santander",
    "company_slug": "santander",
@@ -20697,144 +20841,6 @@
    "direct_partner": false,
    "posted": "2026-12-21",
    "url": "https://salesjobs.now/jobs/account-manager-evergreen-3dd8a944d325"
-  },
-  {
-   "id": "b84bd8b9-831d-4880-ade3-5cfbdc518f27",
-   "company": "Customer.io",
-   "company_slug": "customer",
-   "title": "Customer Success Manager, Scale",
-   "track": "account-management-cs",
-   "work_type": "customer-success",
-   "markets": [
-    "saas"
-   ],
-   "place": "Americas Remote",
-   "states": [],
-   "remote": true,
-   "pay_text": "$65,000-$70,000 per year",
-   "annual_low_usd": 65000,
-   "annual_high_usd": 70000,
-   "is_ote": false,
-   "pay_floors": [],
-   "direct_partner": false,
-   "posted": "2026-12-21",
-   "url": "https://salesjobs.now/jobs/customer-success-manager-scale-b84bd8b9831d"
-  },
-  {
-   "id": "bb378d08-09fe-4a61-8308-2ee098d7a9da",
-   "company": "EverCommerce",
-   "company_slug": "evercommerce",
-   "title": "EverPro - Sales Development Representative (5 days in office, Denver)",
-   "track": "saas-sdr-bdr",
-   "work_type": "sales-development",
-   "markets": [
-    "vertical-saas"
-   ],
-   "place": "Denver, Colorado, United States",
-   "states": [
-    "CO"
-   ],
-   "remote": false,
-   "pay_text": "$60,000 to $70,000 per year",
-   "annual_low_usd": 60000,
-   "annual_high_usd": 70000,
-   "is_ote": false,
-   "pay_floors": [],
-   "direct_partner": false,
-   "posted": "2026-12-21",
-   "url": "https://salesjobs.now/jobs/everpro-sales-development-representative-5-days-in-office-denver-bb378d0809fe"
-  },
-  {
-   "id": "79f97379-d9ad-4c78-95d3-d08f3714dfa0",
-   "company": "Regions",
-   "company_slug": "regions",
-   "title": "Commercial Relationship Manager Associate",
-   "track": "account-management-cs",
-   "work_type": "account-management",
-   "markets": [
-    "fintech"
-   ],
-   "place": "Fort Worth, TX, United States",
-   "states": [
-    "TX"
-   ],
-   "remote": false,
-   "pay_text": "$65,904.88 per year",
-   "annual_low_usd": 65904,
-   "annual_high_usd": 65904,
-   "is_ote": false,
-   "pay_floors": [],
-   "direct_partner": false,
-   "posted": "2026-12-21",
-   "url": "https://salesjobs.now/jobs/commercial-relationship-manager-associate-79f97379d9ad"
-  },
-  {
-   "id": "48f5e021-9d34-4aa6-8c32-077d1d5acad9",
-   "company": "Bonterra",
-   "company_slug": "bonterra",
-   "title": "EA - Enterprise Business Development Representative",
-   "track": "saas-sdr-bdr",
-   "work_type": "sales-development",
-   "markets": [
-    "vertical-saas"
-   ],
-   "place": "Remote, United States",
-   "states": [],
-   "remote": true,
-   "pay_text": "$65,000 per year",
-   "annual_low_usd": 65000,
-   "annual_high_usd": 65000,
-   "is_ote": false,
-   "pay_floors": [],
-   "direct_partner": false,
-   "posted": "2026-12-21",
-   "url": "https://salesjobs.now/jobs/ea-enterprise-business-development-representative-48f5e0219d34"
-  },
-  {
-   "id": "9ab71bb4-6794-4868-8396-7c4215378e91",
-   "company": "Bonterra",
-   "company_slug": "bonterra",
-   "title": "Enterprise Development Representative",
-   "track": "saas-sdr-bdr",
-   "work_type": "sales-development",
-   "markets": [
-    "vertical-saas"
-   ],
-   "place": "Remote, United States",
-   "states": [],
-   "remote": true,
-   "pay_text": "$65,000 per year",
-   "annual_low_usd": 65000,
-   "annual_high_usd": 65000,
-   "is_ote": false,
-   "pay_floors": [],
-   "direct_partner": false,
-   "posted": "2026-12-21",
-   "url": "https://salesjobs.now/jobs/enterprise-development-representative-9ab71bb46794"
-  },
-  {
-   "id": "dcfda2d8-d3b2-4a35-97d0-611051fa1f5c",
-   "company": "SPS Commerce",
-   "company_slug": "sps-commerce",
-   "title": "Sales Development Representative",
-   "track": "saas-sdr-bdr",
-   "work_type": "sales-development",
-   "markets": [
-    "vertical-saas"
-   ],
-   "place": "US MN Minneapolis Office",
-   "states": [
-    "MN"
-   ],
-   "remote": false,
-   "pay_text": "$60,000 per year OTE",
-   "annual_low_usd": 60000,
-   "annual_high_usd": 60000,
-   "is_ote": true,
-   "pay_floors": [],
-   "direct_partner": false,
-   "posted": "2026-12-21",
-   "url": "https://salesjobs.now/jobs/sales-development-representative-dcfda2d8d3b2"
   }
  ]
 }
