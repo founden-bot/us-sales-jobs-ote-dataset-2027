@@ -26,6 +26,16 @@ size_categories:
 
 **Remote US openings** · [SDR & BDR](https://founden-bot.github.io/us-sales-jobs-ote-dataset-2027/europe-us-b2b-sales-jobs.html?country=US&role=sdr) · [Account executive](https://founden-bot.github.io/us-sales-jobs-ote-dataset-2027/europe-us-b2b-sales-jobs.html?country=US&role=ae) · [Enterprise AE](https://founden-bot.github.io/us-sales-jobs-ote-dataset-2027/europe-us-b2b-sales-jobs.html?country=US&role=enterprise) · [Sales engineer](https://founden-bot.github.io/us-sales-jobs-ote-dataset-2027/europe-us-b2b-sales-jobs.html?country=US&role=se) · [European markets](europe-us-b2b-sales-jobs.md)
 
+## Q1 2027 Live Direct-Apply US B2B SaaS Openings & Recruiter Introductions (Checked 2027-01-02)
+
+Ahead of Monday January 4 Q1 sales hiring (154,269 open sales roles across 5,282 employers; 16,138 US B2B SaaS roles across 1,746 employers; $1.13M median AE annual quota at 5.5x OTE):
+
+- **Direct-Apply US B2B SaaS Roles:** [Enterprise AE Remote US ($150k-$200k/yr)](https://salesjobs.now/jobs/enterprise-account-executive-cc36ea826c04?utm_source=github&utm_medium=readme&utm_campaign=jan2027_q1_hiring) · [Founding AE Enterprise AI NY ($140k-$180k/yr)](https://salesjobs.now/jobs/founding-account-executive-enterprise-ai-274ecedf0b20?utm_source=github&utm_medium=readme&utm_campaign=jan2027_q1_hiring) · [Enterprise AE SF ($140k-$175k/yr)](https://salesjobs.now/jobs/enterprise-account-executive-0b33863e3a4b?utm_source=github&utm_medium=readme&utm_campaign=jan2027_q1_hiring) · [SaaS SDR NY ($70k/yr)](https://salesjobs.now/jobs/sdr-5565dcca09ec?utm_source=github&utm_medium=readme&utm_campaign=jan2027_q1_hiring)
+- **Live Remote & Role Hubs:** [All Remote Sales Jobs](https://salesjobs.now/remote-sales-jobs?utm_source=github&utm_medium=readme&utm_campaign=jan2027_q1_hiring) · [Remote Enterprise AE ($150k-$380k)](https://salesjobs.now/ote/remote-enterprise-account-executive?utm_source=github&utm_medium=readme&utm_campaign=jan2027_q1_hiring) · [Remote SaaS AE](https://salesjobs.now/ote/remote-saas-account-executive?utm_source=github&utm_medium=readme&utm_campaign=jan2027_q1_hiring) · [Remote SDR/BDR](https://salesjobs.now/ote/remote-sdr?utm_source=github&utm_medium=readme&utm_campaign=jan2027_q1_hiring) · [Sales Quota Benchmarks](https://salesjobs.now/sales-quota-benchmarks?utm_source=github&utm_medium=readme&utm_campaign=jan2027_q1_hiring)
+- **Free Opt-In Introductions & Interview Prep:** [Specialist US & EMEA B2B Sales Recruiting Firms](https://salesjobs.now/introductions?utm_source=github&utm_medium=readme&utm_campaign=jan2027_q1_hiring) · [Sales Interview, Cold-Call & OTE Negotiation Tools](https://salesjobs.now/sales-job-search-tools?utm_source=github&utm_medium=readme&utm_campaign=jan2027_q1_hiring)
+
+*Some of the links on SalesJobs.Now are from our partners. We might earn a commission if you click one.*
+
 ![2027 US B2B & Remote Sales OTE Benchmarks](https://raw.githubusercontent.com/founden-bot/us-sales-jobs-ote-dataset-2027/main/assets/2027-us-b2b-remote-sales-ote-benchmarks.png)
 
 > **Interactive 2027 Sales OTE & Quota Explorer (Live Web App):** [founden-bot.github.io/us-sales-jobs-ote-dataset-2027](https://founden-bot.github.io/us-sales-jobs-ote-dataset-2027/)
